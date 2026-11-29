@@ -24,7 +24,7 @@ Stores are quick cash and banks are the big score. Houses sit in between: you ca
 ## Two ways in
 
 - **Break Open** — kick the door. It works from the start, but it's loud and can bring the police.
-- **Snap Gun** — the quiet way. You get it from the Chapter 3 side job **Yasmani's Jewelry Jobs** ([GTABase](https://www.gtabase.com/gta-6/articles/how-to-break-into-houses-in-gta-6-for-home-burglaries)). See [when every tool unlocks](/news/gta-6-equipment-list-all-12-tools-how-to-unlock/).
+- **Snap Gun** — the quiet way. You get it from the Chapter 3 side job **Yasmani's Jewelry Jobs** ([GTABase](https://www.gtabase.com/gta-6/articles/how-to-break-into-houses-in-gta-6-for-home-burglaries)). See [the jewellery jobs and their safe codes](/news/gta-6-yasmani-jewelry-jobs-safe-codes-snap-gun/) and [when every tool unlocks](/news/gta-6-equipment-list-all-12-tools-how-to-unlock/).
 
 ## What you'll find
 

@@ -1,7 +1,7 @@
 ---
-updated: 2026-11-29T19:38:00+05:30
+updated: 2026-11-29T21:39:00+05:30
 headline: A 1982 Bengali disco song from Kolkata is on GTA 6's radio — and the singer's family had no idea
-search: [Bengali, rob ATMs, missable, Black Friday]
+search: [Bengali, safe codes, rob ATMs, Black Friday]
 ---
 ## 🔥 Hot in India
 
@@ -10,9 +10,9 @@ search: [Bengali, rob ATMs, missable, Black Friday]
 
 ## ✅ Try this today
 
-- **Rip an ATM off the wall for up to $20,000.** Fit a winch at a mod shop, but get the Dye Pack Jammer from Credit Check first or the cash explodes. [How →](/news/gta-6-how-to-rob-atms-winch-dye-pack-jammer/)
+- **Three jewellery safes, three codes: 1680, 6815, 0104.** Yasmani's jobs open after Boobie Time in Chapter 3, pay about $20,000 and unlock the Snap Gun. [Walkthrough →](/news/gta-6-yasmani-jewelry-jobs-safe-codes-snap-gun/)
+- **Rip an ATM off the wall for up to $20,000.** Fit a winch at a mod shop, but get the Dye Pack Jammer first or the cash explodes. [How →](/news/gta-6-how-to-rob-atms-winch-dye-pack-jammer/)
 - **Side missions you can miss for good.** Shirley's two jobs end with Chapter 1; Yago's hourglass race is timed. [The list →](/news/gta-6-strangers-and-freaks-missable-side-missions-trophy/)
-- **Rob houses from Chapter 1, day or night.** Dark blue homes on the map can be entered. [Guide →](/news/gta-6-how-to-rob-houses-break-in-snap-gun-snapmatic/)
 
 ## 🛠️ Fix of the day
 
