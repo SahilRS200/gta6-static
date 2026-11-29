@@ -35,3 +35,5 @@ Streaming GTA 6 on YouTube has two traps in its first week: **streams cut for nu
 ## Going live from your PS5?
 
 Our step-by-step setup, including the "stuck on preparing" fix: [stream GTA 6 from PS5 to YouTube and Twitch →](/guides/stream-gta-6-ps5-youtube-twitch/). On Xbox, also stop clips auto-uploading: [Xbox clip ban fix →](/news/gta-6-xbox-ban-auto-upload-clips-turn-off/). More on India's GTA 6 streamers: [India hub →](/gta-6-india/)
+
+Related: [What Indian creators say GTA 6 videos and streams pay →](/news/gta-6-youtube-earnings-indian-creators-lakhs-digit/)

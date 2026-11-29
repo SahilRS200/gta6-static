@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-29T19:38:00+05:30
+updated: 2026-11-30T03:37:00+05:30
 headline: India's first GTA 6 sales number — about 2.38 lakh PlayStation copies in the first 3 days, Sensor Tower estimates.
 price: ₹5,999 Standard · ₹7,499 Ultimate on PlayStation Store India
 ---
@@ -27,6 +27,7 @@ price: ₹5,999 Standard · ₹7,499 Ultimate on PlayStation Store India
 - **S8UL's first verdicts:** Soul Aman, Pitaji Playz and Dattrax Gaming all rate GTA 6 highly after launch day. [What they said →](/news/gta-6-first-impressions-indian-creators-s8ul/)
 - **CarryMinati is 7th in the world on YouTube for GTA 6's first week,** with 43.82 million views across streams, videos and Shorts, Streams Charts says. Worldwide, people watched about 420 million hours of GTA 6 streams in week one, nearly triple the old record. [The streaming record →](/news/gta-6-streaming-record-twitch-5-million-viewers/)
 
+- **What GTA 6 pays Indian YouTubers:** creators told Digit they expect ₹50,000 to ₹1.5 lakh in month one, with sponsored streams at ₹70,000–80,000; ads pay only ₹10–100 per 1,000 views. [The numbers →](/news/gta-6-youtube-earnings-indian-creators-lakhs-digit/)
 - **Streaming on YouTube?** An Indian streamer's GTA 6 stream was stopped over a bikini, even with scenes blurred. Avoid nudity live, age-restrict uploads and dispute wrong music claims. [Stream without strikes →](/news/gta-6-youtube-strikes-copyright-claims-streamers-nudity-mute-music/)
 
 ## 🇮🇳 Playing from India
