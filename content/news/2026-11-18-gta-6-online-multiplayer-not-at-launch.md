@@ -26,6 +26,7 @@ Dataminers digging through the preload found references to multiplayer features,
 
 ## What it means for you
 
+- **Story DLC?** Nothing is announced, but Bloomberg's Jason Schreier says Rockstar plans to build "sideways" on GTA 6. [What he said →](/news/gta-6-story-dlc-map-expansions-schreier-sideways/)
 - **Your mates can't join your game.** Plan a watch-party on Discord or stream it instead. [How Indian creators streamed launch day →](/news/gta-6-youtube-24-hour-livestream-indian-creators/)
 - **Ignore "GTA 6 Online early access" offers.** Anything selling access, codes or mod menus for an online mode that doesn't exist is a scam. [Avoid these scams →](/news/gta-6-free-download-apk-scam-warning/)
 - **Playing now?** [Patch sizes →](/news/gta-6-day-one-patch-size-ps5-xbox/) · [How to save →](/news/gta-6-how-to-save-manual-save-crash-lost-progress/) · [Everything Indian players need to know →](/gta-6-india/)
