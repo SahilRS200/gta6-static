@@ -1,13 +1,13 @@
 ---
-updated: 2026-11-29T13:38:00+05:30
+updated: 2026-11-29T15:38:00+05:30
 headline: GTA 6's 'unkillable' radio tower man can be beaten after all — with your fists, for $2,000 a kill
-search: [unkillable, mod shops, Black Friday, woke]
+search: [Black Friday, unkillable, rob houses, mod shops]
 ---
 ## ✅ Try this today
 
 - **The 'unkillable' NPC falls to punches.** Bullets do nothing to the Key Lento radio tower man, but fists work, and each kill pays $2,000. Save first. [How →](/news/gta-6-unkillable-npc-key-lento-radio-tower-sniper/)
-- **Mod shops: 6 car upgrades worth paying for.** Off-road tyres lose the cops; a tow winch opens ATM jobs. Keep cash in BuckMe for big mods. [Guide →](/news/gta-6-mod-shops-car-customization-best-upgrades/)
-- **Get inked: 11 tattoo parlours, from $53.** Start at The Inked Mermaid in Key Lento. [All shops →](/news/gta-6-tattoo-parlours-locations-prices-11-shops/)
+- **Rob houses from Chapter 1, day or night.** Dark blue homes on the map can be entered; Snapmatic posts showing cash lead you to armed targets. [Guide →](/news/gta-6-how-to-rob-houses-break-in-snap-gun-snapmatic/)
+- **Mod shops: 6 car upgrades worth paying for.** Off-road tyres lose the cops; a tow winch opens ATM jobs. [Guide →](/news/gta-6-mod-shops-car-customization-best-upgrades/)
 
 ## 🔥 Hot in India
 
@@ -16,7 +16,7 @@ search: [unkillable, mod shops, Black Friday, woke]
 
 ## 🛠️ Fix of the day
 
-- **Blurrier since update 01.002.002?** PS5 and PS5 Pro players report softer textures; Rockstar hasn't commented. [What we know →](/news/gta-6-graphics-downgrade-after-update-ps5-pro-blurry-textures/)
+- **Blurrier since update 01.002.002?** PS5 and PS5 Pro players report softer textures; Rockstar still hasn't commented, and no new patch has arrived. [What we know →](/news/gta-6-graphics-downgrade-after-update-ps5-pro-blurry-textures/)
 
 ## 🌍 Around the world
 
