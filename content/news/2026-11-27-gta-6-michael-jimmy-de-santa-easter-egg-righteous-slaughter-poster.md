@@ -29,3 +29,5 @@ A player on X first spotted the credits, and the find spread after DiscussingFil
 - [Vice City portal and Tommy Vercetti's shirt](/news/gta-6-vice-city-portal-tommy-vercetti-shirt-easter-egg/)
 - [Ghost ship and the cursed knife](/news/gta-6-ghost-ship-cursed-knife-st-lucia-lighthouse/)
 - [Super Mario hidden block](/news/gta-6-super-mario-easter-egg-lummox-county-hidden-block-hats/)
+
+Related: [Michael's actor Ned Luke defends Lucia against 'woke' claims →](/news/gta-6-woke-claims-ned-luke-michael-defends-lucia/)

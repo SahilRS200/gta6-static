@@ -40,4 +40,4 @@ Police in GTA 6 remember what you were wearing, and VGC calls a change of outfit
 
 Waink does more than this: it scans cars to steal ([how to steal cars →](/news/gta-6-how-to-steal-cars-waink-app-hotwire-key-cloner/)) and a poster unlocks a secret radio station ([The Vault →](/news/gta-6-secret-radio-station-the-vault-waink-poster/)).
 
-Related: [Mario and Luigi-style caps from a hidden block →](/news/gta-6-super-mario-easter-egg-lummox-county-hidden-block-hats/) · [19 hidden features the game doesn't tell you →](/news/gta-6-tips-hidden-features-spoiler-free/) · [What the Ultimate Edition unlocks, and when →](/news/gta-6-ultimate-edition-bonuses-unlock-chapters/)
+Related: [All 11 tattoo parlours and prices →](/news/gta-6-tattoo-parlours-locations-prices-11-shops/) · [Mario and Luigi-style caps from a hidden block →](/news/gta-6-super-mario-easter-egg-lummox-county-hidden-block-hats/) · [19 hidden features the game doesn't tell you →](/news/gta-6-tips-hidden-features-spoiler-free/) · [What the Ultimate Edition unlocks, and when →](/news/gta-6-ultimate-edition-bonuses-unlock-chapters/)

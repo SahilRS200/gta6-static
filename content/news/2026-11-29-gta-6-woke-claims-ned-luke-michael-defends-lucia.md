@@ -1,0 +1,23 @@
+---
+title: GTA 6 'Woke' Claims — GTA 5's Michael Actor Ned Luke Defends Lucia, Calls Her 'So Badass'
+description: Ned Luke, the voice of GTA 5's Michael, hit back at fans who call GTA 6 'woke' for having a female lead, telling Dexerto Lucia is more badass than her critics, GAMINGbible reports.
+date: 2026-11-29T11:37:00+05:30
+tags: [reactions, rockstar, lucia]
+type: news
+sources:
+  - GAMINGbible — Grand Theft Auto icon slams fans for claiming GTA 6 has gone 'woke' | https://www.gamingbible.com/news/grand-theft-auto-michael-gta-6-woke-530473-20261128
+---
+**Ned Luke**, the actor who played **Michael De Santa** in GTA 5, has hit back at players who say GTA 6 has gone "woke" because **Lucia** is one of its two playable leads, alongside Jason. He said it in an interview with Dexerto, [GAMINGbible reported](https://www.gamingbible.com/news/grand-theft-auto-michael-gta-6-woke-530473-20261128) on 28 November. No story spoilers here.
+
+## What he said
+
+- **He questioned the label itself.** Asked about the "woke" criticism, Luke asked what "woke" even means here, and suggested the only reason is that the game has a female protagonist.
+- **He backed Lucia.** He called the character "so badass", more badass than her critics could ever dream of being, per GAMINGbible.
+- **He waved off one critic by name.** Responding to a commenter named "Borg", he said the person didn't interest him, and he called people who object to women leading games "idiots", GAMINGbible says.
+- **He pointed to series history.** Women have appeared in earlier GTA games, he noted, though never in a role this prominent in a major release.
+
+## Why it matters
+
+The "woke" argument has followed GTA 6 since Lucia was revealed, GAMINGbible notes. For how players have actually reacted to the game, see our [player reactions round-up →](/news/gta-6-player-reactions-critics-99-fans-split-30fps/). Luke isn't in GTA 6, but as the face of GTA 5 his view carries weight with long-time fans. He has defended Rockstar before, in January 2024, GAMINGbible notes. Rockstar hasn't commented.
+
+Michael himself turns up in GTA 6 only as a name on a movie poster ([the De Santa easter egg →](/news/gta-6-michael-jimmy-de-santa-easter-egg-righteous-slaughter-poster/)). New to the game? Here's [how to switch between Jason and Lucia →](/news/gta-6-how-to-switch-between-jason-and-lucia/).
