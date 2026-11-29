@@ -1,19 +1,18 @@
 ---
-updated: 2026-11-29T17:39:00+05:30
-headline: Some GTA 6 side missions vanish for good — finish Shirley's two Chapter 1 jobs before Tourist Trap
-search: [Black Friday, missable, unkillable, rob houses]
+updated: 2026-11-29T19:38:00+05:30
+headline: A 1982 Bengali disco song from Kolkata is on GTA 6's radio — and the singer's family had no idea
+search: [Bengali, rob ATMs, missable, Black Friday]
 ---
-## ✅ Try this today
-
-- **The side missions you can miss forever.** Shirley's rum and scooter jobs end with Chapter 1; Yago's hourglass race is timed. None count for trophies, but they're gone once missed. [The list →](/news/gta-6-strangers-and-freaks-missable-side-missions-trophy/)
-- **Grab Dr. Merle's permanent stamina boost.** Scan his "Don't Flush" poster and meet him at Frank's Waffles. [How →](/news/gta-6-strangers-and-freaks-missable-side-missions-trophy/)
-- **The 'unkillable' radio tower man falls to fists.** Bullets do nothing, punches work, and each kill pays $2,000. [How →](/news/gta-6-unkillable-npc-key-lento-radio-tower-sniper/)
-- **Rob houses from Chapter 1, day or night.** Dark blue homes on the map can be entered. [Guide →](/news/gta-6-how-to-rob-houses-break-in-snap-gun-snapmatic/)
-
 ## 🔥 Hot in India
 
+- **A Bengali song on GTA 6's Worldwide FM.** Rupa Biswas's 1982 flop "Aaj Shanibar" made Rockstar's soundtrack; her family heard after launch. [How to hear it →](/news/gta-6-bengali-song-rupa-biswas-aaj-shanibar-worldwide-fm/)
 - **No Black Friday discount on GTA 6.** It stays ₹5,999 on PS Store India; older Rockstar games are cheaper. [What's cheaper →](/news/gta-6-black-friday-sale-india-no-discount-ps-store/)
-- **PS5 stock is still tight.** Vijay Sales says consoles sold out in 3–4 days. [The numbers →](/news/gta-6-india-ps5-demand-vijay-sales-amazon-searches/)
+
+## ✅ Try this today
+
+- **Rip an ATM off the wall for up to $20,000.** Fit a winch at a mod shop, but get the Dye Pack Jammer from Credit Check first or the cash explodes. [How →](/news/gta-6-how-to-rob-atms-winch-dye-pack-jammer/)
+- **Side missions you can miss for good.** Shirley's two jobs end with Chapter 1; Yago's hourglass race is timed. [The list →](/news/gta-6-strangers-and-freaks-missable-side-missions-trophy/)
+- **Rob houses from Chapter 1, day or night.** Dark blue homes on the map can be entered. [Guide →](/news/gta-6-how-to-rob-houses-break-in-snap-gun-snapmatic/)
 
 ## 🛠️ Fix of the day
 

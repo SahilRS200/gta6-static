@@ -31,7 +31,7 @@ GAMINGbible's picks ([GAMINGbible](https://www.gamingbible.com/news/6-essential-
 
 1. **Off-road tyres** for getaway cars. Police cars struggle to follow you through mud and dirt; stick with racing tyres if your jobs are mostly in Vice City.
 2. **Engine upgrades.** They cost a lot, so use them sparingly until about Chapter 3, then upgrade the cars you drive most.
-3. **A tow hook and winch.** It opens up ATM jobs: on a heavy truck or SUV, reverse into certain ATMs to rip them out, then break open the cash drawers.
+3. **A tow hook and winch.** It opens up ATM jobs: on a heavy truck or SUV, reverse into certain ATMs to rip them out, then break open the cash drawers. [ATM robbery guide →](/news/gta-6-how-to-rob-atms-winch-dye-pack-jammer/)
 4. **Nitro.** Fairly cheap and available on almost every vehicle; it needs to recharge after each use.
 5. **Spoilers.** Not just looks: they slightly change handling on tarmac.
 6. **A roll cage.** It makes the car tougher so it takes a few more hits, though it's not indestructible.

@@ -20,7 +20,7 @@ Track counts and artists are from Vice's list of the credits ([Vice](https://www
 - **Vice City FM (71):** '80s hits: Lionel Richie, Tina Turner, Simple Minds, Donna Summer, The Cure.
 - **V-Rock (70):** rock: Tom Petty, Queen, Van Halen, AC/DC, Def Leppard.
 - **Honey FM (52):** R&B and soul: Mariah Carey, Brandy, TLC, Barry White. It also carries the **Liquid City** show, with Craig Robinson as host and eight original songs.
-- **Worldwide FM (41):** D'Angelo, Jamiroquai, Roberta Flack.
+- **Worldwide FM (41):** D'Angelo, Jamiroquai, Roberta Flack, and a Bengali disco song from Kolkata: [Rupa Biswas's 'Aaj Shanibar' →](/news/gta-6-bengali-song-rupa-biswas-aaj-shanibar-worldwide-fm/)
 - **Dirty South Classics (39):** Southern rap: Lil Wayne, Outkast, Gucci Mane.
 - **Leonida Jazz Radio (36):** Miles Davis, Grover Washington Jr.
 - **Emotion 98.3 (35):** soft rock: Phil Collins, Genesis, Roxette.

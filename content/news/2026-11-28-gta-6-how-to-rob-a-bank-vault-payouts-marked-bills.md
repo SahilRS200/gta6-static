@@ -44,6 +44,8 @@ See when each tool unlocks in our [equipment list](/news/gta-6-equipment-list-al
 - **Vaults can't be opened with your normal kit.** You have to use the **security van** method from Yasmani's mission to reach an open vault.
 - **Robbing a big vault always brings a four-star wanted level.** Plan the getaway before you go in.
 
+Smaller job, same Dye Pack Jammer: [how to rob ATMs with a winch →](/news/gta-6-how-to-rob-atms-winch-dye-pack-jammer/)
+
 ## Getting away and cashing out
 
 - **Want no police at all?** Stick to low-security banks. The big ones pay more but always bring a police response.
