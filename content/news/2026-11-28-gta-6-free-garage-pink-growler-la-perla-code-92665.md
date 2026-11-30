@@ -30,4 +30,4 @@ Garages are the only property you can buy in GTA 6, but players have found one y
 
 Registering keeps it safe if it's wrecked or impounded. [How registering cars works →](/news/gta-6-how-to-steal-cars-waink-app-hotwire-key-cloner/)
 
-Related: [Fastest cars and where to find them](/news/gta-6-fastest-cars-where-to-find-ruiner-nitrous-early/) · [Free tank in the secret bunkers](/news/gta-6-free-tank-secret-bunker-codes-presidents-bunker/) · [More GTA 6 guides](/guides/)
+Related: [Fastest cars and where to find them](/news/gta-6-fastest-cars-where-to-find-ruiner-nitrous-early/) · [Free tank in the secret bunkers](/news/gta-6-free-tank-secret-bunker-codes-presidents-bunker/) · [Evergreen Cabin code 7304](/news/gta-6-evergreen-cabin-code-7304-leonidan-supremacy-mystery/) · [More GTA 6 guides](/guides/)

@@ -23,4 +23,4 @@ Another Red Dead nod has turned up in Leonida, and this one points at the zombie
 
 ## More Red Dead callbacks
 
-Pick up [Arthur Morgan's hat at a Port Gellhorn yard sale →](/news/gta-6-arthur-morgan-hat-rdr2-easter-egg-port-gellhorn-yard-sale/), or see [the Ninja Turtles storm drain →](/news/gta-6-ninja-turtles-easter-egg-storm-drain-millport-pizza/) and [the giant crab that pays $10,000 →](/news/gta-6-giant-crab-crab-lab-cleaves-password-crabshack-smg/)
+Pick up [Arthur Morgan's hat at a Port Gellhorn yard sale →](/news/gta-6-arthur-morgan-hat-rdr2-easter-egg-port-gellhorn-yard-sale/), or see [the Ninja Turtles storm drain →](/news/gta-6-ninja-turtles-easter-egg-storm-drain-millport-pizza/) and [the giant crab that pays $10,000 →](/news/gta-6-giant-crab-crab-lab-cleaves-password-crabshack-smg/). Want a puzzle that pays? [Crack the Evergreen Cabin code →](/news/gta-6-evergreen-cabin-code-7304-leonidan-supremacy-mystery/)
