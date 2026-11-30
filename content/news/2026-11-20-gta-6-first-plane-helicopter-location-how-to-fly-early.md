@@ -24,7 +24,7 @@ You don't have to wait for the story to hand you wings in GTA 6. Players have fo
 
 There's a private helipad **east of Hamlet, close to Key Lento**, behind a security checkpoint. Climb the chain-link fence at the side rather than walking past the guards, then move carefully to the helicopter. It isn't locked, and Game Rant's writer flew it away without picking up a wanted level ([Game Rant](https://gamerant.com/gta-6-helicopter-location/)).
 
-**Mile Zero Air Station** also has aircraft, but they are harder to get to ([Dork](https://readdork.com/features/where-steal-first-plane-helicopter-gta-6)).
+**Mile Zero Air Station** also has aircraft, but they are harder to get to ([Dork](https://readdork.com/features/where-steal-first-plane-helicopter-gta-6)). Want the fighter jet anyway? [How to steal the P-996 Lazer →](/news/gta-6-fighter-jet-military-base-mile-zero-how-to-steal/)
 
 ## Get a parachute first (update, 21 November)
 

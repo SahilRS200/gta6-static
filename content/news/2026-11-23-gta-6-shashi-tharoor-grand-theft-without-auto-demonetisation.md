@@ -20,4 +20,6 @@ As of Business Today's report on 23 November, neither the BJP nor the Prime Mini
 
 It doesn't change the game, but it shows how far GTA 6 has spread in India beyond gamers: a PM's post, an MP's midnight unlock and now a Tharoor one-liner, all in launch week. For the earlier round, see [PM Modi's GTA 6 post and the memes it started](/news/gta-6-pm-modi-post-india-playing-whole-new-game/) and [the MP, film star and creators at the India launch](/news/gta-6-india-launch-raghav-chadha-pooja-hegde-carryminati/).
 
+Later, Telugu star Akhil Akkineni took the opposite line: [young Indians now spend on GTA, not parties →](/news/gta-6-akhil-akkineni-young-indians-spend-on-gta-not-parties/)
+
 Actually want to play it? Tharoor didn't get far, but you can: start with [the settings to change first](/news/gta-6-first-hours-tips-settings/), and see everything India-specific on [our India hub](/gta-6-india/).

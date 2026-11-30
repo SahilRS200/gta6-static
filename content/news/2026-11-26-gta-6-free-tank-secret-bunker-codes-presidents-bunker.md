@@ -30,4 +30,4 @@ Yes, GTA 6 hides a **tank you can drive away for free**, plus two **Legendary we
 
 Sort of. Beebom says it's fast, has a mounted turret, and **comes back to the bunker if you lose it**, because the door stays open. But you **can't register it** as your own vehicle, so you can't store it in a garage. Expect a heavy police response if you take it into Vice City. [How heat works →](/news/gta-6-wanted-level-heat-system-explained/)
 
-Related: [Freddie Gibbs' Doomsday Compound bunker →](/news/gta-6-freddie-gibbs-doomsday-compound-bunker-break-in/) · [Ghost ship and Cursed Knife →](/news/gta-6-ghost-ship-cursed-knife-st-lucia-lighthouse/) · [Weapons guide →](/news/gta-6-weapons-guide-ammu-nation-buy-store-recover-guns/)
+Related: [Steal a fighter jet from Mile Zero Air Station →](/news/gta-6-fighter-jet-military-base-mile-zero-how-to-steal/) · [Freddie Gibbs' Doomsday Compound bunker →](/news/gta-6-freddie-gibbs-doomsday-compound-bunker-break-in/) · [Ghost ship and Cursed Knife →](/news/gta-6-ghost-ship-cursed-knife-st-lucia-lighthouse/) · [Weapons guide →](/news/gta-6-weapons-guide-ammu-nation-buy-store-recover-guns/)
