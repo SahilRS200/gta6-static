@@ -1,10 +1,12 @@
 ---
-title: GTA 6 Soundtrack Album Now Has 57 Songs — Deluxe Edition Adds 23 Tracks; Justice's Score Follows 11 December
-description: The GTA 6 soundtrack album's Deluxe Edition adds 23 bonus tracks, 57 songs in all, from Travis Scott, Anitta, Denzel Curry, Overmono and more. Justice's score lands 11 December.
+title: GTA 6 Soundtrack Is the First Game Album to Hit No. 1 on the Billboard 200 — 165,000 Units in Week One
+description: Grand Theft Auto VI: The Album debuts at No. 1 on the Billboard 200 with 165,000 units, a first for a game soundtrack. The Deluxe Edition has 57 songs; Justice's score lands 11 December.
 date: 2026-11-21T10:37:00+05:30
-updated: 2026-11-25T23:37:00+05:30
-tags: [radio, music, rockstar]
+updated: 2026-11-30T07:38:00+05:30
+tags: [radio, music, rockstar, records]
 sources:
+  - Complex — Grand Theft Auto VI makes history as first video game soundtrack to top Billboard 200 | https://www.complex.com/music/a/markelibert/gta-6-album-billboard-200-number-one-debut
+  - Billboard — Grand Theft Auto VI: The Album becomes first game soundtrack to hit No. 1 on Billboard 200 | https://www.billboard.com/music/chart-beat/gta-6-album-first-game-soundtrack-number-one-billboard-200-1236390682/
   - Noisy Pixel — Grand Theft Auto VI: The Album now streaming with 34 original songs | https://noisypixel.net/grand-theft-auto-vi-album-34-songs-justice-score-december-11/
   - Complex — Grand Theft Auto VI The Album tracklist and artists | https://www.complex.com/music/a/dimassanfiorenzo/grand-theft-auto-vi-album-tracklist-features
   - Noisy Pixel — The Album Deluxe Edition now streaming with 23 bonus tracks | https://noisypixel.net/grand-theft-auto-vi-album-deluxe-edition-23-bonus-tracks-streaming/
@@ -13,7 +15,14 @@ sources:
 ---
 **Loved a song on the radio while driving through Vice City? You can now play it outside the game.** *Grand Theft Auto VI: The Album* is out on streaming services with **34 original songs**, and an original score by the French duo Justice follows on **11 December 2026** ([Noisy Pixel](https://noisypixel.net/grand-theft-auto-vi-album-34-songs-justice-score-december-11/)).
 
-## New: the Deluxe Edition adds 23 songs
+## New: No. 1 on the Billboard 200, a first for a game
+
+- **The first video game soundtrack ever to top the Billboard 200.** *Grand Theft Auto VI: The Album* debuts at No. 1 on the chart dated 5 December, with **165,000 equivalent album units** in the US in the week ending 26 November, per Luminate ([Billboard](https://www.billboard.com/music/chart-beat/gta-6-album-first-game-soundtrack-number-one-billboard-200-1236390682/), [Complex](https://www.complex.com/music/a/markelibert/gta-6-album-billboard-200-number-one-debut)).
+- **The old best was No. 26.** No game soundtrack had even reached the top 20 before; *BTS World* held the record at No. 26 ([Complex](https://www.complex.com/music/a/markelibert/gta-6-album-billboard-200-number-one-debut)).
+- **Vinyl did the heavy lifting.** It sold 85,000 copies, 57,000 of them on vinyl across 11 variants, and drew about 80.8 million on-demand streams. It also tops Top Album Sales and Top Streaming Albums ([Complex](https://www.complex.com/music/a/markelibert/gta-6-album-billboard-200-number-one-debut)).
+- **It beat Olivia Rodrigo,** whose album came second with 64,000 units ([Complex](https://www.complex.com/music/a/markelibert/gta-6-album-billboard-200-number-one-debut)).
+
+## The Deluxe Edition adds 23 songs
 
 - **23 bonus tracks** landed on streaming services on 23 November as *Grand Theft Auto VI: The Album (Deluxe Edition)*, taking the album to **57 songs** ([Noisy Pixel](https://noisypixel.net/grand-theft-auto-vi-album-deluxe-edition-23-bonus-tracks-streaming/), [XboxAchievements](https://www.xboxachievements.com/news/gta-6-the-album-deluxe-edition-out-now-23-bonus-tracks/)).
 - **Who's on it:** Travis Scott, Anitta, Offset, 21 Savage, Latto, Denzel Curry, Slayyyter, The Dare, HEALTH, Power Trip and Real Dimez with Sexyy Red, and the electronic duo Overmono closes it with five tracks ([GTA BOOM](https://www.gtaboom.com/rockstar-just-dropped-a-gta-6-deluxe-album-with-23-new-tracks-e16c)).

@@ -30,3 +30,4 @@ GTA 6 hides a nod to **Pennywise**, the clown from Stephen King's *IT*, in a hot
 - [Ghost ship and the cursed knife](/news/gta-6-ghost-ship-cursed-knife-st-lucia-lighthouse/)
 - [Super Mario hidden block](/news/gta-6-super-mario-easter-egg-lummox-county-hidden-block-hats/)
 - [Easter eggs: Fast and Furious car, tower egg and more](/news/gta-6-easter-eggs-fast-furious-car-tower-egg-cutscene/)
+- [Ninja Turtles storm drain](/news/gta-6-ninja-turtles-easter-egg-storm-drain-millport-pizza/)
