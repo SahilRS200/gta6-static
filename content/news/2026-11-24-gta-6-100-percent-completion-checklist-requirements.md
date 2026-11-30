@@ -19,7 +19,7 @@ Planning to finish everything in Leonida? GTA 6 tracks it with a **100% checklis
 ## Story and crime (12)
 
 - Finish the story, plus **100 optional tasks**.
-- **All** 39 Gang Operations, 22 Bank Jobs, 7 Payday Loan Jobs and 8 vaults; 34 of 35 Smash 'N' Grabs; 50 Stick Ups.
+- **All** 39 Gang Operations ([how to raid them](/news/gta-6-gang-hideouts-illegal-operations-39-pest-control-trophy/)), 22 Bank Jobs, 7 Payday Loan Jobs and 8 vaults; 34 of 35 Smash 'N' Grabs; 50 Stick Ups.
 - **Fence** $100,000 of narcotics, $100,000 of jewellery, $250,000 of marked bills and $200,000 of vehicles ([PowerPyx](https://www.powerpyx.com/gta-6-100-completion-checklist-guide/)). Our [store robbery guide](/news/gta-6-how-to-rob-a-store-safe-code-cameras-escape/) covers the Stick Ups.
 
 ## Exploring and activities (20)
