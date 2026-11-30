@@ -2,9 +2,10 @@
 title: GTA 6 Update 01.003.000 Patch Notes — Weather, Chapter 3 Softlock and Crash Fixes (1.18 GB on PS5)
 description: GTA 6 update 01.003.000 is out on PS5 (1.178 GB) and Xbox (2.34 GB): fixes for stuck weather, the Chapter 3 character-switch softlock, crashes, autosave warnings and blurry roads.
 date: 2026-11-30T17:37:00+05:30
-updated: 2026-11-30T21:38:00+05:30
+updated: 2026-12-01T00:38:00+05:30
 tags: [patch, bugs, ps5, xbox, weather, softlock]
 sources:
+  - VGTimes — GTA 6 money-duplication glitch still works after latest update | https://vgtimes.com/gaming-news/176286-gta-6-money-duplication-glitch-still-works-after-latest-update.html
   - Push Square — GTA 6 PS5 patch 1.003 out now | https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here
   - VICE — GTA 6 update 1.003.000 is live today | https://www.vice.com/en/article/gta-6-update-1-003-000-patch-notes/
   - Game Rant — New GTA 6 update patch notes released for November 30 | https://gamerant.com/new-gta-6-update-patch-notes-november-30-2026/
@@ -41,7 +42,7 @@ In our words, from Rockstar's notes as reported by [Push Square](https://www.pus
 
 - **PS5 error CE-108255-1** isn't named, though the crash fixes may help. Sony India says it is investigating. [Crash fixes and refunds →](/news/gta-6-ce-108255-1-sony-india-refund-ps5-crash/)
 - **Chapter 4, Raul's call:** [Beebom](https://beebom.com/gta-6-update-patch-notes-fixes-softlock-bug/) reports the patch fixes a Chapter 4 softlock with Raul, but the copies of the notes from Push Square, Game Rant, VICE and Respec don't mention it. Update, then check. [The workaround →](/news/gta-6-chapter-4-softlock-raul-call-never-comes-lucia/)
-- **Money glitches:** nothing names the stash-bag duplication trick, though Insider Gaming expected it to go ([Insider Gaming](https://insider-gaming.com/new-gta-6-update-rolling-out-today-in-phases/)).
+- **Money glitches:** nothing names the stash-bag duplication trick, though Insider Gaming expected it to go ([Insider Gaming](https://insider-gaming.com/new-gta-6-update-rolling-out-today-in-phases/)). Tested after the patch, it **still works** ([VGTimes](https://vgtimes.com/gaming-news/176286-gta-6-money-duplication-glitch-still-works-after-latest-update.html)). [The glitch →](/news/gta-6-money-glitch-red-barn-unlimited-cash/)
 - **No 60fps mode, no new content.**
 
 ## Before you update
