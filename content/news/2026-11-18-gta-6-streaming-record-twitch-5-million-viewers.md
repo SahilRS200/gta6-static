@@ -1,10 +1,11 @@
 ---
-title: GTA 6 Streaming Record — 420 Million Hours Watched in Week One, Nearly Triple the Old Record
-description: GTA 6 streams drew about 420 million watch-hours in the first week, nearly triple the old record, Streams Charts says. India's CarryMinati is 7th on YouTube with 43.8 million views.
+title: GTA 6 Streaming Record — 420 Million Hours in Week One; India's Mythpat Hit an 863,442-Viewer Peak
+description: GTA 6 streams drew about 420 million hours in week one, nearly triple the old record. Daily viewers are now down 88% from launch, but Mythpat's 863,442 peak tops GatorStreams' list.
 date: 2026-11-18T18:58:00+05:30
-updated: 2026-11-27T03:37:00+05:30
+updated: 2026-12-01T02:37:00+05:30
 tags: [streamers, launch-day, india, youtube, records]
 sources:
+  - Cut.Pro (GatorStreams data) — GTA 6 live stream viewership drops 88% from its peak | https://cut.pro/en/blog/gta-6-streams-viewership-drops-88-percent-2026
   - Streams Charts — GTA 6 first-week viewership: 420M hours watched | https://streamscharts.com/news/gta6-livestreaming-week-after-launch
   - Streams Charts — GTA 6 YouTube views: IShowSpeed leads with 162M | https://streamscharts.com/news/gta-6-youtube-views-top-creators
   - Streams Charts — GTA 6 breaks first-week streaming record in just two days | https://streamscharts.com/news/gta-6-beats-other-aaa-launches
@@ -16,6 +17,17 @@ sources:
   - TheGamer — GTA 6 already has 2.5 million Twitch viewers | https://www.thegamer.com/there-are-already-25-million-people-watching-gta-6-on-twitch/
   - VGTimes — GTA 6 draws more than 2.5 million Twitch viewers within 30 minutes | https://vgtimes.com/gaming-news/174996-gta-6-draws-more-than-2.5-million-twitch-viewers-within-30-minutes.html
 ---
+## Update, 1 December: daily viewers down 88%, and an Indian channel holds the top peak
+
+The launch rush has cooled, but GTA 6 is still one of the biggest games on streams. Using daily data from the tracker GatorStreams, Cut.Pro reports ([Cut.Pro](https://cut.pro/en/blog/gta-6-streams-viewership-drops-88-percent-2026)):
+
+- **Daily peak down 88% in nine days:** from **7,096,752** viewers on launch day (18 November) to **862,730** on 27 November, and **761,228** on 29 November.
+- **More streamers, fewer viewers:** channels live rose **76%**, from 26,970 to 47,614, as creators jumped on the topic just as viewers moved from watching to playing.
+- **India's Mythpat has the biggest single-channel peak on GatorStreams' list:** **863,442** viewers on YouTube on 21 November. Three Brazilian streamers are also in its top ten.
+- **Platforms, 21–27 November:** Twitch **97.3 million** hours, Kick **66.4 million**, YouTube **31.2 million**, per Streams Charts figures cited in the report.
+
+Different trackers count differently: Streams Charts puts the launch peak at 7.91 million, so compare numbers only within one tracker. More on [what GTA 6 streams pay Indian creators →](/news/gta-6-youtube-earnings-indian-creators-lakhs-digit/)
+
 ## Update, 27 November: 420 million hours in week one
 
 The first full week is counted. People watched about **420 million hours** of GTA 6 streams in the game's first seven days, Streams Charts says, **nearly triple** the previous launch-week record (Valorant's 2020 closed beta, 150.48 million hours). The peak stays at **7.91 million** live viewers ([Streams Charts](https://streamscharts.com/news/gta6-livestreaming-week-after-launch)).

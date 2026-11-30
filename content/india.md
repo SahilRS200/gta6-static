@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-30T21:38:00+05:30
+updated: 2026-12-01T02:37:00+05:30
 headline: GTA 6 update 01.003.000 is now out for every PS5 in India: weather, softlock and crash fixes, and the first-person glitch is gone.
 price: ₹5,999 Standard · ₹7,499 Ultimate on PlayStation Store India
 ---
@@ -26,9 +26,7 @@ price: ₹5,999 Standard · ₹7,499 Ultimate on PlayStation Store India
 ## 📺 Indian creators and streams
 
 - **India has 2 of the world's 3 most-viewed GTA 6 launch streams on YouTube:** CarryMinati about 1.7 crore views, Mythpat about 1.57 crore, behind only IShowSpeed, Streams Charts says. [The ranking →](/news/gta-6-india-gaming-cafes-booked-carryminati-mythpat-views/)
-- **S8UL's first verdicts:** Soul Aman, Pitaji Playz and Dattrax Gaming all rate GTA 6 highly after launch day. [What they said →](/news/gta-6-first-impressions-indian-creators-s8ul/)
-- **CarryMinati is 7th in the world on YouTube for GTA 6's first week,** with 43.82 million views across streams, videos and Shorts, Streams Charts says. Worldwide, people watched about 420 million hours of GTA 6 streams in week one, nearly triple the old record. [The streaming record →](/news/gta-6-streaming-record-twitch-5-million-viewers/)
-
+- **India's Mythpat has GTA 6's biggest single-channel live peak on GatorStreams' list:** 863,442 people watching at once on YouTube on 21 November, Cut.Pro reports. [The numbers →](/news/gta-6-streaming-record-twitch-5-million-viewers/)
 - **What GTA 6 pays Indian YouTubers:** creators told Digit they expect ₹50,000 to ₹1.5 lakh in month one, with sponsored streams at ₹70,000–80,000; ads pay only ₹10–100 per 1,000 views. [The numbers →](/news/gta-6-youtube-earnings-indian-creators-lakhs-digit/)
 - **Streaming on YouTube?** An Indian streamer's GTA 6 stream was stopped over a bikini, even with scenes blurred. Avoid nudity live, age-restrict uploads and dispute wrong music claims. [Stream without strikes →](/news/gta-6-youtube-strikes-copyright-claims-streamers-nudity-mute-music/)
 

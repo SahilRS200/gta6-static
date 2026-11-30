@@ -1,10 +1,12 @@
 ---
 title: GTA 6 Relationship Meter Explained — Jason and Lucia's 4 Levels, How to Raise It and What Neglect Costs
-description: GTA 6 rates Jason and Lucia's relationship in 4 levels, Running on Empty to Hot Together. Missions, texts, holding hands and hanging out raise it; neglect costs dialogue and options.
+description: GTA 6 rates Jason and Lucia's relationship in 4 levels. Missions, texts and hanging out raise it, neglect lowers it, and after the story it locks with a padlock so it can't drop.
 date: 2026-11-20T10:38:00+05:30
+updated: 2026-12-01T02:37:00+05:30
 tags: [relationship, tips, beginner, guide]
 type: guide
 sources:
+  - TheGamer — GTA 6 locks Jason and Lucia's relationship after you beat the story | https://www.thegamer.com/gta-6-jason-lucia-relationship-status-lock-postgame-mechanic/
   - VGC — GTA 6 Jason and Lucia relationship levels explained | https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/
   - GTA Boom — How the GTA 6 romance works, from Rockstar's Edge interview | https://www.gtaboom.com/edge-interview-breaks-down-how-the-gta-6-romance-works-f036
   - Newsweek — GTA 6 players react to the relationship focus | https://www.newsweek.com/gta-6-players-complain-as-prostitution-dropped-from-series-12739759
@@ -40,6 +42,10 @@ Quick extras from our [19 hidden features](/news/gta-6-tips-hidden-features-spoi
 - **A strong relationship keeps things open:** VGC says it keeps some dialogue and mission options available and that it matters later in the story. At the bottom level the two grow distant.
 - **Switching characters isn't neglect on its own,** but long stretches apart are. Here's [how to switch between Jason and Lucia](/news/gta-6-how-to-switch-between-jason-and-lucia/).
 - **It's never too late.** They can't fully break up, and a few small gestures bring the meter back up quickly. VGC also notes one scripted drop during the story that is easy to recover from.
+
+## After the story: the meter locks
+
+Once you finish the main story and keep playing from the post-game save, the relationship status **locks**, shown by a **padlock** on the Jason and Lucia status screen. From then on it **can't drop in free roam**, so you can spend long stretches with one character without the other getting upset. The game never tells you this happens; a Reddit player spotted it and TheGamer confirmed it after about 100 hours ([TheGamer](https://www.thegamer.com/gta-6-jason-lucia-relationship-status-lock-postgame-mechanic/)). Until you reach that point, the upkeep above still matters. The optional conversations are still worth having afterwards.
 
 ## Players are split
 

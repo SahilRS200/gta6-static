@@ -1,20 +1,20 @@
 ---
-updated: 2026-12-01T00:38:00+05:30
-headline: GTA 6's $300,000 money glitch survived the big patch — the stash bag trick still works after 01.003.000
-search: [money glitch, refund, DacityCoin, patch]
+updated: 2026-12-01T02:37:00+05:30
+headline: India's Mythpat holds GTA 6's biggest single-stream peak yet — 863,442 people watching live, data shows
+search: [Mythpat, money glitch, relationship, refund]
 ---
 ## 🔥 Hot in India
 
-- **The stash bag money glitch survived update 01.003.000.** Tested after the patch, a $10,000 bag still climbs past $300,000 in a minute. Rockstar may close it next. [How it works →](/news/gta-6-money-glitch-red-barn-unlimited-cash/)
-- **A refund for GTA 6's PS5 crash.** The patch doesn't name CE-108255-1; Sony India offered one player a refund, case by case. [Can you get one →](/news/gta-6-ce-108255-1-sony-india-refund-ps5-crash/)
-- **Update 01.003.000 is on every PS5.** 1.178 GB: stuck weather, the Chapter 3 softlock and many crashes fixed. [Patch notes →](/news/gta-6-update-01-003-000-patch-notes-weather-softlock-fix/)
+- **An Indian channel tops GTA 6's live-peak list.** Mythpat drew 863,442 viewers at once on YouTube on 21 Nov, the biggest single-channel peak on GatorStreams' list. [The numbers →](/news/gta-6-streaming-record-twitch-5-million-viewers/)
+- **The stash bag money glitch survived update 01.003.000.** A $10,000 bag still climbs past $300,000 in a minute; Rockstar may close it next. [How it works →](/news/gta-6-money-glitch-red-barn-unlimited-cash/)
+- **A refund for the CE-108255-1 PS5 crash.** The patch doesn't name it; Sony India offered one player a refund, case by case. [Can you get one →](/news/gta-6-ce-108255-1-sony-india-refund-ps5-crash/)
 
 ## ✅ Try this today
 
-- **Sell your DacityCoin at the right second.** After the helicopter in The Audacity, 5,000 coins pay $25,250; after the stunt, nothing. [When →](/news/gta-6-dacitycoin-when-to-sell-papa-audacity-25250/)
-- **A Red Dead zombie easter egg.** A Rialto Islands garage hides Undead Nightmare's jade mask painting. [Where →](/news/gta-6-undead-nightmare-easter-egg-rialto-islands-jade-mask-painting/)
-- **8 side missions that raise your stats for good.** [All 8 →](/news/gta-6-permanent-stat-boosts-health-stamina-focus-missions/)
+- **Finished the story? Jason and Lucia's relationship now locks.** A padlock appears and it can't drop in free roam. [How the meter works →](/news/gta-6-relationship-meter-jason-lucia-levels-how-to-raise/)
+- **Sell your DacityCoin at the right second** for the full $25,250. [When →](/news/gta-6-dacitycoin-when-to-sell-papa-audacity-25250/)
 
 ## 🌍 Around the world
 
-- **A game soundtrack at No. 1, for the first time.** *Grand Theft Auto VI: The Album* tops the Billboard 200. [The numbers →](/news/gta-6-soundtrack-album-34-songs-justice-score-december-11/)
+- **GTA 6 streams are down 88% from launch day,** to about 761,000 peak viewers a day, as players switch from watching to playing. [Streaming record →](/news/gta-6-streaming-record-twitch-5-million-viewers/)
+- **Update 01.003.000 is on every PS5 and Xbox:** weather, softlock and crash fixes. [Patch notes →](/news/gta-6-update-01-003-000-patch-notes-weather-softlock-fix/)
