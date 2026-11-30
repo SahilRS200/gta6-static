@@ -1,16 +1,16 @@
 ---
-slot: 2026-11-23T12:59:00+05:30
-source: /news/gta-6-cool-dog-lucky-dog-jet-ski-1200-cash/
+slot: 2026-11-30T22:38:00+05:30
+source: /news/gta-6-ce-108255-1-sony-india-refund-ps5-crash/
 ---
-GTA 6's jet-ski dog pays 🐶
+GTA 6 PS5 crash? Refunds possible 😤
 
-Float alone in Gambit Bay ~5 min: Cool Dog takes you to his island and digs up $1,200
+Sony India offered one CE-108255-1 player a refund. Case by case.
 
 Also:
-🚤 Be the swimmer, not on a boat
-🎾 Throw him a ball
-🏧 Bank it at an ATM
+🛠️ Install update 01.003.000
+💾 Save by hand often
+📩 Quote the code to Support
 
 Full guide: gta6info (link in bio)
 
-#GTA6 #GTAVI #ViceCity #PS5 #Xbox #IndianGaming
+#GTA6 #GTAVI #ViceCity #PS5 #IndianGaming
