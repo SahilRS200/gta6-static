@@ -2,6 +2,7 @@
 title: GTA 6 Update 01.003.000 Patch Notes — Weather, Chapter 3 Softlock and Crash Fixes (1.18 GB on PS5)
 description: GTA 6 update 01.003.000 is out on PS5 (1.178 GB) and Xbox (2.34 GB): fixes for stuck weather, the Chapter 3 character-switch softlock, crashes, autosave warnings and blurry roads.
 date: 2026-11-30T17:37:00+05:30
+updated: 2026-11-30T21:38:00+05:30
 tags: [patch, bugs, ps5, xbox, weather, softlock]
 sources:
   - Push Square — GTA 6 PS5 patch 1.003 out now | https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here
@@ -10,6 +11,7 @@ sources:
   - Beebom — GTA 6's second update fixes softlock bug | https://beebom.com/gta-6-update-patch-notes-fixes-softlock-bug/
   - Respec — Grand Theft Auto VI version 1.003.000 patch notes | https://www.respec.net/news/360-grand-theft-auto-vi-version-1-003-000-update-patch-notes-gta6-xbox-frame-rate-resume-fix
   - Insider Gaming — New GTA 6 update rolling out today in phases | https://insider-gaming.com/new-gta-6-update-rolling-out-today-in-phases/
+  - Dexerto — GTA 6 players demand first-person mode after Rockstar patches out glitch to access it | https://www.dexerto.com/gaming/gta-6-players-demand-first-person-mode-after-rockstar-patches-out-glitch-to-access-it-3432167/
 ---
 GTA 6 has its **second update since launch**, and it's the biggest yet. Version **01.003.000** started rolling out on **Monday, 30 November** on PS5 and Xbox Series X/S, a week after [update 01.002.002](/news/gta-6-first-update-01-002-002-patch-notes-size/). Rockstar's notes list fixes for stuck story progress, weather, crashes and much more ([Push Square](https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here)). No story spoilers below.
 
@@ -17,7 +19,7 @@ GTA 6 has its **second update since launch**, and it's the biggest yet. Version 
 
 - **PS5:** 1.178 GB.
 - **Xbox Series X/S:** 2.34 GB ([VICE](https://www.vice.com/en/article/gta-6-update-1-003-000-patch-notes/), [Push Square](https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here)).
-- On PS5 it goes out in **three waves**: a third of players first, two-thirds about three hours later and everyone about six hours in ([Insider Gaming](https://insider-gaming.com/new-gta-6-update-rolling-out-today-in-phases/)). VICE puts the last wave at 8 AM PT, which is **about 9:30 PM IST tonight**. Not showing yet? It's the rollout, not your console.
+- On PS5 it goes out in **three waves**: a third of players first, two-thirds about three hours later and everyone about six hours in ([Insider Gaming](https://insider-gaming.com/new-gta-6-update-rolling-out-today-in-phases/)). VICE put the last wave at 8 AM PT, **about 9:30 PM IST on 30 November**, so every PS5 should now be offered it. Still not showing? Restart the console and check for updates from the game's Options menu.
 
 ## The fixes that matter most
 
@@ -31,7 +33,7 @@ In our words, from Rockstar's notes as reported by [Push Square](https://www.pus
 - **Graphics:** several texture, shadow and reflection issues, and **road textures that looked blurry**.
 - **Police:** wanted levels given with no witnesses around, and other wrong wanted-level changes.
 - **Money and shops:** BuckMe interest payments that never arrived, wrong store prices, owned clothes vanishing from the wardrobe, missing Pay 'n' Sprays, and some **Ultimate Edition** items not showing in stores.
-- **Phone:** the phone not coming out, apps all showing "unavailable", and the gallery wrongly saying it was full.
+- **Phone:** the phone not coming out, apps all showing "unavailable", and the gallery wrongly saying it was full. It also fixes the camera getting stuck in **first person** after using the phone, which ends the fan-found first-person glitch ([Dexerto](https://www.dexerto.com/gaming/gta-6-players-demand-first-person-mode-after-rockstar-patches-out-glitch-to-access-it-3432167/); [what that means →](/news/gta-6-first-person-mode-camera-options/)).
 - **Stunt Jumps** that didn't count towards the reward, and running out of air while wearing scuba gear.
 - **Xbox:** the wrong frame rate after resuming the game. That is the Quick Resume trick some used to force 60fps. [What it was →](/news/gta-6-60fps-xbox-series-x-quick-resume-glitch-double-speed/)
 

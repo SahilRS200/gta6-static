@@ -1,11 +1,13 @@
 ---
-title: GTA 6 First-Person Mode? Not Officially — But a Phone-and-Camera Glitch Unlocks It on PS5 and Xbox
-description: GTA 6 has no first-person mode at launch, but players found a glitch: open and close the phone in a car, then spam the camera button. You must reload a save to get back to third-person.
+title: GTA 6 First-Person Mode? Not Officially, and Update 01.003.000 Patched Out the Phone Glitch
+description: GTA 6 has no first-person mode. The phone-and-camera glitch that locked the view in first person was fixed in update 01.003.000 on 30 November, and Rockstar hasn't promised a real mode.
 date: 2026-11-19T09:38:00+05:30
-updated: 2026-11-20T05:36:00+05:30
-tags: [guide, tips, ps5, xbox, camera, bugs]
+updated: 2026-11-30T21:38:00+05:30
+tags: [guide, tips, ps5, xbox, camera, bugs, patch]
 type: guide
 sources:
+  - Dexerto — GTA 6 players demand first-person mode after Rockstar patches out glitch to access it | https://www.dexerto.com/gaming/gta-6-players-demand-first-person-mode-after-rockstar-patches-out-glitch-to-access-it-3432167/
+  - GamingBible — GTA 6 patch notes, 30 November update | https://www.gamingbible.com/news/gta-6-patch-notes-update-930087001-framerate-autosave-017690-20261130
   - Dexerto — GTA 6 glitch lets players access first-person mode | https://www.dexerto.com/gta/gta-6-glitch-lets-players-access-first-person-mode-3430025/
   - VGTimes — First-person mode found in GTA 6, how to enable it | https://vgtimes.com/gaming-news/175155-first-person-mode-found-in-gta-6-heres-how-to-enable-it.html
   - VICE — Will GTA 6 have first person? Rockstar reveals launch plans | https://www.vice.com/en/article/will-gta-6-have-first-person-mode/
@@ -13,9 +15,17 @@ sources:
   - Insider Gaming — GTA 6 drops first-person mode at launch | https://insider-gaming.com/gta-6-drops-first-person-mode-at-launch/
   - TweakTown — Rockstar confirms GTA 6 will skip a dedicated first-person mode at launch | https://www.tweaktown.com/news/113322/rockstar-confirms-gta-6-will-skip-a-dedicated-first-person-mode-at-launch/index.html
 ---
-If you've just started GTA 6 and are hunting the menus for the first-person toggle GTA 5 had on PS4 and PS5: **there isn't one.** GTA 6 launched without a full first-person mode — but players have found a glitch that gets you there (below). **No story spoilers below.**
+If you've just started GTA 6 and are hunting the menus for the first-person toggle GTA 5 had on PS4 and PS5: **there isn't one.** GTA 6 launched without a full first-person mode, and the glitch players used to get one no longer works. **No story spoilers below.**
 
-## Update: players found a first-person glitch
+## Update, 30 November: the glitch is patched
+
+GTA 6 update **01.003.000**, out on 30 November, fixes "an issue that resulted in the player being stuck in a first-person view after using the in-game phone", which is the trick below ([Dexerto](https://www.dexerto.com/gaming/gta-6-players-demand-first-person-mode-after-rockstar-patches-out-glitch-to-access-it-3432167/), [GamingBible](https://www.gamingbible.com/news/gta-6-patch-notes-update-930087001-framerate-autosave-017690-20261130)).
+
+- **Updated your game?** The steps below won't lock the camera any more. The update is mandatory to play, so there's no way to keep the old version.
+- **Players aren't happy.** Dexerto reports Reddit threads calling it "no fun allowed" and asking Rockstar for a proper first-person toggle in the menu instead.
+- **Rockstar hasn't announced a first-person mode.** The patch note is its only word on it. [Everything in the patch →](/news/gta-6-update-01-003-000-patch-notes-weather-softlock-fix/)
+
+## How the glitch worked (before the patch)
 
 A day after launch, players found a way to lock the camera in first person and walk around on foot, as [Dexerto](https://www.dexerto.com/gta/gta-6-glitch-lets-players-access-first-person-mode-3430025/) and [VGTimes](https://vgtimes.com/gaming-news/175155-first-person-mode-found-in-gta-6-heres-how-to-enable-it.html) report. It's a glitch, not a setting, so it can take a few tries:
 
@@ -24,7 +34,7 @@ A day after launch, players found a way to lock the camera in first person and w
 - **It worked if** the camera doesn't jump back when the phone closes. Then get out and explore in first person.
 - **Getting out of it:** there's no toggle back. You have to reload your last save, so **make a manual save first** ([how →](/news/gta-6-how-to-save-manual-save-crash-lost-progress/)).
 
-Rockstar hasn't commented, and Dexerto notes it's unclear whether a patch will remove the glitch or a real first-person mode will follow.
+Rockstar didn't comment at the time; update 01.003.000 then removed the glitch (above).
 
 ## What Rockstar said
 
