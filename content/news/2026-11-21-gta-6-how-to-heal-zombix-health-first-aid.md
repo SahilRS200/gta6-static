@@ -33,6 +33,8 @@ You'll find first aid kits in safehouses and other buildings. They work the mome
 - **Sleep in a safehouse bed** to refill health ([Gfinity](https://www.gfinityesports.com/article/gta-6-how-to-heal)). [How sleeping works →](/news/gta-6-how-to-sleep-skip-time-day-length/)
 - **Avoid damage for a while** and health slowly comes back by itself. It is slow, so use it only when nothing else is to hand ([Beebom](https://beebom.com/how-to-heal-in-gta-6/), [Gfinity](https://www.gfinityesports.com/article/gta-6-how-to-heal)).
 
+**Take less damage in the first place:** the blue bar above health is body armour, and it doesn't switch on by itself. [How to equip a vest →](/news/gta-6-body-armor-how-to-buy-equip-refill-vest/)
+
 ## Health cheats come later
 
 Health cheats exist, but only after you finish the story once ([Beebom](https://beebom.com/how-to-heal-in-gta-6/)). [How cheats unlock →](/news/gta-6-cheats-locked-until-story-complete/)

@@ -15,7 +15,7 @@ Lost your favourite gun after a shootout in GTA 6? It's probably not gone. GTA 6
 - **Ammu-Nation is where owned guns come from.** It also sells ammo, body armour and explosives. A gun you buy is shared by Jason and Lucia ([games.gg](https://games.gg/grand-theft-auto-vi/guides/gta-6-weapon-guide/)).
 - **The first store is in Key Lento**, the starting area, reports say ([gamer.org](https://www.gamer.org/gta-6-how-to-buy-store-recover-weapons/)).
 - **Bigger stores stock more** guns and attachments, and spending more unlocks more stock through a loyalty system ([games.gg](https://games.gg/grand-theft-auto-vi/guides/gta-6-weapon-guide/)).
-- Ammo, armour and explosives you buy go straight to your owned car's trunk.
+- Ammo, armour and explosives you buy go straight to your owned car's trunk. Related: [how to equip body armour, and why it never refills](/news/gta-6-body-armor-how-to-buy-equip-refill-vest/).
 
 ## How many you can carry
 
