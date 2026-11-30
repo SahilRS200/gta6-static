@@ -1,6 +1,6 @@
 ---
-updated: 2026-11-30T15:38:00+05:30
-headline: Sony India acknowledges GTA 6's CE-108255-1 crash on PS5 and offers an affected player a refund.
+updated: 2026-11-30T17:37:00+05:30
+headline: GTA 6 update 01.003.000 reaches every PS5 in India by about 9:30 PM IST tonight, with weather, softlock and crash fixes.
 price: ₹5,999 Standard · ₹7,499 Ultimate on PlayStation Store India
 ---
 ## 🛒 Buy it
@@ -14,6 +14,7 @@ price: ₹5,999 Standard · ₹7,499 Ultimate on PlayStation Store India
 ## 🎮 PS5 and Xbox
 
 - **About 2.38 lakh PlayStation copies sold in India in 3 days,** Sensor Tower estimates for 19–21 November. Rockstar hasn't given an official India figure. [The India numbers →](/news/gta-6-india-sales-238000-ps5-copies-3-days-sensor-tower/)
+- **Update 01.003.000 is out:** 1.178 GB on PS5, 2.34 GB on Xbox, rolling out on PS5 in three waves until about 9:30 PM IST on 30 November. It fixes stuck weather, the Chapter 3 switch softlock and many crashes. [Patch notes →](/news/gta-6-update-01-003-000-patch-notes-weather-softlock-fix/)
 - **Crashing with CE-108255-1? Sony India is investigating.** It told one PS5 player London had no more fixes and offered a refund under the faulty-content rule; it's case by case. [Can you get one →](/news/gta-6-ce-108255-1-sony-india-refund-ps5-crash/)
 - **PS5 switching off mid-game?** Some owners report shutdowns in long GTA 6 sessions; it's unconfirmed and Sony hasn't commented. Clean the vents, take breaks in a warm room, save by hand. [What helps →](/news/gta-6-crashing-freezing-ps5-overheating-xbox-fix/)
 - **PS5 stock is tight.** Vijay Sales says stock sold out within three to four days, with waits of 15–20 days. [The numbers →](/news/gta-6-india-ps5-demand-vijay-sales-amazon-searches/)

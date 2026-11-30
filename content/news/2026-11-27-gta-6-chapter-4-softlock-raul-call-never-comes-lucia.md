@@ -1,16 +1,23 @@
 ---
-title: GTA 6 Chapter 4 Softlock — Raul's Call to Lucia Never Comes? A Workaround to Try, and No Patch Yet
-description: Some GTA 6 players in Chapter 4 wait forever for Raul to call Lucia, even after update 01.002.002. Clear Lucia's phone, save as Lucia, restart the console, then leave alone.
+title: GTA 6 Chapter 4 Softlock — Raul's Call to Lucia Never Comes? Try Update 01.003.000, Then This Workaround
+description: Some GTA 6 players in Chapter 4 wait forever for Raul to call Lucia. Beebom says update 01.003.000 fixes it; if not, clear Lucia's phone, save as Lucia and restart the console.
 date: 2026-11-27T21:37:00+05:30
+updated: 2026-11-30T17:37:00+05:30
 tags: [bugs, softlock, saving, patch, ps5]
 type: fix
 status: workaround
 sources:
+  - Beebom — GTA 6's second update fixes softlock bug | https://beebom.com/gta-6-update-patch-notes-fixes-softlock-bug/
+  - Push Square — GTA 6 PS5 patch 1.003 out now | https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here
   - Beebom — GTA 6 softlock bug blocks players from finishing the story; how to fix it | https://beebom.com/gta-6-story-softlock-bug-how-to-fix/
 ---
 Stuck in **Chapter 4** of GTA 6, waiting for **Raul to call Lucia** so the story can carry on? You're not alone. Players report that the call simply **never arrives**, however long they wait in-game, at roughly 72% of the story ([Beebom](https://beebom.com/gta-6-story-softlock-bug-how-to-fix/)). No story spoilers below.
 
-## Did the patch fix it?
+## Update, 30 November: maybe fixed by update 01.003.000
+
+[Beebom](https://beebom.com/gta-6-update-patch-notes-fixes-softlock-bug/) reports that **update 01.003.000** fixes a Chapter 4 softlock involving Raul. Push Square's copy of Rockstar's notes lists fixes for blocked progress "across all chapters" and story missions not appearing, but doesn't name Raul ([Push Square](https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here)). Install the update, load your save as Lucia and wait for the call. If it still doesn't come, use the workaround below. [Everything in the patch →](/news/gta-6-update-01-003-000-patch-notes-weather-softlock-fix/)
+
+## Did the first patch fix it?
 
 **No.** Update 01.002.002 on 23 November fixed some story phone calls that didn't trigger, but players say this one still happens after updating. Rockstar hasn't commented on it, and the cause isn't known ([Beebom](https://beebom.com/gta-6-story-softlock-bug-how-to-fix/)). [What the patch did fix →](/news/gta-6-first-update-01-002-002-patch-notes-size/)
 

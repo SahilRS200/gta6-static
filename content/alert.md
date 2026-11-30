@@ -1,8 +1,8 @@
 ---
-updated: 2026-11-30T15:38:00+05:30
-text: GTA 6 crashing on PS5 with CE-108255-1? Sony India says it's investigating and offered one player a refund — save by hand while you wait.
-link: /news/gta-6-ce-108255-1-sony-india-refund-ps5-crash/
-label: Refund and fixes
+updated: 2026-11-30T17:37:00+05:30
+text: GTA 6 update 01.003.000 is rolling out (1.18 GB on PS5) with weather, softlock and crash fixes — every PS5 should have it by about 9:30 PM IST. Save by hand first.
+link: /news/gta-6-update-01-003-000-patch-notes-weather-softlock-fix/
+label: Patch notes
 ---
 The one-line banner on top of every page. The news agent rewrites `text:` (and `link:` / `label:`) when
 something more urgent happens: a patch, an outage, the day's biggest story. Leave `text:` empty to hide

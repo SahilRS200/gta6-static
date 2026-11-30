@@ -1,12 +1,13 @@
 ---
-title: GTA 6 Weather Stuck on Sunny? A Two-Minute PS5 Cache Clear Brings Rain Back for Many Players
-description: GTA 6 weather stuck on clear skies after update 01.002.002? Clear the PS5 system cache in Safe Mode (about two minutes, saves are safe) or power-cycle your Xbox. Not an official fix.
+title: GTA 6 Weather Stuck on Sunny? Update 01.003.000 Fixes It — and the PS5 Cache Clear if It Doesn't
+description: GTA 6 weather stuck on clear skies? Update 01.003.000 (30 November) fixes stuck weather. Still sunny after it? Clear the PS5 system cache in Safe Mode; saves are safe.
 date: 2026-11-28T07:37:00+05:30
-updated: 2026-11-28T13:37:00+05:30
+updated: 2026-11-30T17:37:00+05:30
 tags: [bugs, weather, patch, ps5, xbox]
 type: fix
-status: workaround
+status: fixed in patch 01.003.000
 sources:
+  - Push Square — GTA 6 PS5 patch 1.003 out now | https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here
   - Game Rant — Key GTA 6 feature is still completely broken, one week after launch | https://gamerant.com/gta-6-weather-system-broken/
   - Game Rant — GTA 6 update patch notes, 23 November 2026 | https://gamerant.com/new-gta-6-update-patch-notes-november-23-2026/
   - GamesRadar+ — GTA 6 players fix the weather system themselves | https://www.gamesradar.com/games/grand-theft-auto/gta-6-players-fix-the-weather-system-themselves-after-rockstars-latest-patch-left-them-hanging-its-super-easy-and-takes-like-two-minutes/
@@ -15,7 +16,11 @@ sources:
 ---
 Been playing GTA 6 for hours and still haven't seen a proper storm? You're not imagining it. A week after launch, many players say Leonida is stuck on **clear, sunny skies** for long stretches, and some say they've barely seen weather outside scripted story moments ([Game Rant](https://gamerant.com/gta-6-weather-system-broken/)). No story spoilers below.
 
-## Isn't this the bug the patch fixed?
+## Update, 30 November: update 01.003.000 fixes the weather
+
+Rockstar's notes for **update 01.003.000** say it fixes "multiple" weather problems that left weather **stuck or changing very quickly**, and time of day not moving in Chapter 2 ([Push Square](https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here)). Install it first (1.178 GB on PS5, 2.34 GB on Xbox). Only if the sky still never changes after a few in-game days, try the cache clear below. [Everything in the patch →](/news/gta-6-update-01-003-000-patch-notes-weather-softlock-fix/)
+
+## Didn't the first patch fix it?
 
 It's meant to be. Update **01.002.002** on 23 November listed a fix for weather not changing for "extended periods", which confirmed it was a bug and not a design choice ([Game Rant](https://gamerant.com/new-gta-6-update-patch-notes-november-23-2026/)). But players in a popular Reddit thread say it still happens for them after updating, on both PS5 and Xbox Series X, and some are asking Rockstar to say something publicly ([Game Rant](https://gamerant.com/gta-6-weather-system-broken/)). Rockstar hasn't commented yet. [What the patch did fix →](/news/gta-6-first-update-01-002-002-patch-notes-size/)
 
@@ -45,4 +50,4 @@ Shut the console down fully, **unplug the power cable for about two minutes**, t
 
 It doesn't block the story, but weather changes how the game plays: rain makes roads slippery and storms change how boats and planes handle. If you're chasing photos or the full experience, it's worth reporting to Rockstar Support with your platform and game version.
 
-Rockstar hasn't commented on the bug since the patch. We'll change this page when it's patched properly. Every open problem is on our [fixes page](/fixes/), and the [India hub](/gta-6-india/) has what matters for players here.
+Rockstar hasn't commented on the bug since the patch. Update 01.003.000 is Rockstar's fix (see above). Every open problem is on our [fixes page](/fixes/), and the [India hub](/gta-6-india/) has what matters for players here.

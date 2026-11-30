@@ -2,7 +2,7 @@
 title: GTA 6 Update 01.002.002 Patch Notes — Crash, Autosave, Phone Call and Wanted Level Fixes (604 MB on PS5)
 description: GTA 6 update 01.002.002 patch notes: fixes for crashes, broken autosave, story phone calls that never rang, a stuck wanted level and weather. 603.8 MB on PS5, about 1.6 GB on Xbox.
 date: 2026-11-23T17:38:00+05:30
-updated: 2026-11-26T05:38:00+05:30
+updated: 2026-11-30T17:37:00+05:30
 tags: [patch, bugs, ps5, xbox, error-code, saving]
 sources:
   - VICE — GTA 6 patch update 01.002.002 is live on PS5 and Xbox Series X | https://www.vice.com/en/article/gta-6-update-01-002-002-patch-notes/
@@ -15,6 +15,10 @@ sources:
   - Rockstar Support — Grand Theft Auto VI launch updates | https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s
 ---
 GTA 6 has its **first update since launch**. Version **01.002.002** (shown as 1.0.2.2 on Xbox) started rolling out on **Monday, 23 November** on PS5 and Xbox Series X/S, [VICE reports](https://www.vice.com/en/article/gta-6-update-01-002-002-patch-notes/). It's the third update overall, after the two that landed before launch.
+
+## Update, 30 November: the next patch is out
+
+Update **01.003.000** arrived on 30 November with a much longer list of fixes, including stuck weather and the Chapter 3 switch softlock. [Update 01.003.000 patch notes →](/news/gta-6-update-01-003-000-patch-notes-weather-softlock-fix/)
 
 ## Update, 26 November: no new patch yet, and the "25 November stutter fix" was fake
 

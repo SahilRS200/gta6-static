@@ -2,11 +2,12 @@
 title: GTA 6 Crashing on PS5 With Error CE-108255-1, or Freezing on Xbox? What Helps, and the First Patch
 description: GTA 6 crashing on PS5 with CE-108255-1? It continues after update 01.002.002; Sony India says it's investigating and offered one player a refund. Save by hand, clean the vents.
 date: 2026-11-19T17:38:00+05:30
-updated: 2026-11-30T15:38:00+05:30
+updated: 2026-11-30T17:37:00+05:30
 tags: [bugs, ps5, xbox, performance, patch, error-code]
 type: fix
 status: workaround
 sources:
+  - Push Square — GTA 6 PS5 patch 1.003 out now | https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here
   - Gizmodo — GTA VI is throwing error codes on some PS5 consoles | https://gizmodo.com/gta-vi-ps5-error-2000843112
   - Gizmodo — GTA VI crashing on PS5 means the PC version can't come soon enough | https://gizmodo.com/gta-vi-crashing-ps5-2000845327
   - UNILAD Tech — GTA 6 players report repeated PS5 crashes, official support guidance | https://www.uniladtech.com/gaming/playstation/gta-6-playstation-crash-fix-sony-support-831369-20261120
@@ -23,6 +24,10 @@ sources:
   - Sportskeeda — GTA 6 latest patch fails to resolve persistent CE-108255-1 error on PS5 | https://tech.sportskeeda.com/gaming-news/news-gta-6-latest-patch-fails-resolve-persistent-ce-108255-1-error-ps5
 ---
 Some players' GTA 6 sessions are ending with a freeze, a trip back to the home screen or, on PS5, the console switching itself off. Here's what's being reported and what players say helps. No story spoilers.
+
+## Update, 30 November, evening: update 01.003.000 has more crash fixes
+
+The second patch, **01.003.000**, fixes "a significant number" of crashes plus repeated black screens, Rockstar's notes say, but doesn't name CE-108255-1 ([Push Square](https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here)). Install it (1.178 GB on PS5) and see if the crashes stop. [Everything in the patch →](/news/gta-6-update-01-003-000-patch-notes-weather-softlock-fix/)
 
 ## Update, 30 November: Sony India is investigating, and offered a refund
 
