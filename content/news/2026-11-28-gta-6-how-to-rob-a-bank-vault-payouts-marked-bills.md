@@ -51,6 +51,6 @@ Smaller job, same Dye Pack Jammer: [how to rob ATMs with a winch →](/news/gta-
 - **Want no police at all?** Stick to low-security banks. The big ones pay more but always bring a police response.
 - **Watch the search circle on the minimap.** The police remember your car and your look, so change both: see our [wanted level guide](/news/gta-6-wanted-level-heat-system-explained/).
 - **Killing people hurts your [Criminal Profile](/news/gta-6-criminal-profile-honor-system-irredeemable-explained/).**
-- **Marked bills can't be spent.** Sell them to a fence; **Yasmani in Little Cuba** gives the best rate.
+- **Marked bills can't be spent.** Sell them to a fence; **Yasmani in Little Cuba** gives the best rate. More marked bills without a heist: the [giant crab's swamp lab](/news/gta-6-giant-crab-crab-lab-cleaves-password-crabshack-smg/) hides a $10,000 bag.
 
 Starting smaller? Our [store robbery guide](/news/gta-6-how-to-rob-a-store-safe-code-cameras-escape/) covers tills, safes and the beer bottle trick. Or [rob houses](/news/gta-6-how-to-rob-houses-break-in-snap-gun-snapmatic/), open from Chapter 1. Account full? [Raise the BuckMe limit](/news/gta-6-buckme-bank-limit-cant-deposit-money-family-savings/). Playing from India? Our [India hub](/gta-6-india/) has prices and fixes.

@@ -1,13 +1,15 @@
 ---
-title: GTA 6 PC Release Date — Still Not Announced; GTA 5 Steam Players Rise to 87,000 as PC Fans Wait
-description: GTA 6 is on PS5 and Xbox Series X/S only; Rockstar has not announced a PC date. GamesBeat reports early 2027 and a rumour says March 2027; neither is confirmed by Rockstar.
+title: GTA 6 PC Release Date — Still Not Announced; RDR2 Hits a Record 105,033 Steam Players as PC Fans Wait
+description: GTA 6 is on PS5 and Xbox Series X/S only; Rockstar has not announced a PC date. RDR2 just set a Steam record of 105,033 players. GamesBeat reports early 2027, unconfirmed.
 date: 2026-11-20T11:38:00+05:30
-updated: 2026-11-26T19:38:00+05:30
+updated: 2026-11-30T05:37:00+05:30
 tags: [pc, whats-next, gta-5, india, rumours]
 type: news
 sources:
   - PC Gamer — GTA 5's Steam concurrents have gone up rather than down now that GTA 6 is out | https://www.pcgamer.com/games/grand-theft-auto/gta-5s-steam-concurrents-have-gone-up-rather-than-down-now-that-gta-6-is-out-suggesting-a-lot-of-pc-players-are-waiting/
   - PC Gamer via Yahoo Tech — the same report, syndicated | https://tech.yahoo.com/gaming/articles/gta-5s-steam-concurrents-gone-220043170.html
+  - PC Gamer — GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever | https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/
+  - RDR2.org — Red Dead Redemption 2 just hit its biggest Steam player count ever | https://www.rdr2.org/news/red-dead-redemption-2-just-hit-its-biggest-steam-player-count-ever/
   - XDA Developers — That viral GTA 6 PC port video is a hoax | https://www.xda-developers.com/that-viral-gta-6-pc-port-video-hoax-made-from-recycled-gta-5-footage/
   - GTA BOOM — GamesBeat reports GTA 6 PC version targets Q1 2027 | https://www.gtaboom.com/gamesbeat-reports-gta-6-will-hit-pc-in-early-2027
   - GameGPU — GTA 6 will be released on PC in March 2027 (leak claim) | https://en.gamegpu.com/news/igry/gta-6-vyjdet-na-pk-v-marte-2027-goda-vmeste-s-zapuskom-gta-6-online
@@ -15,8 +17,10 @@ sources:
 ---
 **Short answer: there is no GTA 6 PC release date.** GTA 6 launched on 19 November (12:00 AM IST in India) on PS5 and Xbox Series X/S only, and Rockstar has not announced a PC version or a date. If you game on a PC, as a huge share of Indian players do, you are still waiting.
 
-## What the PC crowd is doing meanwhile: playing GTA 5
+## What the PC crowd is doing meanwhile: playing older Rockstar games
 
+- **New (29 November): Red Dead Redemption 2 broke its Steam record.** It peaked at **105,033 players at once**, beating its old high of 99,993 from February 2025, RDR2.org reports; PC Gamer puts it down to GTA 6 FOMO among PC players ([RDR2.org](https://www.rdr2.org/news/red-dead-redemption-2-just-hit-its-biggest-steam-player-count-ever/), [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/)).
+- **A sale helped.** RDR2 is **75% off on Steam** for Black Friday ($14.99 in the US) until **7 December**, though the same cut in October didn't set a record ([RDR2.org](https://www.rdr2.org/news/red-dead-redemption-2-just-hit-its-biggest-steam-player-count-ever/)). Check the ₹ price on Steam before you buy. Playing GTA 6 too? Its [Arthur Morgan hat easter egg](/news/gta-6-arthur-morgan-hat-rdr2-easter-egg-port-gellhorn-yard-sale/) is a nod to RDR2.
 - **GTA 5 on Steam went up, not down.** It hit a peak of about **87,000 players at once** in the day after GTA 6 launched, almost 10% higher than in October, PC Gamer reports citing SteamDB. The 13-year-old game usually averages about 40,000 to 50,000 players at a time ([PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/gta-5s-steam-concurrents-have-gone-up-rather-than-down-now-that-gta-6-is-out-suggesting-a-lot-of-pc-players-are-waiting/)).
 - PC Gamer reads that as a lot of PC players waiting for Rockstar rather than buying a console.
 
