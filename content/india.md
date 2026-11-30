@@ -1,6 +1,6 @@
 ---
-updated: 2026-11-30T11:38:00+05:30
-headline: India's first GTA 6 sales number — about 2.38 lakh PlayStation copies in the first 3 days, Sensor Tower estimates.
+updated: 2026-11-30T15:38:00+05:30
+headline: Sony India acknowledges GTA 6's CE-108255-1 crash on PS5 and offers an affected player a refund.
 price: ₹5,999 Standard · ₹7,499 Ultimate on PlayStation Store India
 ---
 ## 🛒 Buy it
@@ -14,6 +14,7 @@ price: ₹5,999 Standard · ₹7,499 Ultimate on PlayStation Store India
 ## 🎮 PS5 and Xbox
 
 - **About 2.38 lakh PlayStation copies sold in India in 3 days,** Sensor Tower estimates for 19–21 November. Rockstar hasn't given an official India figure. [The India numbers →](/news/gta-6-india-sales-238000-ps5-copies-3-days-sensor-tower/)
+- **Crashing with CE-108255-1? Sony India is investigating.** It told one PS5 player London had no more fixes and offered a refund under the faulty-content rule; it's case by case. [Can you get one →](/news/gta-6-ce-108255-1-sony-india-refund-ps5-crash/)
 - **PS5 switching off mid-game?** Some owners report shutdowns in long GTA 6 sessions; it's unconfirmed and Sony hasn't commented. Clean the vents, take breaks in a warm room, save by hand. [What helps →](/news/gta-6-crashing-freezing-ps5-overheating-xbox-fix/)
 - **PS5 stock is tight.** Vijay Sales says stock sold out within three to four days, with waits of 15–20 days. [The numbers →](/news/gta-6-india-ps5-demand-vijay-sales-amazon-searches/)
 - **39 million players on PS5 in four days:** Sony calls GTA 6 the biggest launch in PlayStation history, and says 70% of new PS5s played it first. Take-Two puts day-one sales at $3.79 billion, and analysts estimate 44.9 million (Alinea) to 47.8 million (Sensor Tower) copies by 22 November. [Sony's numbers →](/news/gta-6-39-million-ps5-players-biggest-playstation-launch/) · [The estimate →](/news/gta-6-45-million-copies-sold-4-days-alinea-estimate/)
