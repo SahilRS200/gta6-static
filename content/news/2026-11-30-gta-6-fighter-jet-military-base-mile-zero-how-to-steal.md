@@ -41,3 +41,5 @@ Want a fighter jet in GTA 6? You don't need a mission or a key: you need to brea
 No guide has found a way to store the jet yet. The Rhino tank is too big for any garage, so treat both as a one-time joyride ([GamesFuze](https://gamesfuze.com/guides/gta-6-how-to-find-fighter-jet-and-tank-and-steal-them/)). For a quieter first flight, grab a free seaplane or helicopter instead: [first plane and helicopter guide →](/news/gta-6-first-plane-helicopter-location-how-to-fly-early/)
 
 For a tank you can actually keep, see the [free tank in the President's bunkers →](/news/gta-6-free-tank-secret-bunker-codes-presidents-bunker/)
+
+Want to go in quietly instead? A stealth run through a base hangar went viral: [the 31-million-view clip →](/news/gta-6-stealth-hangar-raid-clip-31-million-views/)

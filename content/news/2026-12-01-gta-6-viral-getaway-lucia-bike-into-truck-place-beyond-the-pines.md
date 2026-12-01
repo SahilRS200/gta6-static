@@ -27,4 +27,4 @@ Notebookcheck points out that Rockstar wanted robberies and police chases to beh
 - **Know what triggers heat.** See [how GTA 6's wanted level works](/news/gta-6-wanted-level-heat-system-explained/) and our [store robbery guide](/news/gta-6-how-to-rob-a-store-safe-code-cameras-escape/).
 - **Save first.** Losing cash on a botched getaway hurts; [save by hand](/news/gta-6-how-to-save-manual-save-crash-lost-progress/) before you try it.
 
-More from players in India and beyond on the [GTA 6 India hub](/gta-6-india/).
+Another viral clip: [Jason clears a military hangar without an alarm, seen 31 million times →](/news/gta-6-stealth-hangar-raid-clip-31-million-views/). More from players in India and beyond on the [GTA 6 India hub](/gta-6-india/).

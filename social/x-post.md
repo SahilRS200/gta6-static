@@ -1,14 +1,14 @@
 ---
-slot: 2026-12-01T12:37:00+05:30
-source: /news/gta-6-viral-getaway-lucia-bike-into-truck-place-beyond-the-pines/
+slot: 2026-12-01T14:38:00+05:30
+source: /news/gta-6-stealth-hangar-raid-clip-31-million-views/
 ---
-This GTA 6 getaway is pure cinema 🎬
+GTA 6 just turned into a stealth game 🥷
 
-Lucia bikes into a truck, Jason drives off. 7M+ views.
+Jason clears a military hangar, no alarm. 31M+ views.
 
 Also:
-🎥 A Ryan Gosling film escape
-🔄 Uses the character switch
+🎖️ Ghost-style gear
+🇯🇵 A Japanese player's clip
 💾 Save first
 
 Full guide: gta6info (link in bio)

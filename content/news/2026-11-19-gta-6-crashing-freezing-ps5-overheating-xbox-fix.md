@@ -2,11 +2,12 @@
 title: GTA 6 Crashing on PS5 With Error CE-108255-1, or Freezing on Xbox? What Helps, and the First Patch
 description: GTA 6 crashing on PS5 with CE-108255-1? It continues after update 01.002.002; Sony India says it's investigating and offered one player a refund. Save by hand, clean the vents.
 date: 2026-11-19T17:38:00+05:30
-updated: 2026-11-30T17:37:00+05:30
+updated: 2026-12-01T14:37:00+05:30
 tags: [bugs, ps5, xbox, performance, patch, error-code]
 type: fix
 status: workaround
 sources:
+  - VGTimes — Repair shop stops taking in PS5 and Xbox consoles after GTA 6 breakdown surge | https://vgtimes.com/gaming-news/176338-modibox-stops-accepting-ps5-and-xbox-repairs-after-gta-vi-breakdown-surge.html
   - Push Square — GTA 6 PS5 patch 1.003 out now | https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here
   - Gizmodo — GTA VI is throwing error codes on some PS5 consoles | https://gizmodo.com/gta-vi-ps5-error-2000843112
   - Gizmodo — GTA VI crashing on PS5 means the PC version can't come soon enough | https://gizmodo.com/gta-vi-crashing-ps5-2000845327
@@ -24,6 +25,12 @@ sources:
   - Sportskeeda — GTA 6 latest patch fails to resolve persistent CE-108255-1 error on PS5 | https://tech.sportskeeda.com/gaming-news/news-gta-6-latest-patch-fails-resolve-persistent-ce-108255-1-error-ps5
 ---
 Some players' GTA 6 sessions are ending with a freeze, a trip back to the home screen or, on PS5, the console switching itself off. Here's what's being reported and what players say helps. No story spoilers.
+
+## Update, 1 December: a repair shop stops taking consoles
+
+- **Booked until March 2027.** Modibox, the Polish repair shop where technician Modyfikator89 works, has stopped accepting PS5 and Xbox Series X/S repairs for the rest of 2026, with its four technicians booked up until March ([VGTimes](https://vgtimes.com/gaming-news/176338-modibox-stops-accepting-ps5-and-xbox-repairs-after-gta-vi-breakdown-surge.html)).
+- **What comes in.** Older PS5s and Slims with overheating, failed SSDs or no power; Xbox units that shut down or won't install updates. He measured a PS5 drawing up to 274 W in GTA 6; another test found about 228 W (VGTimes).
+- **Not proof the game breaks consoles.** The technician blames worn cooling in older hardware that long, demanding sessions expose; Rockstar and Sony haven't said GTA 6 harms hardware. Keep the vents clean and take breaks.
 
 ## Update, 30 November, evening: update 01.003.000 has more crash fixes
 
