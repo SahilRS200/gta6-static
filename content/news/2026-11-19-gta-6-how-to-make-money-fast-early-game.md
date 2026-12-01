@@ -2,13 +2,14 @@
 title: GTA 6 Money Guide — How to Make Money Fast Early, From Shipwreck Dives to Selling Cars
 description: Broke in GTA 6? The best early money comes from shipwreck dives (about $1,400 for the first wreck), raiding gang hideouts and selling cars. Check your mailbox too. Spoiler-free.
 date: 2026-11-19T13:38:00+05:30
-updated: 2026-11-21T16:38:00+05:30
+updated: 2026-12-01T20:37:00+05:30
 tags: [money, tips, guide, gameplay, ps5, xbox]
 type: guide
 sources:
   - Vice — How to make money fast in GTA 6 | https://www.vice.com/en/article/gta-6-how-to-make-money-fast/
   - ComicBook — GTA 6: how to make money early in the game | https://comicbook.com/gaming/feature/gta-6-how-to-make-money-early-in-the-game/
   - Outputlag — GTA 6 money guide | https://outputlag.com/guides/gta-6-make-money-fast/
+  - GAMINGbible — GTA 6 players can make $14,000 in easy cash at this hidden location | https://www.gamingbible.com/news/gta-6-hidden-warehouse-14000-easy-money-location-951211-20261120
 ---
 GTA 6 has been out in India since **12:00 AM IST**, and the first complaint after "my PS5 is loud" is "I have no money." Early on you usually hold only **a few thousand dollars** of in-game cash at a time ([ComicBook](https://comicbook.com/gaming/feature/gta-6-how-to-make-money-early-in-the-game/)). Guides written in the first day agree on a handful of reliable earners. **No story spoilers below**, only the jobs and side activities the game opens up in its first hours.
 
@@ -22,6 +23,7 @@ GTA 6 has been out in India since **12:00 AM IST**, and the first complaint afte
 
 ## Don't miss these
 
+- **Loot the Apollo Aggregates warehouse (about $14,000).** This out-of-the-way warehouse near Hamlet in South Vice-Dale County is full of marked bills, drugs, weapons, stolen goods and a trading card, and no mission is needed. It isn't cash: you sell the goods to Brian or Donnie, so bring a car with space and expect more than one trip ([GAMINGbible](https://www.gamingbible.com/news/gta-6-hidden-warehouse-14000-easy-money-location-951211-20261120)).
 - **Ask the parrot.** Behind Three Sheets Liquor in Key Lento, a caged parrot points you to a vent with about $1,200–1,300, after Shirley's rum errand. [Where →](/news/gta-6-talking-parrot-hidden-cash-three-sheets-liquor/)
 - **Wait for the jet-ski dog.** Float alone in Gambit Bay for about 5 minutes and Cool Dog rides up, takes you to his island and digs up $1,200. [How →](/news/gta-6-cool-dog-lucky-dog-jet-ski-1200-cash/)
 - **Check your mailbox.** Mission pay and fence money often lands in the **mailbox outside your house**, not in your hand. Check it whenever you leave home ([Outputlag](https://outputlag.com/guides/gta-6-make-money-fast/)).

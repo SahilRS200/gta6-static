@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-01T18:39:00+05:30
-source: /news/gta-6-palm-hunt-turtle-beach-25000-contest-palm-tree/
+slot: 2026-12-01T20:37:00+05:30
+source: /news/gta-6-dog-mourns-owner-npc-killed-howls/
 ---
-A GTA 6 palm tree worth $25,000? 🌴
+GTA 6's saddest detail 🐕
 
-Turtle Beach's Palm Hunt: snap the palm closest to its logo by 10 Dec.
+Kill a dog walker and the dog stays: a 30-second clip shows it lie down by the body.
 
 Also:
-📸 One tree fully in frame
-🔁 Up to 3 palms a day
-🇮🇳 India? Check the rules
+🐺 Wait and it howls
+🤐 Rockstar hasn't commented
+💔 Players are split
 
 Full guide: gta6info (link in bio)
 
