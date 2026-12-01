@@ -25,4 +25,4 @@ Some find it one of the most affecting small touches in the game; others say it 
 - **Want to avoid it?** Leave dog walkers alone. GTA 6 also tracks how you treat people through your [criminal profile](/news/gta-6-criminal-profile-honor-system-irredeemable-explained/).
 - **Prefer happier dogs?** Go and find the [jet-ski Cool Dog for $1,200](/news/gta-6-cool-dog-lucky-dog-jet-ski-1200-cash/).
 
-Related: [all the Easter eggs we've covered](/news/gta-6-easter-eggs-fast-furious-car-tower-egg-cutscene/) · [GTA 6 in India](/gta-6-india/)
+Related: [all the Easter eggs we've covered](/news/gta-6-easter-eggs-fast-furious-car-tower-egg-cutscene/) · [the Asmongold look-alike billboard](/news/gta-6-asmongold-billboard-freeway-flasher-easter-egg/) · [GTA 6 in India](/gta-6-india/)

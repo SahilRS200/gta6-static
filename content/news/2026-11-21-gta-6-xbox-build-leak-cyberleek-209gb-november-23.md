@@ -1,11 +1,12 @@
 ---
-title: GTA 6 Xbox Build Leak — Fan PC Ports Now Reach Gameplay at About 20 FPS, and a Private 2-Player Mod
-description: Unofficial GTA 6 PC ports built on the leaked Xbox build now reach gameplay at about 20 FPS, with glitches; a 2-player mod is private. Take-Two's DMCA hit 3,007 repos. Don't download.
+title: GTA 6 Xbox Build Leak — Fan PC Ports Near Playable, but the Leading One Runs Only on AMD Cards
+description: Fan GTA 6 PC ports built on the stolen Xbox build are nearly playable; the leading one, ReVIctory, runs only on AMD cards. Take-Two removed 3,000+ repos. Do not download.
 date: 2026-11-21T08:36:00+05:30
-updated: 2026-11-28T05:38:00+05:30
+updated: 2026-12-01T08:37:00+05:30
 tags: [leaks, pc, scam, malware]
 type: news
 sources:
+  - Decrypt — "We're entering endgame": GTA 6 PC ports are nearly playable | https://decrypt.co/384250/were-entering-endgame-gta-6-pc-ports-are-nearly-playable
   - heise online — GTA 6 on PC: community ports become almost playable | https://www.heise.de/news/GTA-6-Inoffizieller-PC-Port-macht-grosse-Fortschritte-11539997.html
   - VGTimes — Unofficial GTA 6 PC port is now live with a dedicated launcher | https://vgtimes.com/gaming-news/176004-unofficial-gta-6-pc-port-is-now-live-with-a-dedicated-launcher.html
   - LevelUp — Modders create a 2-player mode for an unofficial GTA 6 PC port | https://www.levelup.com/en/news/modders-create-multiplayer-mode-for-grand-theft-auto-6-in-an-unofficial-pc-port-allowing-up-to-2-players-to-explore-vice-city-together/
@@ -26,6 +27,13 @@ sources:
   - TweakTown — Cyberleek claims modders could get GTA 6 running on PC within a week | https://www.tweaktown.com/news/114815/cyberleek-claims-modders-could-get-gta-6-running-on-pc-within-a-week-after-reported-xbox-build-leak/index.html
 ---
 A hacker calling itself **Cyberleek** says it has put most of a **GTA 6 Xbox build** online and is holding back the one file needed to run it. It is the biggest piracy threat since launch, and it will reach Indian Telegram groups and "free download" sites fast. **Short version: it isn't playable, it isn't safe, and it isn't a PC version.** No story spoilers here.
+
+## Update, Tuesday 1 December: "entering the endgame", but still AMD-only and still stolen
+
+- **One port leads.** Decrypt reports that several fan ports are now at least partly playable, according to a port tracker. The most playable, **ReVIctory**, is incomplete and **runs only on AMD graphics cards** for now; Nvidia support is still being worked on ([Decrypt](https://decrypt.co/384250/were-entering-endgame-gta-6-pc-ports-are-nearly-playable)).
+- **Frame rates come with fine print.** One developer showed **30 FPS** at 16:9 and 180 FPS only with frame generation; Decrypt notes such numbers often cover only some sections and need high-end hardware. A developer also claims multiplayer works, which no one outside the group has shown.
+- **The projects have moved off GitHub** to privacy-focused platforms after Take-Two removed more than 3,000 repositories. Take-Two calls the "bring your own files" approach "intentionally misleading" ([Decrypt](https://decrypt.co/384250/were-entering-endgame-gta-6-pc-ports-are-nearly-playable)).
+- **Same advice:** skip every "GTA 6 PC download". Rockstar still has no PC release date.
 
 ## Update, Saturday 28 November: ports now reach gameplay, and a private 2-player mod
 
