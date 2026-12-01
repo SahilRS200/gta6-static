@@ -1,16 +1,16 @@
 ---
-slot: 2026-11-30T22:38:00+05:30
-source: /news/gta-6-ce-108255-1-sony-india-refund-ps5-crash/
+slot: 2026-12-01T06:39:00+05:30
+source: /news/gta-6-circana-61-percent-ps5-players-8-hours-launch-day/
 ---
-GTA 6 PS5 crash? Refunds possible 😤
+GTA 6 took over consoles 🎮
 
-Sony India offered one CE-108255-1 player a refund. Case by case.
+40%+ of all US PS5 and Xbox play time in launch week, Circana says. Next game: 7%.
 
 Also:
-🛠️ Install update 01.003.000
-💾 Save by hand often
-📩 Quote the code to Support
+📊 58% of US PS5 weekly players
+🕹️ Day one: 61%
+⏱️ Only 3 days of sales
 
 Full guide: gta6info (link in bio)
 
-#GTA6 #GTAVI #ViceCity #PS5 #IndianGaming
+#GTA6 #GTAVI #ViceCity #PS5 #Xbox #IndianGaming

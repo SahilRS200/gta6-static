@@ -33,4 +33,6 @@ Your progress in the story doesn't matter: he can turn up at any point ([Insider
 - **Already out at sea?** Pair it with [treasure diving](/news/gta-6-treasure-diving-scuba-kenton-shipwrecks/) for more early money.
 - **Want to record it?** Use [Photo Mode](/news/gta-6-photo-mode-photo-studio-selfie-how-to/) or your console's capture button; on Xbox, check your [clip auto-upload setting](/news/gta-6-xbox-ban-auto-upload-clips-turn-off/) first.
 
+Related: [what happens to a dog if its owner dies](/news/gta-6-dog-mourns-owner-npc-killed-howls/).
+
 More easy cash in our [GTA 6 money guide](/news/gta-6-how-to-make-money-fast-early-game/), and more odd finds in [GTA 6 discoveries](/news/gta-6-discoveries-bigfoot-pinkpantheress-radio/). Playing from India? See the [India hub](/gta-6-india/).
