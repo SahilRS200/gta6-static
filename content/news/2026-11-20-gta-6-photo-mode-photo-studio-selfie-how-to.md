@@ -26,6 +26,8 @@ It is available from **Lucia's prologue**; you don't need to unlock anything ([B
 
 **What you can't do:** change the **time of day or the weather** ([Beebom](https://beebom.com/gta-6-photo-mode/), [Insider Gaming](https://insider-gaming.com/does-gta-6-have-photomode-photo-studio-how-to/)). Want golden hour? Sleep in a safehouse bed and wake up in the evening ([how to sleep and skip time](/news/gta-6-how-to-sleep-skip-time-day-length/)). Photo Studio also works in cutscenes, but some options show "Currently Unavailable" there.
 
+Put it to use: Turtle Beach's [Palm Hunt contest pays $25,000 for the in-game palm that best matches its logo →](/news/gta-6-palm-hunt-turtle-beach-25000-contest-palm-tree/) (1–10 December).
+
 ## Saving your shot
 
 Select **Save Photo**, or hide the menu and use your console's own screenshot button (Create on PS5, Share on Xbox). Saved shots show up in the phone's **Gallery** app ([Beebom](https://beebom.com/gta-6-photo-mode/)).

@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-01T16:37:00+05:30
-source: /news/gta-6-stuck-in-traffic-drive-at-night-motorcycle-downgrade-claims/
+slot: 2026-12-01T18:39:00+05:30
+source: /news/gta-6-palm-hunt-turtle-beach-25000-contest-palm-tree/
 ---
-Stuck in GTA 6 traffic again? 🚗
+A GTA 6 palm tree worth $25,000? 🌴
 
-Drive at night: players say the roads empty after dark.
+Turtle Beach's Palm Hunt: snap the palm closest to its logo by 10 Dec.
 
 Also:
-🏍️ Bikes slip through jams
-🛠️ Patch "downgrade"? Unconfirmed
-💸 Crashes cost repairs
+📸 One tree fully in frame
+🔁 Up to 3 palms a day
+🇮🇳 India? Check the rules
 
 Full guide: gta6info (link in bio)
 
