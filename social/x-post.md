@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-01T14:38:00+05:30
-source: /news/gta-6-stealth-hangar-raid-clip-31-million-views/
+slot: 2026-12-01T16:37:00+05:30
+source: /news/gta-6-stuck-in-traffic-drive-at-night-motorcycle-downgrade-claims/
 ---
-GTA 6 just turned into a stealth game 🥷
+Stuck in GTA 6 traffic again? 🚗
 
-Jason clears a military hangar, no alarm. 31M+ views.
+Drive at night: players say the roads empty after dark.
 
 Also:
-🎖️ Ghost-style gear
-🇯🇵 A Japanese player's clip
-💾 Save first
+🏍️ Bikes slip through jams
+🛠️ Patch "downgrade"? Unconfirmed
+💸 Crashes cost repairs
 
 Full guide: gta6info (link in bio)
 
