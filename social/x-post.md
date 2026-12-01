@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-01T20:37:00+05:30
-source: /news/gta-6-dog-mourns-owner-npc-killed-howls/
+slot: 2026-12-01T22:37:00+05:30
+source: /news/gta-6-evergreen-cabin-code-7304-leonidan-supremacy-mystery/
 ---
-GTA 6's saddest detail 🐕
+GTA 6 puzzle hunt cracked 🔐
 
-Kill a dog walker and the dog stays: a 30-second clip shows it lie down by the body.
+Code 7304 opens Evergreen Cabin's locked room: $60,000+ in jewellery.
 
 Also:
-🐺 Wait and it howls
-🤐 Rockstar hasn't commented
-💔 Players are split
+📸 Photograph 2 emails first
+🗡️ Tallaloko Knife inside
+⏳ After Chapter 2
 
 Full guide: gta6info (link in bio)
 
