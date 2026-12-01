@@ -1,16 +1,16 @@
 ---
-slot: 2026-12-01T08:38:00+05:30
-source: /news/gta-6-asmongold-billboard-freeway-flasher-easter-egg/
+slot: 2026-12-01T10:38:00+05:30
+source: /news/gta-6-bonnie-and-clyde-easter-egg-martha-lyle-revolver-vamos/
 ---
-Asmongold is in GTA 6? 😂
+GTA 6 has its own Bonnie and Clyde 🔫
 
-Players say a "Freeway Flasher" billboard sketch looks just like him.
+A Lummox County shed hides their free getaway car and 2 unique guns.
 
 Also:
-🎙️ "So now even I'm in GTA 6"
-💇 Too much hair, he jokes
-🤐 Rockstar hasn't confirmed it
+🚗 Revolver in the trunk
+🔥 1922 pistol up a chimney
+🃏 A trading card too
 
 Full guide: gta6info (link in bio)
 
-#GTA6 #GTAVI #ViceCity #IndianGaming
+#GTA6 #GTAVI #ViceCity #PS5 #Xbox #IndianGaming

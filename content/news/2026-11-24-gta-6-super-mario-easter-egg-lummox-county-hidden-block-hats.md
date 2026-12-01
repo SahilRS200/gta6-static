@@ -34,4 +34,4 @@ GTA 6 hides a nod to Nintendo's plumbers: **an invisible block above some ruins 
 
 ## More secrets
 
-Related: the [Vice City portal and Tommy Vercetti's shirt](/news/gta-6-vice-city-portal-tommy-vercetti-shirt-easter-egg/), the [unkillable NPC](/news/gta-6-unkillable-npc-key-lento-radio-tower-sniper/), the [self-aware NPC](/news/gta-6-self-aware-npc-belville-garage-simulation-conspiracy-board/) and [every Easter egg so far](/news/gta-6-easter-eggs-fast-furious-car-tower-egg-cutscene/). Playing from India? Start at the [India hub](/gta-6-india/).
+Same county: [Martha and Lyle's Bonnie and Clyde hideout, with a free car and two unique guns](/news/gta-6-bonnie-and-clyde-easter-egg-martha-lyle-revolver-vamos/). Related: the [Vice City portal and Tommy Vercetti's shirt](/news/gta-6-vice-city-portal-tommy-vercetti-shirt-easter-egg/), the [unkillable NPC](/news/gta-6-unkillable-npc-key-lento-radio-tower-sniper/), the [self-aware NPC](/news/gta-6-self-aware-npc-belville-garage-simulation-conspiracy-board/) and [every Easter egg so far](/news/gta-6-easter-eggs-fast-furious-car-tower-egg-cutscene/). Playing from India? Start at the [India hub](/gta-6-india/).
