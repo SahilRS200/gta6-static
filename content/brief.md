@@ -1,11 +1,12 @@
 ---
-updated: 2026-12-02T22:38:00+05:30
+updated: 2026-12-03T00:38:00+05:30
 headline: GTA 6 hides a Scarface Easter egg: one Ocean Beach door, noon to 2 PM, and the Little Friend SMG
-search: [CE-108255-1, Scarface, downgrade, Christmas]
+search: [CE-108255-1, Scarface, Ganado, downgrade]
 ---
 ## ✅ Try this today
 
 - **The Scarface Easter egg gets you the Little Friend SMG.** Opposite Sandy Muscles Gym in Ocean Beach, between 12 and 2 PM in-game: knock, leave by the back stairs, come back. [Step by step →](/news/gta-6-scarface-easter-egg-little-friend-smg-ocean-beach/)
+- **Jason's '70 Ganado isn't gone.** Finish the story, either ending, and his Chapter 1 truck waits in McClane Garage, which becomes extra car storage. [Where to find it →](/news/gta-6-jasons-ganado-truck-back-after-story-mcclane-garage/)
 
 ## 🔥 Hot in India
 
@@ -19,4 +20,3 @@ search: [CE-108255-1, Scarface, downgrade, Christmas]
 ## 🌍 Around the world
 
 - **A surprise Thanksgiving ad hit GTA 6's radio** with no patch note. Christmas content is only a fan theory so far. [What we know →](/news/gta-6-thanksgiving-radio-ad-christmas-content-uncle-jacks/)
-- **About 7,800 fake "GTA 6 PC" projects gone** from GitHub after Take-Two's DMCA notices. [What to know →](/news/gta-6-pc-port-github-dmca-7800-repositories-take-two/)
