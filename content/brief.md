@@ -1,18 +1,17 @@
 ---
-updated: 2026-12-02T16:37:00+05:30
-headline: Reached GTA 6 Chapter 3? 7 things to grab before The Cartel Heist, including a free car and Yago's races
-search: [Chapter 3, PC port, CE-108255-1, money glitch]
+updated: 2026-12-02T18:40:00+05:30
+headline: No GTA 6 graphics downgrade: Digital Foundry tested the patch on 3 consoles and blames the weather
+search: [downgrade, CE-108255-1, Randy, Chapter 3]
 ---
 ## 🔥 Hot in India
 
-- **Chapter 3 checklist: finish these before The Cartel Heist.** Crack the apartment laptop for a free Growler, race Yago and deal with Halifax first; some of it locks in Chapter 4. [The checklist →](/news/gta-6-chapter-3-checklist-before-cartel-heist-chapter-4/)
-- **About 7,800 fake "GTA 6 PC" projects gone.** Take-Two's DMCA notices hit GitHub on 1 December. GTA 6 is still PS5 and Xbox only, so skip any PC download. [What to know →](/news/gta-6-pc-port-github-dmca-7800-repositories-take-two/)
+- **Digital Foundry: the patch didn't downgrade GTA 6.** Same textures, shadows and crowds on PS5 Pro, PS5 and Xbox Series X; the fixed weather makes skies cloudier. [The verdict →](/news/gta-6-graphics-downgrade-after-update-ps5-pro-blurry-textures/)
 - **CE-108255-1 crashes in India.** Sony India offered one PS5 player a refund, case by case. [What helps →](/news/gta-6-ce-108255-1-sony-india-refund-ps5-crash/)
 
 ## ✅ Try this today
 
-- **The stash bag money glitch got a save-reload twist.** Store a maxed bag in your car, save, reload: players report a copy appears. Keep a spare save. [How it works →](/news/gta-6-money-glitch-red-barn-unlimited-cash/)
-- **Still in Chapter 2? Don't rush Checking Out.** Sell trunk goods, have $15,000 and save in a spare slot. [The checklist →](/news/gta-6-chapter-2-checklist-before-checking-out-motel/)
+- **Randy's Wish List pays about $196,000.** Fifteen cars, up to $20,200 each if you deliver them clean, then a free Tempesta. [All 15 cars →](/news/gta-6-randys-wish-list-all-15-cars-locations-payouts/)
+- **In Chapter 3? Don't rush The Cartel Heist.** Grab the free Growler and race Yago first. [The checklist →](/news/gta-6-chapter-3-checklist-before-cartel-heist-chapter-4/)
 
 ## 🛠️ Fix of the day
 
@@ -20,4 +19,4 @@ search: [Chapter 3, PC port, CE-108255-1, money glitch]
 
 ## 🌍 Around the world
 
-- **The $25,000 Palm Hunt** runs to 10:29 AM IST on 11 December; India's eligibility isn't confirmed. [How to enter →](/news/gta-6-palm-hunt-turtle-beach-25000-contest-palm-tree/)
+- **About 7,800 fake "GTA 6 PC" projects gone** from GitHub after Take-Two's DMCA notices. There's still no PC version. [What to know →](/news/gta-6-pc-port-github-dmca-7800-repositories-take-two/)

@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-02T16:38:00+05:30
-source: /news/gta-6-chapter-3-checklist-before-cartel-heist-chapter-4/
+slot: 2026-12-02T18:40:00+05:30
+source: /news/gta-6-graphics-downgrade-after-update-ps5-pro-blurry-textures/
 ---
-GTA 6 Chapter 3? Don't start The Cartel Heist yet 🛑
+GTA 6 got downgraded? Nope 🔍
 
-7 things first; some lock in Chapter 4
+Digital Foundry tested 3 consoles: no change
 
 Also:
-🚗 Laptop codes = free Pfister Growler
-🏁 Race Yago before the heist
-💾 Save in a spare slot
+☁️ It's the fixed weather
+📺 Blurry? Reset PS5 HDR
+🛠️ Check TV HDMI mode
 
 Full guide: gta6info (link in bio)
 

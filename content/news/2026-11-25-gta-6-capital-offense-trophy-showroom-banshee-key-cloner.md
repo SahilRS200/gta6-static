@@ -29,4 +29,6 @@ sources:
 - Smashing out of a showroom in a stolen car will draw the police: [how to lose them](/news/gta-6-wanted-level-heat-system-explained/).
 - Make a manual save before you try, so a messy getaway doesn't cost you progress.
 
+The Banshee is one of 15 cars on Randy's list: [where to find the rest and what each pays →](/news/gta-6-randys-wish-list-all-15-cars-locations-payouts/)
+
 Going for the Platinum? [The full GTA 6 trophy list and the possible missable →](/news/gta-6-trophy-list-platinum-missable-trophy-guide/) · [Another hidden trophy: the UFO →](/news/gta-6-ufo-location-truth-is-out-there-trophy/) · [All guides](/guides/)
