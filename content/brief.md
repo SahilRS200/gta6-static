@@ -1,7 +1,7 @@
 ---
-updated: 2026-12-02T18:40:00+05:30
+updated: 2026-12-02T20:38:00+05:30
 headline: No GTA 6 graphics downgrade: Digital Foundry tested the patch on 3 consoles and blames the weather
-search: [downgrade, CE-108255-1, Randy, Chapter 3]
+search: [downgrade, CE-108255-1, Christmas, Randy]
 ---
 ## 🔥 Hot in India
 
@@ -10,6 +10,7 @@ search: [downgrade, CE-108255-1, Randy, Chapter 3]
 
 ## ✅ Try this today
 
+- **GTA 6's radio got a surprise Thanksgiving ad.** It plays on WKTT, wasn't there at launch and came with no patch note. Christmas content is only a fan theory so far. [What we know →](/news/gta-6-thanksgiving-radio-ad-christmas-content-uncle-jacks/)
 - **Randy's Wish List pays about $196,000.** Fifteen cars, up to $20,200 each if you deliver them clean, then a free Tempesta. [All 15 cars →](/news/gta-6-randys-wish-list-all-15-cars-locations-payouts/)
 - **In Chapter 3? Don't rush The Cartel Heist.** Grab the free Growler and race Yago first. [The checklist →](/news/gta-6-chapter-3-checklist-before-cartel-heist-chapter-4/)
 

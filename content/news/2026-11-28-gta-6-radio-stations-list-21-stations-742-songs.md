@@ -41,4 +41,6 @@ The rest: AfroBank FM (31), Stockyard FM (37), Cocoteo FM (30), CircoLoco Record
 - **Streaming on YouTube?** Licensed radio songs can still draw copyright claims, even with the mute setting on. See [how to avoid YouTube strikes and claims →](/news/gta-6-youtube-strikes-copyright-claims-streamers-nudity-mute-music/)
 - **Liked a song?** Part of the soundtrack is on streaming services as [GTA 6's 57-song album, now No. 1 on the Billboard 200 →](/news/gta-6-soundtrack-album-34-songs-justice-score-december-11/)
 
+- **Heard a Thanksgiving ad on WKTT?** It wasn't there at launch, and players think Christmas content could be next. [What we know →](/news/gta-6-thanksgiving-radio-ad-christmas-content-uncle-jacks/)
+
 Related: [car controls and radio shortcuts](/news/gta-6-car-controls-shortcuts-radio-headlights-double-tap/) · [Weird Al on Vice City FM and other discoveries](/news/gta-6-discoveries-bigfoot-pinkpantheress-radio/) · [every guide](/guides/)
