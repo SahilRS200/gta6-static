@@ -2,9 +2,10 @@
 title: GTA 6 Update 01.003.000 Patch Notes — Weather, Chapter 3 Softlock and Crash Fixes (1.18 GB on PS5)
 description: GTA 6 update 01.003.000 is out on PS5 (1.178 GB) and Xbox (2.34 GB): fixes for stuck weather, the Chapter 3 character-switch softlock, crashes, autosave warnings and blurry roads.
 date: 2026-11-30T17:37:00+05:30
-updated: 2026-12-01T00:38:00+05:30
+updated: 2026-12-02T08:38:00+05:30
 tags: [patch, bugs, ps5, xbox, weather, softlock]
 sources:
+  - RockstarINTEL — GTA VI's latest update includes 2 secret gameplay improvements | https://rockstarintel.com/gta-vis-latest-update-includes-2-secret-gameplay-improvements/
   - VGTimes — GTA 6 money-duplication glitch still works after latest update | https://vgtimes.com/gaming-news/176286-gta-6-money-duplication-glitch-still-works-after-latest-update.html
   - Push Square — GTA 6 PS5 patch 1.003 out now | https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here
   - VICE — GTA 6 update 1.003.000 is live today | https://www.vice.com/en/article/gta-6-update-1-003-000-patch-notes/
@@ -44,6 +45,13 @@ In our words, from Rockstar's notes as reported by [Push Square](https://www.pus
 - **Chapter 4, Raul's call:** [Beebom](https://beebom.com/gta-6-update-patch-notes-fixes-softlock-bug/) reports the patch fixes a Chapter 4 softlock with Raul, but the copies of the notes from Push Square, Game Rant, VICE and Respec don't mention it. Update, then check. [The workaround →](/news/gta-6-chapter-4-softlock-raul-call-never-comes-lucia/)
 - **Money glitches:** nothing names the stash-bag duplication trick, though Insider Gaming expected it to go ([Insider Gaming](https://insider-gaming.com/new-gta-6-update-rolling-out-today-in-phases/)). Tested after the patch, it **still works** ([VGTimes](https://vgtimes.com/gaming-news/176286-gta-6-money-duplication-glitch-still-works-after-latest-update.html)). [The glitch →](/news/gta-6-money-glitch-red-barn-unlimited-cash/)
 - **No 60fps mode, no new content.**
+
+## Changes Rockstar didn't list
+
+Players found two changes that aren't in the notes ([RockstarINTEL](https://rockstarintel.com/gta-vis-latest-update-includes-2-secret-gameplay-improvements/), from Reddit posts):
+
+- **Robberies:** the **Threaten** prompt no longer has a countdown. Before the patch you had to wait a few seconds before threatening a cashier again. [How to rob a store →](/news/gta-6-how-to-rob-a-store-safe-code-cameras-escape/)
+- **Photo Studio:** the camera can now get **much closer** to objects, and your character disappears so they don't block the shot. [Photo mode guide →](/news/gta-6-photo-mode-photo-studio-selfie-how-to/)
 
 ## Before you update
 

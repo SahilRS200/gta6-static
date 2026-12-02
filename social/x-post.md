@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-02T06:39:00+05:30
-source: /news/gta-6-bugs-glitches-launch-falling-through-map/
+slot: 2026-12-02T08:38:00+05:30
+source: /news/gta-6-chapter-2-checklist-before-checking-out-motel/
 ---
-GTA 6 patch didn't fix everything 🛠️
+Don't rush GTA 6's Checking Out mission ⚠️
 
-After update 01.003.000, players still report bugs on PS5 and Xbox.
+It ends Chapter 2 and your motel life. Do 8 things first.
 
 Also:
-👕 Saved outfits vanishing
-🎮 Laggy sticks and camera
-📞 Raul's call never comes
+🚗 Sell your trunk's stolen goods
+💵 Have at least $15,000
+💾 Save in a spare slot
 
 Full guide: gta6info (link in bio)
 

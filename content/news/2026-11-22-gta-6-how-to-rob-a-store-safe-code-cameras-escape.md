@@ -2,15 +2,18 @@
 title: GTA 6 How to Rob a Store — Safe Codes, Cameras, the Beer Bottle Trick and Getting Away Clean
 description: In GTA 6 most stores you walk into can be robbed. Mask up, threaten the clerk or open the till with Triangle (Y), use Focus to find the safe code, then change clothes to lose 1–2 stars.
 date: 2026-11-22T00:36:00+05:30
-updated: 2026-11-27T21:37:00+05:30
+updated: 2026-12-02T08:38:00+05:30
 tags: [robbery, money, police, wanted-level, guide]
 type: guide
 sources:
+  - RockstarINTEL — GTA VI's latest update includes 2 secret gameplay improvements | https://rockstarintel.com/gta-vis-latest-update-includes-2-secret-gameplay-improvements/
   - games.gg — GTA 6 store robbery guide | https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-store-robbery-guide/
   - games.gg — GTA 6 robberies, before your first robbery | https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-robberies-before-your-first-robbery/
   - Beebom — GTA 6 players are using this beer bottle trick to make store robberies easy | https://beebom.com/gta-6-beer-bottle-trick-make-store-robberies-easy/
 ---
 Store robberies are GTA 6's quickest bit of street crime: a couple of hundred dollars from the till, more from the safe, and a short police chase if you plan it right. Buttons are PS5 first, Xbox in brackets. **No story spoilers.**
+
+**New in update 01.003.000:** the Threaten prompt no longer has a countdown, so you can threaten the cashier again straight away. Rockstar didn't list this in the patch notes; players spotted it ([RockstarINTEL](https://rockstarintel.com/gta-vis-latest-update-includes-2-secret-gameplay-improvements/)). [What else changed →](/news/gta-6-update-01-003-000-patch-notes-weather-softlock-fix/)
 
 ## Which stores you can rob
 

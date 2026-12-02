@@ -2,9 +2,11 @@
 title: GTA 6 Photo Mode — How to Open Photo Studio, Take Selfies With Poses and Save Your Shots on PS5 and Xbox
 description: GTA 6's photo mode is Photo Studio in the pause menu, open from the first mission. Set depth of field, filters and up to 5 lights; the phone camera adds selfies with poses.
 date: 2026-11-20T14:38:00+05:30
+updated: 2026-12-02T08:38:00+05:30
 tags: [camera, photo-mode, phone, tips, guide]
 type: guide
 sources:
+  - RockstarINTEL — GTA VI's latest update includes 2 secret gameplay improvements | https://rockstarintel.com/gta-vis-latest-update-includes-2-secret-gameplay-improvements/
   - Beebom — How to use photo mode in GTA 6 | https://beebom.com/gta-6-photo-mode/
   - Insider Gaming — Does GTA 6 have a photo mode? Photo Studio explained | https://insider-gaming.com/does-gta-6-have-photomode-photo-studio-how-to/
 ---
@@ -31,6 +33,8 @@ Put it to use: Turtle Beach's [Palm Hunt contest pays $25,000 for the in-game pa
 ## Saving your shot
 
 Select **Save Photo**, or hide the menu and use your console's own screenshot button (Create on PS5, Share on Xbox). Saved shots show up in the phone's **Gallery** app ([Beebom](https://beebom.com/gta-6-photo-mode/)).
+
+**New in update 01.003.000:** Photo Studio's camera can now move much closer to objects, and your character vanishes so they don't get in the way. It isn't in Rockstar's patch notes; players found it ([RockstarINTEL](https://rockstarintel.com/gta-vis-latest-update-includes-2-secret-gameplay-improvements/)). [What else changed →](/news/gta-6-update-01-003-000-patch-notes-weather-softlock-fix/)
 
 Is your screenshot coming out grey or washed out? That's an HDR capture issue: [the fix](/news/gta-6-hdr-washed-out-best-tv-settings-ps5-xbox/).
 
