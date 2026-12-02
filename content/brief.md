@@ -1,7 +1,7 @@
 ---
-updated: 2026-12-03T02:39:00+05:30
+updated: 2026-12-03T04:39:00+05:30
 headline: GTA 6 is 2026's best-selling physical game in the US after just one week, with no disc in the box
-search: [CE-108255-1, best-selling, Lucia, Scarface]
+search: [CE-108255-1, best-selling, races, Lucia]
 ---
 ## 🌍 Around the world
 
@@ -9,9 +9,9 @@ search: [CE-108255-1, best-selling, Lucia, Scarface]
 
 ## ✅ Try this today
 
+- **Losing races you led? It's rubber banding.** Sit 2nd or 3rd, save nitrous and boost in the last 15–20%. [How to win →](/news/gta-6-races-rubber-banding-how-to-win/)
 - **Lucia's gym choice changes her body for good.** In Chapter 4's Making Gainz, accepting Nate's offer is permanent; decline is the default. Save first. [Before you choose →](/news/gta-6-lucia-gym-choice-making-gainz-changes-body-save-first/)
 - **The Scarface Easter egg gets you the Little Friend SMG.** Ocean Beach, opposite Sandy Muscles Gym, 12 to 2 PM in-game. [Step by step →](/news/gta-6-scarface-easter-egg-little-friend-smg-ocean-beach/)
-- **Jason's '70 Ganado comes back** after the story, in McClane Garage. [Where to find it →](/news/gta-6-jasons-ganado-truck-back-after-story-mcclane-garage/)
 
 ## 🔥 Hot in India
 

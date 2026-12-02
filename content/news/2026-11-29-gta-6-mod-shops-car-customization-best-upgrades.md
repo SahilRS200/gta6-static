@@ -36,4 +36,6 @@ GAMINGbible's picks ([GAMINGbible](https://www.gamingbible.com/news/6-essential-
 5. **Spoilers.** Not just looks: they slightly change handling on tarmac.
 6. **A roll cage.** It makes the car tougher so it takes a few more hits, though it's not indestructible.
 
+Losing races even with upgrades? GTA 6 uses rubber banding: [how to win by hanging back](/news/gta-6-races-rubber-banding-how-to-win/).
+
 Related: [the fastest cars and where to find them](/news/gta-6-fastest-cars-where-to-find-ruiner-nitrous-early/) · [car controls the game doesn't tell you](/news/gta-6-car-controls-shortcuts-radio-headlights-double-tap/) · [cars need petrol](/news/gta-6-fuel-petrol-system-how-to-refuel/) · [all guides](/guides/). Playing from India? Start at the [India hub](/gta-6-india/).
