@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-02T20:38:00+05:30
-source: /news/gta-6-thanksgiving-radio-ad-christmas-content-uncle-jacks/
+slot: 2026-12-02T22:38:00+05:30
+source: /news/gta-6-scarface-easter-egg-little-friend-smg-ocean-beach/
 ---
-GTA 6 radio just changed 📻
+GTA 6 has a Scarface Easter egg 🔫
 
-New Thanksgiving ad on WKTT, no patch note
+Ocean Beach, 12-2 PM in-game = Little Friend SMG
 
 Also:
-🎄 Christmas next? Fan theory
-🏠 Key Lento house has Xmas lights
-🔇 Rockstar hasn't confirmed it
+🚪 Try the first door, exit via back stairs
+🚗 Red car speeds off? Go back
+🚨 Grab it before cops come
 
 Full guide: gta6info (link in bio)
 

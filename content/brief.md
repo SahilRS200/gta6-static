@@ -1,18 +1,16 @@
 ---
-updated: 2026-12-02T20:38:00+05:30
-headline: No GTA 6 graphics downgrade: Digital Foundry tested the patch on 3 consoles and blames the weather
-search: [downgrade, CE-108255-1, Christmas, Randy]
+updated: 2026-12-02T22:38:00+05:30
+headline: GTA 6 hides a Scarface Easter egg: one Ocean Beach door, noon to 2 PM, and the Little Friend SMG
+search: [CE-108255-1, Scarface, downgrade, Christmas]
 ---
-## 🔥 Hot in India
-
-- **Digital Foundry: the patch didn't downgrade GTA 6.** Same textures, shadows and crowds on PS5 Pro, PS5 and Xbox Series X; the fixed weather makes skies cloudier. [The verdict →](/news/gta-6-graphics-downgrade-after-update-ps5-pro-blurry-textures/)
-- **CE-108255-1 crashes in India.** Sony India offered one PS5 player a refund, case by case. [What helps →](/news/gta-6-ce-108255-1-sony-india-refund-ps5-crash/)
-
 ## ✅ Try this today
 
-- **GTA 6's radio got a surprise Thanksgiving ad.** It plays on WKTT, wasn't there at launch and came with no patch note. Christmas content is only a fan theory so far. [What we know →](/news/gta-6-thanksgiving-radio-ad-christmas-content-uncle-jacks/)
-- **Randy's Wish List pays about $196,000.** Fifteen cars, up to $20,200 each if you deliver them clean, then a free Tempesta. [All 15 cars →](/news/gta-6-randys-wish-list-all-15-cars-locations-payouts/)
-- **In Chapter 3? Don't rush The Cartel Heist.** Grab the free Growler and race Yago first. [The checklist →](/news/gta-6-chapter-3-checklist-before-cartel-heist-chapter-4/)
+- **The Scarface Easter egg gets you the Little Friend SMG.** Opposite Sandy Muscles Gym in Ocean Beach, between 12 and 2 PM in-game: knock, leave by the back stairs, come back. [Step by step →](/news/gta-6-scarface-easter-egg-little-friend-smg-ocean-beach/)
+
+## 🔥 Hot in India
+
+- **CE-108255-1 crashes in India.** Sony India offered one PS5 player a refund, case by case. [What helps →](/news/gta-6-ce-108255-1-sony-india-refund-ps5-crash/)
+- **No graphics downgrade after the patch.** Digital Foundry found the same textures and crowds on PS5 Pro, PS5 and Xbox Series X; the fixed weather makes skies cloudier. [The verdict →](/news/gta-6-graphics-downgrade-after-update-ps5-pro-blurry-textures/)
 
 ## 🛠️ Fix of the day
 
@@ -20,4 +18,5 @@ search: [downgrade, CE-108255-1, Christmas, Randy]
 
 ## 🌍 Around the world
 
-- **About 7,800 fake "GTA 6 PC" projects gone** from GitHub after Take-Two's DMCA notices. There's still no PC version. [What to know →](/news/gta-6-pc-port-github-dmca-7800-repositories-take-two/)
+- **A surprise Thanksgiving ad hit GTA 6's radio** with no patch note. Christmas content is only a fan theory so far. [What we know →](/news/gta-6-thanksgiving-radio-ad-christmas-content-uncle-jacks/)
+- **About 7,800 fake "GTA 6 PC" projects gone** from GitHub after Take-Two's DMCA notices. [What to know →](/news/gta-6-pc-port-github-dmca-7800-repositories-take-two/)

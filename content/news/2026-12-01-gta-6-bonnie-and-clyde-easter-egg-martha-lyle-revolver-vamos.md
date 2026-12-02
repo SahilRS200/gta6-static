@@ -31,4 +31,4 @@ Leonida has its own Bonnie and Clyde: an outlaw couple called **Martha and Lyle*
 
 ## More free guns and secrets
 
-Three more unique guns are free in Chapter 1: [legendary weapons →](/news/gta-6-free-legendary-weapons-chapter-1-assassin-pistol-smuggler-shotgun/). Already in Lummox County? The [Super Mario block](/news/gta-6-super-mario-easter-egg-lummox-county-hidden-block-hats/) is in the same county. Playing from India? Start at the [India hub](/gta-6-india/).
+Three more unique guns are free in Chapter 1: [legendary weapons →](/news/gta-6-free-legendary-weapons-chapter-1-assassin-pistol-smuggler-shotgun/). In Vice City, the [Scarface Easter egg](/news/gta-6-scarface-easter-egg-little-friend-smg-ocean-beach/) adds the Little Friend SMG. Already in Lummox County? The [Super Mario block](/news/gta-6-super-mario-easter-egg-lummox-county-hidden-block-hats/) is in the same county. Playing from India? Start at the [India hub](/gta-6-india/).
