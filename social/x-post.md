@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-02T14:39:00+05:30
-source: /news/gta-6-dacitycoin-when-to-sell-papa-audacity-25250/
+slot: 2026-12-02T16:38:00+05:30
+source: /news/gta-6-chapter-3-checklist-before-cartel-heist-chapter-4/
 ---
-GTA 6 DacityCoin: when to sell 💰
+GTA 6 Chapter 3? Don't start The Cartel Heist yet 🛑
 
-After the helicopter ride, before the final stunt: 5,000 coins = $25,250
+7 things first; some lock in Chapter 4
 
 Also:
-⚠️ After the stunt: $0
-💾 Save first
-🚫 Real "Dacity" coins: not Rockstar
+🚗 Laptop codes = free Pfister Growler
+🏁 Race Yago before the heist
+💾 Save in a spare slot
 
 Full guide: gta6info (link in bio)
 

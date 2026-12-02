@@ -25,4 +25,4 @@ Chapter 2 is where GTA 6 opens up, and it's easy to rush the story. Don't. The m
 
 GAMINGbible counts 13 small Chapter 2 tasks (pay Linda, buy a gun, a new haircut and clothes, rob the pawn shop and the bowling alley, get Lucia's car back from the impound and more) that can fail if you start Checking Out first. Most can be skipped without any lasting cost ([GAMINGbible](https://www.gamingbible.com/news/gta-6-chapter-2-what-to-do-before-chapter-3-316622-20261201)). [Missable side missions →](/news/gta-6-strangers-and-freaks-missable-side-missions-trophy/)
 
-These lists come from guide writers, not Rockstar. Still on Chapter 1? [Save before Tourist Trap →](/news/gta-6-chapter-1-tourist-trap-point-of-no-return-save-first/) · Playing from India? [GTA 6 India hub →](/gta-6-india/)
+These lists come from guide writers, not Rockstar. Still on Chapter 1? [Save before Tourist Trap →](/news/gta-6-chapter-1-tourist-trap-point-of-no-return-save-first/) · Reached Chapter 3? [Before The Cartel Heist →](/news/gta-6-chapter-3-checklist-before-cartel-heist-chapter-4/) · Playing from India? [GTA 6 India hub →](/gta-6-india/)
