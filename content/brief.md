@@ -1,23 +1,23 @@
 ---
-updated: 2026-12-02T10:39:00+05:30
-headline: Born without arms or legs, creator Briel Adams-Wheatley plays GTA 6 with her chin and shoulders
-search: [CE-108255-1, accessibility, Chapter 2, Palm Hunt]
+updated: 2026-12-02T12:38:00+05:30
+headline: Take-Two wipes about 7,800 "GTA 6 PC ports" off GitHub — there's still no PC version
+search: [PC port, CE-108255-1, money glitch, Chapter 2]
 ---
-## 🌍 Around the world
+## 🔥 Hot in India
 
-- **GTA 6, played with chin and shoulders.** Creator Briel Adams-Wheatley drove and fought through Leonida on a TikTok live, and the clip is everywhere. [Watch why →](/news/gta-6-briel-adams-wheatley-plays-with-chin-and-shoulders/)
-- **Controls hard for you or a parent?** Auto-drive, tap-instead-of-hold and lower enemy health are all in settings. [Accessibility settings →](/news/gta-6-difficulty-accessibility-settings-auto-drive/)
-
-## 🛠️ Fix of the day
-
+- **About 7,800 fake "GTA 6 PC" projects gone.** Take-Two's DMCA notices hit GitHub on 1 December. GTA 6 is still PS5 and Xbox only, so skip any PC download. [What to know →](/news/gta-6-pc-port-github-dmca-7800-repositories-take-two/)
 - **CE-108255-1 crashes in India.** Sony India offered one PS5 player a refund, case by case. [What helps →](/news/gta-6-ce-108255-1-sony-india-refund-ps5-crash/)
-- **Update 01.003.000 didn't fix everything.** Lost outfits, laggy controls and Raul's missing call are still reported. [What's still broken →](/news/gta-6-bugs-glitches-launch-falling-through-map/)
 
 ## ✅ Try this today
 
+- **The stash bag money glitch got a save-reload twist.** Store a maxed bag in your car, save, reload: players report a copy appears. Keep a spare save. [How it works →](/news/gta-6-money-glitch-red-barn-unlimited-cash/)
 - **Finishing Chapter 2? Don't rush Checking Out.** Sell trunk goods, have $15,000 and save in a spare slot. [The checklist →](/news/gta-6-chapter-2-checklist-before-checking-out-motel/)
+
+## 🛠️ Fix of the day
+
+- **Update 01.003.000 didn't fix everything.** Lost outfits, laggy controls and Raul's missing call are still reported. [What's still broken →](/news/gta-6-bugs-glitches-launch-falling-through-map/)
+
+## 🌍 Around the world
+
+- **GTA 6, played with chin and shoulders.** Creator Briel Adams-Wheatley drove and fought through Leonida on a TikTok live. [Watch why →](/news/gta-6-briel-adams-wheatley-plays-with-chin-and-shoulders/)
 - **The $25,000 Palm Hunt** runs to 10:29 AM IST on 11 December; India's eligibility isn't confirmed. [How to enter →](/news/gta-6-palm-hunt-turtle-beach-25000-contest-palm-tree/)
-
-## 🔥 Hot in India
-
-- **An Indian channel holds GTA 6's biggest live peak.** Mythpat drew 863,442 viewers at once on YouTube. [The numbers →](/news/gta-6-streaming-record-twitch-5-million-viewers/)

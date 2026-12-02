@@ -2,7 +2,7 @@
 title: GTA 6 Money Glitch — New Stash Bag Duplication Trick Worth Millions, Plus the Red Barn Save-Reload Loop
 description: GTA 6 money glitch: crouch, drop a full stash bag and pick it up without moving; each pickup adds its value, about 12 times a bag. Plus the red barn save-reload loop.
 date: 2026-11-21T16:38:00+05:30
-updated: 2026-12-01T00:38:00+05:30
+updated: 2026-12-02T12:37:00+05:30
 tags: [money, glitch, tips, guide, progress]
 type: guide
 sources:
@@ -13,8 +13,11 @@ sources:
   - Beebom — GTA 6 unlimited money glitch (tested and working) | https://beebom.com/gta-6-unlimited-money-glitch/
   - Notebookcheck — New GTA 6 update leaves infinite money glitch untouched | https://www.notebookcheck.net/New-GTA-6-update-leaves-infinite-money-glitch-untouched.1457986.0.html
   - VGTimes — GTA 6 money-duplication glitch still works after latest update | https://vgtimes.com/gaming-news/176286-gta-6-money-duplication-glitch-still-works-after-latest-update.html
+  - ComicBook.com — GTA 6 players find another infinite money glitch | https://comicbook.com/gaming/news/gta-6-players-find-another-infinite-money-glitch-and-its-the-best-one-so-far/
   - Kotaku — There's an infinite money glitch in GTA 6, but many players are refusing to use it | https://kotaku.com/gta-6-infinite-money-glitch-how-to-rockstar-games-ps5-2000758907
 ---
+**Update, 2 December: a save-reload trick now copies whole bags.** A newer twist stacks on the stash bag glitch: max out a bag, put it in your personal vehicle's storage, make a **manual save and reload it**, then call the vehicle again. ComicBook.com says the storage then holds **two bags**, the boosted one and a copy at its original value; boost the copy, store it and repeat. The bag in the video reached **$327,600**. It's from one YouTube video, says it still works after the latest update, and Rockstar could close it any time ([ComicBook.com](https://comicbook.com/gaming/news/gta-6-players-find-another-infinite-money-glitch-and-its-the-best-one-so-far/)). Keep a spare save slot you don't overwrite.
+
 **Update, 1 December: it survived the big patch.** Update 01.003.000 (30 November) fixed a long list of bugs but left the stash bag trick alone: Insider Gaming tested it right after the patch and it still works, with a $10,000 bag climbing past **$300,000** in about a minute and gains stopping after about **8 to 12 pickups**, VGTimes reports ([VGTimes](https://vgtimes.com/gaming-news/176286-gta-6-money-duplication-glitch-still-works-after-latest-update.html)). Rockstar hasn't commented; a later patch could still close it. [What the patch fixed →](/news/gta-6-update-01-003-000-patch-notes-weather-softlock-fix/) Want honest crypto cash instead? [When to sell DacityCoin →](/news/gta-6-dacitycoin-when-to-sell-papa-audacity-25250/)
 
 **Update, 28 November:** a much faster glitch is spreading — **stash bag duplication**. You drop a full stash bag while crouched and pick it straight back up without moving, and the bag's value goes up each time. VICE turned it into one bag worth **$277,200** and says ten bags in a van come to **about $2.7 million** ([VICE](https://www.vice.com/en/article/new-gta-6-money-glitch-lets-you-duplicate-millions-in-minutes/)). Steps first, then the older red barn loop below. Both only touch your own single-player save.

@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-02T06:39:00+05:30
+updated: 2026-12-02T12:38:00+05:30
 headline: Update 01.003.000 is on every PS5 in India, but some players still report CE-108255-1 crashes, lost outfits and laggy controls.
 price: ₹5,999 Standard · ₹7,499 Ultimate on PlayStation Store India
 ---
@@ -38,4 +38,4 @@ price: ₹5,999 Standard · ₹7,499 Ultimate on PlayStation Store India
 - **Tollywood's take:** Telugu star Akhil Akkineni told Japan's Game*Spark that young Indians now spend on GTA and online games rather than parties or clubs. [What he said →](/news/gta-6-akhil-akkineni-young-indians-spend-on-gta-not-parties/)
 - **Padlock or won't start?** Check the account, restore licences, update the PS5 and redeem your code. [6 fixes →](/news/gta-6-locked-not-starting-ps5-fix-india/)
 - **On PC? No GTA 6 yet.** Rockstar hasn't announced a PC date; a GamesBeat report says early 2027, unconfirmed. Any PC download is a scam: a $200 dark-web kit now pushes fake "GTA 6 PC" links through YouTube Shorts. [What we know →](/news/gta-6-pc-release-date-gta-5-steam-players-rise/) · [Spot the scam →](/news/gta-6-free-download-apk-scam-warning/)
-- **Skip the leaked "Xbox build" and its PC ports.** Fan ports now limp along at about 20 FPS with glitches, but they run stolen files, Take-Two is taking them down, and fake copies carry malware. [What to know →](/news/gta-6-xbox-build-leak-cyberleek-209gb-november-23/)
+- **Skip the leaked "Xbox build" and its PC ports.** Fan ports run stolen files, and fake copies carry malware. On 1 December Take-Two got about 7,800 of these projects pulled off GitHub. [The takedown →](/news/gta-6-pc-port-github-dmca-7800-repositories-take-two/) · [The leak →](/news/gta-6-xbox-build-leak-cyberleek-209gb-november-23/)

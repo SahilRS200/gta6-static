@@ -1,14 +1,14 @@
 ---
-slot: 2026-12-02T10:39:00+05:30
-source: /news/gta-6-briel-adams-wheatley-plays-with-chin-and-shoulders/
+slot: 2026-12-02T12:38:00+05:30
+source: /news/gta-6-pc-port-github-dmca-7800-repositories-take-two/
 ---
-No arms or legs, still playing GTA 6 🎮
+Seen a "GTA 6 PC port"? Don't download it ⚠️
 
-Briel Adams-Wheatley drives and fights shootouts with her chin and shoulders
+Take-Two got about 7,800 of them pulled off GitHub
 
 Also:
-🚗 Settings can auto-drive
-👆 Hold-buttons can be taps
+🎮 Still PS5 and Xbox only, no PC date
+🦠 Fake PC downloads spread malware
 
 Full guide: gta6info (link in bio)
 
