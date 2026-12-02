@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-01T22:37:00+05:30
-source: /news/gta-6-evergreen-cabin-code-7304-leonidan-supremacy-mystery/
+slot: 2026-12-02T06:39:00+05:30
+source: /news/gta-6-bugs-glitches-launch-falling-through-map/
 ---
-GTA 6 puzzle hunt cracked 🔐
+GTA 6 patch didn't fix everything 🛠️
 
-Code 7304 opens Evergreen Cabin's locked room: $60,000+ in jewellery.
+After update 01.003.000, players still report bugs on PS5 and Xbox.
 
 Also:
-📸 Photograph 2 emails first
-🗡️ Tallaloko Knife inside
-⏳ After Chapter 2
+👕 Saved outfits vanishing
+🎮 Laggy sticks and camera
+📞 Raul's call never comes
 
 Full guide: gta6info (link in bio)
 

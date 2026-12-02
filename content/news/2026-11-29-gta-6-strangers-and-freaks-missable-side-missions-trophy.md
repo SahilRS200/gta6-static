@@ -31,4 +31,6 @@ GTA 6 doesn't give you a side mission menu, so it's easy to walk past the oddbal
 - **Read flyers and notice boards, and answer odd texts.** Many strands start from a poster or a phone message rather than a marker.
 - **Switch characters.** Some jobs are Jason-only or Lucia-only, and some run only at night. [How to switch →](/news/gta-6-how-to-switch-between-jason-and-lucia/)
 
+Finishing Chapter 2? [What to do before Checking Out →](/news/gta-6-chapter-2-checklist-before-checking-out-motel/)
+
 These lists come from guide writers, not Rockstar, and could shift with a patch. Going for the Platinum? [Trophy list →](/news/gta-6-trophy-list-platinum-missable-trophy-guide/)

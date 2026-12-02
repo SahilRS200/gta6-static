@@ -24,4 +24,4 @@ GTA 6's first chapter is easy to rush: the story keeps pointing you at the next 
 3. **Nothing is lost for 100%.** Completion items aren't missable, so this is about enjoying Chapter 1, not trophies. [100% checklist →](/news/gta-6-100-percent-completion-checklist-requirements/)
 4. **Do Shirley's two side jobs first.** "Get Shirley's Rum" and "Steal the Scooter" only exist in Chapter 1, so finish them before Tourist Trap. They don't count for trophies or 100%. [Missable side missions →](/news/gta-6-strangers-and-freaks-missable-side-missions-trophy/)
 
-Related: [First hours: settings and things to try →](/news/gta-6-first-hours-tips-settings/) · [Chapter 3's Hidden Charges: ask for help or go solo? →](/news/gta-6-hidden-charges-ask-for-help-or-go-solo/)
+Related: [Chapter 2: 8 things to do before Checking Out →](/news/gta-6-chapter-2-checklist-before-checking-out-motel/) · [First hours: settings and things to try →](/news/gta-6-first-hours-tips-settings/) · [Chapter 3's Hidden Charges: ask for help or go solo? →](/news/gta-6-hidden-charges-ask-for-help-or-go-solo/)

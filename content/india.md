@@ -1,6 +1,6 @@
 ---
-updated: 2026-12-01T02:37:00+05:30
-headline: GTA 6 update 01.003.000 is now out for every PS5 in India: weather, softlock and crash fixes, and the first-person glitch is gone.
+updated: 2026-12-02T06:39:00+05:30
+headline: Update 01.003.000 is on every PS5 in India, but some players still report CE-108255-1 crashes, lost outfits and laggy controls.
 price: ₹5,999 Standard · ₹7,499 Ultimate on PlayStation Store India
 ---
 ## 🛒 Buy it

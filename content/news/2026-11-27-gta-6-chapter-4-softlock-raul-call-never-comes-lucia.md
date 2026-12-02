@@ -2,7 +2,7 @@
 title: GTA 6 Chapter 4 Softlock — Raul's Call to Lucia Never Comes? Try Update 01.003.000, Then This Workaround
 description: Some GTA 6 players in Chapter 4 wait forever for Raul to call Lucia. Beebom says update 01.003.000 fixes it; if not, clear Lucia's phone, save as Lucia and restart the console.
 date: 2026-11-27T21:37:00+05:30
-updated: 2026-11-30T17:37:00+05:30
+updated: 2026-12-02T06:39:00+05:30
 tags: [bugs, softlock, saving, patch, ps5]
 type: fix
 status: workaround
@@ -10,8 +10,13 @@ sources:
   - Beebom — GTA 6's second update fixes softlock bug | https://beebom.com/gta-6-update-patch-notes-fixes-softlock-bug/
   - Push Square — GTA 6 PS5 patch 1.003 out now | https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here
   - Beebom — GTA 6 softlock bug blocks players from finishing the story; how to fix it | https://beebom.com/gta-6-story-softlock-bug-how-to-fix/
+  - GAMINGbible — The GTA 6 fixes Rockstar hasn't solved yet | https://www.gamingbible.com/news/gta-6-update-930087001-rockstar-missing-fixes-532588-20261201
 ---
 Stuck in **Chapter 4** of GTA 6, waiting for **Raul to call Lucia** so the story can carry on? You're not alone. Players report that the call simply **never arrives**, however long they wait in-game, at roughly 72% of the story ([Beebom](https://beebom.com/gta-6-story-softlock-bug-how-to-fix/)). No story spoilers below.
+
+## Update, 2 December: still happening for some players
+
+The patch didn't fix it for everyone. GAMINGbible rounded up Reddit reports, dated after the 30 November update, of Raul's call still not coming before the next big job; one player wasn't sure the update had installed. **Fully powering off the console** (not rest mode) helps some players but not all ([GAMINGbible](https://www.gamingbible.com/news/gta-6-update-930087001-rockstar-missing-fixes-532588-20261201)). Check you're on 01.003.000, then use the workaround below. Rockstar hasn't commented.
 
 ## Update, 30 November: maybe fixed by update 01.003.000
 
