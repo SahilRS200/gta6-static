@@ -1,14 +1,15 @@
 ---
-slot: 2026-12-02T12:38:00+05:30
-source: /news/gta-6-pc-port-github-dmca-7800-repositories-take-two/
+slot: 2026-12-02T14:39:00+05:30
+source: /news/gta-6-dacitycoin-when-to-sell-papa-audacity-25250/
 ---
-Seen a "GTA 6 PC port"? Don't download it ⚠️
+GTA 6 DacityCoin: when to sell 💰
 
-Take-Two got about 7,800 of them pulled off GitHub
+After the helicopter ride, before the final stunt: 5,000 coins = $25,250
 
 Also:
-🎮 Still PS5 and Xbox only, no PC date
-🦠 Fake PC downloads spread malware
+⚠️ After the stunt: $0
+💾 Save first
+🚫 Real "Dacity" coins: not Rockstar
 
 Full guide: gta6info (link in bio)
 
