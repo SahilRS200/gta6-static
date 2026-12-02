@@ -23,3 +23,5 @@ sources:
 - **Not the first game.** In 2024, participant Noland Arbaugh played Civilization VI and Mario Kart with the implant (Interesting Engineering).
 
 GTA 6 already has a long list of options that make it easier to play, from lowering enemy health to auto-drive: [GTA 6 accessibility settings →](/news/gta-6-difficulty-accessibility-settings-auto-drive/). More things players are finding: [GTA 6 discoveries](/news/gta-6-discoveries-bigfoot-pinkpantheress-radio/). For Indian players: the [India hub](/gta-6-india/).
+
+Related: [Briel Adams-Wheatley plays GTA 6 with her chin and shoulders →](/news/gta-6-briel-adams-wheatley-plays-with-chin-and-shoulders/)

@@ -1,15 +1,14 @@
 ---
-slot: 2026-12-02T08:38:00+05:30
-source: /news/gta-6-chapter-2-checklist-before-checking-out-motel/
+slot: 2026-12-02T10:39:00+05:30
+source: /news/gta-6-briel-adams-wheatley-plays-with-chin-and-shoulders/
 ---
-Don't rush GTA 6's Checking Out mission ⚠️
+No arms or legs, still playing GTA 6 🎮
 
-It ends Chapter 2 and your motel life. Do 8 things first.
+Briel Adams-Wheatley drives and fights shootouts with her chin and shoulders
 
 Also:
-🚗 Sell your trunk's stolen goods
-💵 Have at least $15,000
-💾 Save in a spare slot
+🚗 Settings can auto-drive
+👆 Hold-buttons can be taps
 
 Full guide: gta6info (link in bio)
 
