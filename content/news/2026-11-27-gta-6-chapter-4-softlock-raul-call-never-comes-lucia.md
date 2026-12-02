@@ -43,6 +43,7 @@ If it works, **a different contact may call first**. Do that job, then Raul's ca
 
 - **Report it** to Rockstar Support with your platform and game version, so it gets into the next patch.
 - **Keep a spare manual save** before every big story step from now on, so a softlock never costs you hours.
+- Once Raul does call, Lucia's next mission, Making Gainz, has a gym choice that [changes her body for the rest of the game](/news/gta-6-lucia-gym-choice-making-gainz-changes-body-save-first/). Save before it too.
 - Another softlock is still open in Chapter 3: [stuck as Lucia after Missing Persons →](/news/gta-6-missing-persons-softlock-stuck-as-lucia-cant-switch-jason/)
 
 We'll change this page when Rockstar patches it. Playing from India? Every open problem is on our [fixes page](/fixes/) and the [India hub](/gta-6-india/).

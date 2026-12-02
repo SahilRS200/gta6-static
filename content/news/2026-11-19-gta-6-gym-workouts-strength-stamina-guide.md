@@ -2,7 +2,7 @@
 title: GTA 6 Gym Guide — How Workouts Work, the Free Home Gym in Key Lento, and Which Exercises Are Fastest
 description: GTA 6 has a full fitness system. Jason's Key Lento safehouse has free weights on the back deck; gyms need one shared membership. Kettlebells, bench press and deadlifts are quickest.
 date: 2026-11-19T23:37:00+05:30
-updated: 2026-11-21T16:38:00+05:30
+updated: 2026-12-03T02:39:00+05:30
 tags: [gym, tips, gameplay, guide, progress, ps5]
 type: guide
 sources:
@@ -46,4 +46,4 @@ Yes, you can work out in GTA 6, and it's one of the systems players are talking 
 
 **Bonus:** the Body Armor cheat needs 100 workouts once the cheats unlock after the story, so your gym time counts later ([how cheats unlock](/news/gta-6-cheats-locked-until-story-complete/)).
 
-Related: [8 side missions that permanently raise Health, Stamina and Focus](/news/gta-6-permanent-stat-boosts-health-stamina-focus-missions/) · [how to heal: Zombix, food and first aid kits](/news/gta-6-how-to-heal-zombix-health-first-aid/) · [how to sleep and skip time](/news/gta-6-how-to-sleep-skip-time-day-length/) · [19 hidden features the game doesn't tell you](/news/gta-6-tips-hidden-features-spoiler-free/) · [birdwatching and the wildlife logbook](/news/gta-6-birdwatching-62-bird-species-wildlife-logbook/) · [GTA 6 in India](/gta-6-india/)
+Related: [Lucia's Chapter 4 gym choice that changes her body for good](/news/gta-6-lucia-gym-choice-making-gainz-changes-body-save-first/) · [8 side missions that permanently raise Health, Stamina and Focus](/news/gta-6-permanent-stat-boosts-health-stamina-focus-missions/) · [how to heal: Zombix, food and first aid kits](/news/gta-6-how-to-heal-zombix-health-first-aid/) · [how to sleep and skip time](/news/gta-6-how-to-sleep-skip-time-day-length/) · [19 hidden features the game doesn't tell you](/news/gta-6-tips-hidden-features-spoiler-free/) · [birdwatching and the wildlife logbook](/news/gta-6-birdwatching-62-bird-species-wildlife-logbook/) · [GTA 6 in India](/gta-6-india/)
