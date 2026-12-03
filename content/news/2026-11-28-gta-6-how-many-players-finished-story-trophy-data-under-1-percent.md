@@ -1,18 +1,30 @@
 ---
-title: GTA 6 Trophy Data — Under 1% Have Finished the Story, and the First Xbox Player Hit 100% in 9 Days
-description: How many players have finished GTA 6? Under 1% have the final-mission trophy and 66% of PS5 players finished Chapter 1; one Xbox player already has the 100% Mythic achievement.
+title: GTA 6 Trophy Data — About 1.5 Million PS5 Players Have Finished the Story, Alinea Estimates
+description: How many players have finished GTA 6? About 1.5 million on PS5, Alinea estimates; Sony's own trophy data had 1.7% done by 28 November and 55.7% past Chapter 1.
 date: 2026-11-28T21:38:00+05:30
-updated: 2026-11-30T01:38:00+05:30
+updated: 2026-12-03T14:40:00+05:30
 tags: [trophies, progress, reactions]
 type: news
 sources:
+  - Tech4Gamers — Nearly 1.5 million PS5 players have completed GTA 6's story | https://tech4gamers.com/1-5-million-ps5-players-completed-gta-6/
+  - 3DMGame — GTA 6 estimated to have nearly 1.5 million PS5 completions | https://en.3dmgame.com/news/12334
+  - GGRecon — GTA 6: only 1 in 60 PS5 players has finished the story | https://www.ggrecon.com/articles/gta-6-players-finished-story-console-data/
   - GGRecon — How many people have finished GTA 6? We checked the trophies | https://www.ggrecon.com/articles/how-many-players-finished-gta-6-trophy-data/
   - Player.One — GTA 6 story progress, chapter completion numbers | https://www.player.one/gta-6-story-progress-chapter-completion-numbers-show-players-are-taking-it-slow-164620
   - Insider Gaming — 9 days after release, one player has 100% completed GTA 6's Mythic achievement | https://insider-gaming.com/gta-6-mythic-achievement-unlocked/
   - VGTimes — GTA 6's first Platinum trophy has already been unlocked | https://vgtimes.com/gaming-news/175566-a-gta-6-player-has-already-earned-the-platinum-trophy.html
   - VGTimes — Only 40% of GTA 6 players have cleared Chapter 2 | https://vgtimes.com/gaming-news/175648-only-40-of-gta-6-players-have-cleared-chapter-2-achievement-data-shows.html
 ---
-Still stuck in the early chapters and feeling slow? You're in the majority. A week after launch, **fewer than 1 in 100 players have reached the end of GTA 6's story**, according to the public trophy and achievement trackers. No story spoilers below; we only use chapter numbers.
+Still stuck in the early chapters and feeling slow? You're in the majority. A week after launch, **fewer than 1 in 100 players had reached the end of GTA 6's story**, according to the public trophy and achievement trackers; two weeks in, it's still only a few percent. No story spoilers below; we only use chapter numbers.
+
+## Update, 3 December: about 1.5 million have finished on PS5
+
+- **About 1.5 million PS5 players have finished the story,** Alinea Analytics estimates, by matching its PS5 player estimates with PSN trophy data for the final story trophy, "You Gotta Know When to Get Off" ([Tech4Gamers](https://tech4gamers.com/1-5-million-ps5-players-completed-gta-6/), [3DMGame](https://en.3dmgame.com/news/12334)).
+- **That's still a small slice.** About 5% of PS5 players are past 100 hours, and the story averages more than 50 hours ([Tech4Gamers](https://tech4gamers.com/1-5-million-ps5-players-completed-gta-6/)).
+- **Sony's own trophy figures, 28 November:** 1.7% of all PlayStation players had finished the story (about 1 in 60), against 2.02% on Xbox. 55.7% had finished Chapter 1, 39.7% Chapter 2, 9.6% Chapter 3 and 2.3% Chapter 4; the Platinum was at 0.1% or less ([GGRecon](https://www.ggrecon.com/articles/gta-6-players-finished-story-console-data/)).
+- **Trackers run higher.** PSNProfiles had 4.03% of its PS5 users finished, because trophy sites draw keener players ([GGRecon](https://www.ggrecon.com/articles/gta-6-players-finished-story-console-data/)). These are estimates; Rockstar hasn't published completion numbers.
+
+Sales context: Alinea now estimates [about 57 million copies sold](/news/gta-6-45-million-copies-sold-4-days-alinea-estimate/).
 
 ## The numbers (as of 25 November)
 

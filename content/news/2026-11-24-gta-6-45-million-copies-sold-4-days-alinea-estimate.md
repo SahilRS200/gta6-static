@@ -1,11 +1,14 @@
 ---
-title: GTA 6 Sold About 53 Million Copies in Its First Week, Alinea Estimates — Up From 45 to 48 Million in 4 Days
-description: Alinea Analytics now estimates GTA 6 sold about 53 million copies and $4.7 billion in its first week, 75.7% on PS5, after 44.9 to 47.8 million in 4 days. Estimates, not official.
+title: GTA 6 Sold About 57 Million Copies in Under Two Weeks, Alinea Estimates — 43% of Console Owners Have It
+description: Alinea Analytics now estimates GTA 6 has sold about 57 million copies on PS5 and Xbox, bought by about 43% of console owners, up from 53 million in week one. Not official.
 date: 2026-11-24T09:37:00+05:30
-updated: 2026-11-27T23:37:00+05:30
+updated: 2026-12-03T14:40:00+05:30
 tags: [sales, records, ps5, xbox]
 type: news
 sources:
+  - Dynamite News — GTA 6 sales hit 57 million, disc-free release sparks environmental debate | https://www.dynamitenews.com/technology/gta-6-sales-57-million-disc-less-release-environmental-impact
+  - KeenGamer — Alinea Analytics shows GTA VI has reached 57 million sales | https://www.keengamer.com/articles/news/aliena-analytics-shows-the-grand-theft-auto-vi-game-has-reached-57-million-sales/
+  - Alinea Analytics — Steam's discoverability crisis | https://alineaanalytics.substack.com/p/steams-discoverability-crisis
   - Alinea Analytics — Grand Theft Auto 6: A week in | https://alineaanalytics.substack.com/p/grand-theft-auto-6-a-week-in
   - VGTimes — GTA 6 sold an estimated 53 million copies in its first week | https://vgtimes.com/gaming-news/175989-gta-6-sold-an-estimated-53-million-copies-in-its-first-week.html
   - Beebom — GTA 6's launch numbers: 45 million copies sold in 4 days | https://beebom.com/gta-6-45-million-copies-sold-in-4-days-since-launch/
@@ -15,6 +18,13 @@ sources:
   - KitGuru — GTA VI launch weekend pulled players away from Call of Duty, Fortnite and more | https://www.kitguru.net/gaming/matthew-wilson/gta-vi-launch-weekend-pulled-players-away-from-call-of-duty-fortnite-and-more/
   - Gizmodo — GTA VI crashing on PS5 | https://gizmodo.com/gta-vi-crashing-ps5-2000845327
 ---
+## Update, 3 December: about 57 million
+
+- **About 57 million copies on PS5 and Xbox Series X/S,** Alinea Analytics estimated on 1 December, about 4 million more than its week-one figure ([Dynamite News](https://www.dynamitenews.com/technology/gta-6-sales-57-million-disc-less-release-environmental-impact), [KeenGamer](https://www.keengamer.com/articles/news/aliena-analytics-shows-the-grand-theft-auto-vi-game-has-reached-57-million-sales/)).
+- **About 43% of current-generation console owners have bought it,** by Alinea's estimate ([Dynamite News](https://www.dynamitenews.com/technology/gta-6-sales-57-million-disc-less-release-environmental-impact)).
+- **It pulled players off PC too.** Alinea says GTA 6 outsold the rest of November's top five games combined, and blames it for Steam's November revenue dipping 2.7% to $1.59 billion as console-owning PC players switched ([Alinea Analytics](https://alineaanalytics.substack.com/p/steams-discoverability-crisis)).
+- **Still no platform split, cut-off date or India figure** for the 57 million, and Rockstar and Take-Two haven't confirmed it ([Dynamite News](https://www.dynamitenews.com/technology/gta-6-sales-57-million-disc-less-release-environmental-impact)). About 1.5 million PS5 players have already finished the story, Alinea also estimates: [the trophy data →](/news/gta-6-how-many-players-finished-story-trophy-data-under-1-percent/)
+
 ## Update, 27 November: about 53 million in week one
 
 - **About 53 million copies in the first week,** Alinea Analytics now estimates, worth **about $4.7 billion** ([Alinea Analytics](https://alineaanalytics.substack.com/p/grand-theft-auto-6-a-week-in), [VGTimes](https://vgtimes.com/gaming-news/175989-gta-6-sold-an-estimated-53-million-copies-in-its-first-week.html)).
