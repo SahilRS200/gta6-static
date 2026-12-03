@@ -1,13 +1,13 @@
 ---
-updated: 2026-12-03T06:38:00+05:30
-headline: GTA 6 hides a giant python that swallowed an influencer mid-vlog, and her last video is still on her phone
-search: [CE-108255-1, python, races, best-selling]
+updated: 2026-12-03T08:38:00+05:30
+headline: GTA 6 hides a ghost woman who crawls at your car on a dark country road, and she cries through your radio
+search: [CE-108255-1, ghost, Messi, python]
 ---
 ## ✅ Try this today
 
-- **A python ate an influencer in GTA 6's swamps.** It's just south of the Pelican River in Mariana County; her phone in the grass plays her last video. Don't shoot the snake. [Where to look →](/news/gta-6-python-influencer-easter-egg-pelican-river-phone-video/)
-- **Losing races you led? It's rubber banding.** Sit 2nd or 3rd, save nitrous and boost in the last 15–20%. [How to win →](/news/gta-6-races-rubber-banding-how-to-win/)
-- **Lucia's gym choice changes her body for good.** In Making Gainz, accepting Nate's offer is permanent. Save first. [Before you choose →](/news/gta-6-lucia-gym-choice-making-gainz-changes-body-save-first/)
+- **A ghost woman haunts GTA 6's night roads.** Drive alone after dark in Lummox County; she crawls at your car, then vanishes. Step out and the radio starts weeping. [How to find her →](/news/gta-6-la-llorona-ghost-woman-haunted-car-easter-egg-lummox-county/)
+- **GTA 6 has a Messi lookalike card.** León Correo's Gold, Silver and Dusty Pink cards are hidden on Capri Island, Washington Island and near Peacock Bay. [All three spots →](/news/gta-6-leon-correo-messi-lookalike-trading-card-locations/)
+- **A python ate an influencer in the swamps.** South of the Pelican River; her phone still plays her last video. Don't shoot the snake. [Where to look →](/news/gta-6-python-influencer-easter-egg-pelican-river-phone-video/)
 
 ## 🔥 Hot in India
 
@@ -16,4 +16,4 @@ search: [CE-108255-1, python, races, best-selling]
 
 ## 🌍 Around the world
 
-- **GTA 6 is 2026's top-selling boxed game in the US.** Circana says it's the biggest US physical launch since Zelda: Tears of the Kingdom. India's box is the same code, no disc. [The numbers →](/news/gta-6-best-selling-physical-game-us-2026-one-week-circana/)
+- **GTA 6 is 2026's top-selling boxed game in the US.** Circana says it's the biggest US physical launch since Zelda: Tears of the Kingdom. [The numbers →](/news/gta-6-best-selling-physical-game-us-2026-one-week-circana/)

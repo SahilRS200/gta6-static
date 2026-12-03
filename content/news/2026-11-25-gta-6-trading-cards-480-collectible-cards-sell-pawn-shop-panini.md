@@ -36,3 +36,5 @@ Trading cards are GTA 6's biggest collectible: **480 cards in 18 sets**, from Vi
 Rockstar and **Panini America** are making the first official GTA trading cards, the **GTA VI: Sports Trading Card Collection**, due in **December 2026**. Hobby boxes hold four packs of four cards, with numbered rarities: Bronze Legend cards limited to 49, Silver Legend to 25, and one-of-one Gold cards ([Dexerto](https://www.dexerto.com/gta/rockstar-is-turning-gta-6s-in-game-trading-cards-into-real-collectibles-3431102/)). **No price, stores or countries have been announced**, so there's no word yet on India. Buy only from official retailers once they're listed.
 
 More ways to earn early: [GTA 6 money guide →](/news/gta-6-how-to-make-money-fast-early-game/)
+
+Related: a Messi lookalike is hiding in the sets. [Where to find León Correo's three cards →](/news/gta-6-leon-correo-messi-lookalike-trading-card-locations/)

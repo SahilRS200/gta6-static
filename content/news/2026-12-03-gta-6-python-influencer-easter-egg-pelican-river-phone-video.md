@@ -29,3 +29,5 @@ One of GTA 6's creepiest finds isn't a mission at all. Somewhere in Leonida's sw
 ## More creepy and weird finds
 
 See [the Pennywise clown in a hotel elevator →](/news/gta-6-pennywise-clown-easter-egg-haymarket-hotel-elevator/), [the ghost ship and cursed knife →](/news/gta-6-ghost-ship-cursed-knife-st-lucia-lighthouse/) and [the Undead Nightmare painting →](/news/gta-6-undead-nightmare-easter-egg-rialto-islands-jade-mask-painting/). Out in the swamps anyway? Try [the Skunk Ape hunt →](/news/gta-6-skunk-ape-kirk-kyle-strawberries-strangers-side-quests/)
+
+Related: for a night-time scare on the road, find [the crawling ghost woman in Lummox County →](/news/gta-6-la-llorona-ghost-woman-haunted-car-easter-egg-lummox-county/)

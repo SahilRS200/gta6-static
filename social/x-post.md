@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-03T06:38:00+05:30
-source: /news/gta-6-python-influencer-easter-egg-pelican-river-phone-video/
+slot: 2026-12-03T08:38:00+05:30
+source: /news/gta-6-la-llorona-ghost-woman-haunted-car-easter-egg-lummox-county/
 ---
-GTA 6 hides a python that ate an influencer 🐍
+GTA 6 has a ghost on its night roads 👻
 
-Her phone plays her last video
+She crawls at your car, then vanishes
 
 Also:
-📍 South of Pelican River
-🚁 Land a chopper nearby
-⚠️ Don't shoot the snake
+🌙 Drive alone late at night
+📍 Lummox County back roads
+📻 Step out: the radio weeps
 
 Full guide: gta6info (link in bio)
 
