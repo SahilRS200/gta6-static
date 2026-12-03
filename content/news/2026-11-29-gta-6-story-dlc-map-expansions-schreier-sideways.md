@@ -26,4 +26,4 @@ Before launch, studio heads Phil Hooker and Aaron Garbut told Bloomberg the engi
 - **GTA 6 Online has no date.** Rockstar launched GTA 6 single-player only. [What we know →](/news/gta-6-online-multiplayer-not-at-launch/)
 - **Track it here.** Our [What's next tracker](/whats-next/) lists every announced and rumoured update with its status.
 
-Related: [why you can't enter the casinos yet](/news/gta-6-casino-cant-enter-gambling-rockstar-explains/) · [everything for players in India](/gta-6-india/).
+Related: [GTA 6 almost had a third protagonist, Rockstar says](/news/gta-6-third-protagonist-scrapped-rockstar-rob-nelson/) · [why you can't enter the casinos yet](/news/gta-6-casino-cant-enter-gambling-rockstar-explains/) · [everything for players in India](/gta-6-india/).

@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-03T18:41:00+05:30
-source: /news/gta-6-radio-music-licensing-cost-16-million-ankler/
+slot: 2026-12-03T20:38:00+05:30
+source: /news/gta-6-third-protagonist-scrapped-rockstar-rob-nelson/
 ---
-GTA 6's radio cost up to $16M 🎶
+GTA 6 almost had 3 leads 🎭
 
-~800 licensed songs, $13,750 to $40,000 each, reportedly
+Rockstar tried 3 protagonists, then 1, before a couple
 
 Also:
-💿 Priced by the artist's top album
-🎼 Justice's score not included
-🇮🇳 A Bengali disco song plays too
+❤️ The love story won
+🚫 No hidden third character to unlock
+🧵 Leaked files: unconfirmed
 
 Full guide: gta6info (link in bio)
 
