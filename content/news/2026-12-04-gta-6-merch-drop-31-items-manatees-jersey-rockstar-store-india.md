@@ -1,5 +1,5 @@
 ---
-title: GTA 6 Merch Drop Adds 31 Items, From a $0.99 Poster to an $800 Jacket — but the Rockstar Store Still Won't Ship to India
+title: GTA 6 Merch Drop Adds 31 Items, $0.99 Poster to $800 Jacket, but Rockstar Store Won't Ship to India
 description: Rockstar added 31 GTA 6 items on 3 December, including Manatees jerseys and the Baddie Tee, and some sold out within minutes. India isn't on the store's shipping list.
 date: 2026-12-04T00:37:00+05:30
 tags: [merch, rockstar, india]
