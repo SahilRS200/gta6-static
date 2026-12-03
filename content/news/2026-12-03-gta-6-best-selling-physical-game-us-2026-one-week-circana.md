@@ -1,13 +1,17 @@
 ---
-title: GTA 6 Is 2026's Best-Selling Physical Game in the US After One Week — Without a Disc in the Box
-description: Circana says GTA 6 became 2026's best-selling physical game in the US in its first week, the biggest US boxed launch since Zelda Tears of the Kingdom, though the box holds only a code.
+title: GTA 6 Is 2026's Best-Selling Physical Game in the US After One Week, and No. 1 in Japan and the UK
+description: Circana says GTA 6 is 2026's best-selling US physical game after a week, the biggest since Zelda. It also opened at 200,759 boxed copies in Japan and £32 million in the UK.
 date: 2026-12-03T02:38:00+05:30
-tags: [sales, records, code-in-box, circana]
+updated: 2026-12-03T10:39:00+05:30
+tags: [sales, records, code-in-box, circana, japan, uk]
 type: news
 sources:
   - Mat Piscatella (Circana) on Bluesky | https://bsky.app/profile/matpiscatella.bsky.social/post/3n3ozyams4c2i
   - VGC — Ocarina of Time remake is 2026's best-selling US physical game | https://www.videogameschronicle.com/news/zelda-ocarina-of-time-remake-is-the-best-selling-physical-game-in-the-us-in-2026-so-far-passing-1-million-in-its-first-week/
   - How To Video Game — gaming news, 2 December 2026 | https://howtovideogame.com/gaming-news-december-2-2026/
+  - Gematsu — Famitsu sales, 16 to 22 November 2026 | https://www.gematsu.com/2026/11/famitsu-sales-11-16-26-11-22-26
+  - Irish News (PA) — GTA VI launch sparks 400% surge in UK sales of physical games | https://www.irishnews.com/news/uk/gta-vi-launch-sparks-400-surge-in-uk-sales-of-physical-games-data-shows-3E3PDIHBRRPFLIRQ3AMTLGXVGI/
+  - VGChartz — GTA VI debuts in 1st on the UK retail charts (GfK) | https://www.vgchartz.com/article/469727/grand-theft-auto-vi-debuts-in-1st-on-the-uk-retail-charts/
 ---
 GTA 6's boxed edition has no disc, only a download code. It sold anyway. **After one week on sale, GTA 6 is already 2026's best-selling physical game in the US**, Circana analyst Mat Piscatella said on 2 December ([Piscatella on Bluesky](https://bsky.app/profile/matpiscatella.bsky.social/post/3n3ozyams4c2i)).
 
@@ -17,6 +21,11 @@ GTA 6's boxed edition has no disc, only a download code. It sold anyway. **After
 - **One week of data.** The figure covers Circana's retail tracking for the week ending **21 November 2026**, so only the first three days after the 19 November launch. Circana didn't give a unit count.
 - **It took the crown from Zelda.** Before GTA 6, the year's best-selling US physical game was the *Ocarina of Time* remake, which launched on 5 November ([VGC](https://www.videogameschronicle.com/news/zelda-ocarina-of-time-remake-is-the-best-selling-physical-game-in-the-us-in-2026-so-far-passing-1-million-in-its-first-week/)).
 - **Full November results come on 17 December**, covering physical and digital sales ([Piscatella on Bluesky](https://bsky.app/profile/matpiscatella.bsky.social/post/3n3ozyams4c2i), [How To Video Game](https://howtovideogame.com/gaming-news-december-2-2026/)).
+
+## No. 1 in Japan and the UK too
+
+- **Japan: 200,759 boxed copies in four days.** GTA 6 on PS5 topped Famitsu's chart for 16 to 22 November, about 5.7 times the No. 2 game, the *Ocarina of Time* remake on Switch 2 (35,295). That's retail only: PlayStation Store downloads aren't counted ([Gematsu](https://www.gematsu.com/2026/11/famitsu-sales-11-16-26-11-22-26)).
+- **UK: about £32 million in three days.** NielsenIQ estimates GTA 6 made up roughly £32 million of £43 million in UK boxed game sales in launch week, up 409% on the week before and the biggest physical week since Christmas 2018 ([Irish News, PA](https://www.irishnews.com/news/uk/gta-vi-launch-sparks-400-surge-in-uk-sales-of-physical-games-data-shows-3E3PDIHBRRPFLIRQ3AMTLGXVGI/)). It debuted at No. 1 on GfK's UK chart for the week ending 21 November ([VGChartz](https://www.vgchartz.com/article/469727/grand-theft-auto-vi-debuts-in-1st-on-the-uk-retail-charts/)).
 
 ## A code in a box still counts
 

@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-03T08:38:00+05:30
-source: /news/gta-6-la-llorona-ghost-woman-haunted-car-easter-egg-lummox-county/
+slot: 2026-12-03T10:40:00+05:30
+source: /news/gta-6-leon-correo-messi-lookalike-trading-card-locations/
 ---
-GTA 6 has a ghost on its night roads 👻
+GTA 6 has a Messi lookalike ⚽
 
-She crawls at your car, then vanishes
+León Correo's card: 53 goals, 18 assists in 60 matches
 
 Also:
-🌙 Drive alone late at night
-📍 Lummox County back roads
-📻 Step out: the radio weeps
+🥇 Gold: Capri Island villa, top floor
+🩷 Dusty Pink: Waterfront Suites
+🥈 Silver: near Peacock Bay
 
 Full guide: gta6info (link in bio)
 
