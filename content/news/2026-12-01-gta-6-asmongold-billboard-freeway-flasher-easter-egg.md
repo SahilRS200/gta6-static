@@ -25,4 +25,4 @@ He saw it on stream and laughed: "So now even I'm in GTA 6. That's crazy." He jo
 - **Streaming it?** Read our guide to [streaming GTA 6 on YouTube without strikes](/news/gta-6-youtube-strikes-copyright-claims-streamers-nudity-mute-music/).
 - **More hidden jokes:** the [self-aware NPC in Belville](/news/gta-6-self-aware-npc-belville-garage-simulation-conspiracy-board/) and [every Easter egg we've covered](/news/gta-6-easter-eggs-fast-furious-car-tower-egg-cutscene/).
 
-Related: [GTA 6 in India](/gta-6-india/)
+Related: [why GTA 6 has no '6-7' memes](/news/gta-6-no-6-7-memes-rockstar-rob-nelson-timeless-satire/) · [GTA 6 in India](/gta-6-india/)

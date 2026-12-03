@@ -1,16 +1,16 @@
 ---
-slot: 2026-12-03T14:40:00+05:30
-source: /news/gta-6-45-million-copies-sold-4-days-alinea-estimate/
+slot: 2026-12-03T16:38:00+05:30
+source: /news/gta-6-no-6-7-memes-rockstar-rob-nelson-timeless-satire/
 ---
-GTA 6 hits ~57M copies 📈
+GTA 6 skips "6-7" memes, on purpose 🤐
 
-Alinea's estimate, up 4M on week one
+Rockstar: jokes had to stay timeless and fit the story
 
 Also:
-🎮 43% of PS5 and Xbox owners have it
-🏁 ~1.5M PS5 players beat the story
-🇮🇳 India: ~2.38 lakh PS copies in 3 days
+⏳ Years of writing, trends age fast
+😂 The satire is still there
+📻 Skrilla's 6-7 song? Never confirmed
 
 Full guide: gta6info (link in bio)
 
-#GTA6 #GTAVI #ViceCity #PS5 #Xbox #IndianGaming
+#GTA6 #GTAVI #ViceCity #IndianGaming
