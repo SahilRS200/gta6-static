@@ -39,3 +39,5 @@ GTA 6 didn't just sell, it emptied every other game's lobby. According to market
 Eight-hour sessions are exactly when crashes cost the most. GTA 6 keeps only one autosave slot, so **save by hand at a safehouse** before you stop for chai. [How to save in GTA 6 →](/news/gta-6-how-to-save-manual-save-crash-lost-progress/)
 
 Related: [GTA 6 made $3.79 billion on day one](/news/gta-6-official-sales-3-79-billion-day-one-record/) · [214 million hours watched on streams](/news/gta-6-streaming-record-twitch-5-million-viewers/) · [GTA 6 in India](/gta-6-india/)
+
+Related: GTA 6 is also the best-selling physical game of 2026 so far in the US after one week. [The Circana sales ranking →](/news/gta-6-best-selling-physical-game-us-2026-one-week-circana/)
