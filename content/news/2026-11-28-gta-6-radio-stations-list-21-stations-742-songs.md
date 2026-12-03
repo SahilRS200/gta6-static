@@ -43,4 +43,4 @@ The rest: AfroBank FM (31), Stockyard FM (37), Cocoteo FM (30), CircoLoco Record
 
 - **Heard a Thanksgiving ad on WKTT?** It wasn't there at launch, and players think Christmas content could be next. [What we know →](/news/gta-6-thanksgiving-radio-ad-christmas-content-uncle-jacks/)
 
-Related: [car controls and radio shortcuts](/news/gta-6-car-controls-shortcuts-radio-headlights-double-tap/) · [Weird Al on Vice City FM and other discoveries](/news/gta-6-discoveries-bigfoot-pinkpantheress-radio/) · [why there are no '6-7' memes](/news/gta-6-no-6-7-memes-rockstar-rob-nelson-timeless-satire/) · [every guide](/guides/)
+Related: [car controls and radio shortcuts](/news/gta-6-car-controls-shortcuts-radio-headlights-double-tap/) · [Weird Al on Vice City FM and other discoveries](/news/gta-6-discoveries-bigfoot-pinkpantheress-radio/) · [why there are no '6-7' memes](/news/gta-6-no-6-7-memes-rockstar-rob-nelson-timeless-satire/) · [what the radio cost Rockstar](/news/gta-6-radio-music-licensing-cost-16-million-ankler/) · [every guide](/guides/)

@@ -28,4 +28,4 @@ Rapper Skrilla, whose "Doot Doot (6 7)" started the meme, had claimed the track 
 - **The satire is still there,** just aimed at bigger targets than this year's TikTok trends. A few internet jokes did slip in, like the [billboard players say looks like Asmongold](/news/gta-6-asmongold-billboard-freeway-flasher-easter-egg/).
 - **Want the jokes Rockstar did hide?** Start with the [Thanksgiving radio ad](/news/gta-6-thanksgiving-radio-ad-christmas-content-uncle-jacks/) and the [self-aware NPC in Belville](/news/gta-6-self-aware-npc-belville-garage-simulation-conspiracy-board/).
 
-Related: [GTA 6 in India](/gta-6-india/) · [every guide](/guides/)
+Related: [Rockstar on why the quiet missions were hardest](/news/gta-6-rockstar-quiet-moments-hardest-washington-post-interview/) · [GTA 6 in India](/gta-6-india/) · [every guide](/guides/)

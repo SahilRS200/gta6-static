@@ -1,11 +1,13 @@
 ---
-title: GTA 6 Sold About 57 Million Copies in Under Two Weeks, Alinea Estimates — 43% of Console Owners Have It
-description: Alinea Analytics now estimates GTA 6 has sold about 57 million copies on PS5 and Xbox, bought by about 43% of console owners, up from 53 million in week one. Not official.
+title: GTA 6 Passes $5 Billion and About 57 Million Copies in Two Weeks, Analysts Estimate — Nearly 80% on PS5
+description: GTA 6 has passed $5 billion in revenue, Alinea Analytics estimates, nearly 80% of it from PS5; it puts sales near 57 million copies, Sensor Tower at 55 million. Not official figures.
 date: 2026-11-24T09:37:00+05:30
-updated: 2026-12-03T14:40:00+05:30
+updated: 2026-12-03T18:41:00+05:30
 tags: [sales, records, ps5, xbox]
 type: news
 sources:
+  - GamesRadar+ — GTA 6 surpasses $5 billion in revenue, analyst says | https://www.gamesradar.com/games/grand-theft-auto/gta-6-surpasses-usd5-billion-in-revenue-analyst-says-with-nearly-80-percent-of-rockstars-earnings-coming-from-ps5-alone-as-xbox-sales-steadily-decrease/
+  - Forbes — GTA VI approaches staggering $5 billion in estimated revenue | https://www.forbes.com/sites/conormurray/2026/12/02/gta-vi-approaches-staggering-5-billion-in-estimated-revenue-has-cratered-rest-of-gaming-ecosystem/
   - Dynamite News — GTA 6 sales hit 57 million, disc-free release sparks environmental debate | https://www.dynamitenews.com/technology/gta-6-sales-57-million-disc-less-release-environmental-impact
   - KeenGamer — Alinea Analytics shows GTA VI has reached 57 million sales | https://www.keengamer.com/articles/news/aliena-analytics-shows-the-grand-theft-auto-vi-game-has-reached-57-million-sales/
   - Alinea Analytics — Steam's discoverability crisis | https://alineaanalytics.substack.com/p/steams-discoverability-crisis
@@ -18,6 +20,12 @@ sources:
   - KitGuru — GTA VI launch weekend pulled players away from Call of Duty, Fortnite and more | https://www.kitguru.net/gaming/matthew-wilson/gta-vi-launch-weekend-pulled-players-away-from-call-of-duty-fortnite-and-more/
   - Gizmodo — GTA VI crashing on PS5 | https://gizmodo.com/gta-vi-crashing-ps5-2000845327
 ---
+## Update, 3 December evening: past $5 billion
+
+- **More than $5 billion in revenue,** Alinea Analytics' head of market analysis Rhys Elliott now estimates, with **nearly 80% of it from PS5** and Xbox's share falling since launch ([GamesRadar+](https://www.gamesradar.com/games/grand-theft-auto/gta-6-surpasses-usd5-billion-in-revenue-analyst-says-with-nearly-80-percent-of-rockstars-earnings-coming-from-ps5-alone-as-xbox-sales-steadily-decrease/)).
+- **Sensor Tower is close behind:** about **55 million copies** and nearly $5 billion by 30 November, including pre-orders ([Forbes](https://www.forbes.com/sites/conormurray/2026/12/02/gta-vi-approaches-staggering-5-billion-in-estimated-revenue-has-cratered-rest-of-gaming-ecosystem/)).
+- **Still estimates.** Take-Two's only official figure is [$3.79 billion on day one](/news/gta-6-official-sales-3-79-billion-day-one-record/). India's only figure is still Sensor Tower's estimate of about [2.38 lakh PlayStation copies in three days](/news/gta-6-india-sales-238000-ps5-copies-3-days-sensor-tower/).
+
 ## Update, 3 December: about 57 million
 
 - **About 57 million copies on PS5 and Xbox Series X/S,** Alinea Analytics estimated on 1 December, about 4 million more than its week-one figure ([Dynamite News](https://www.dynamitenews.com/technology/gta-6-sales-57-million-disc-less-release-environmental-impact), [KeenGamer](https://www.keengamer.com/articles/news/aliena-analytics-shows-the-grand-theft-auto-vi-game-has-reached-57-million-sales/)).

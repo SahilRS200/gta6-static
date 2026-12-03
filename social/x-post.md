@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-03T16:38:00+05:30
-source: /news/gta-6-no-6-7-memes-rockstar-rob-nelson-timeless-satire/
+slot: 2026-12-03T18:41:00+05:30
+source: /news/gta-6-radio-music-licensing-cost-16-million-ankler/
 ---
-GTA 6 skips "6-7" memes, on purpose 🤐
+GTA 6's radio cost up to $16M 🎶
 
-Rockstar: jokes had to stay timeless and fit the story
+~800 licensed songs, $13,750 to $40,000 each, reportedly
 
 Also:
-⏳ Years of writing, trends age fast
-😂 The satire is still there
-📻 Skrilla's 6-7 song? Never confirmed
+💿 Priced by the artist's top album
+🎼 Justice's score not included
+🇮🇳 A Bengali disco song plays too
 
 Full guide: gta6info (link in bio)
 
