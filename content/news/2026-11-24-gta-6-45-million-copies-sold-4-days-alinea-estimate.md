@@ -1,11 +1,12 @@
 ---
-title: GTA 6 Passes $5 Billion and About 57 Million Copies in Two Weeks, Analysts Estimate — Nearly 80% on PS5
-description: GTA 6 has passed $5 billion in revenue, Alinea Analytics estimates, nearly 80% of it from PS5; it puts sales near 57 million copies, Sensor Tower at 55 million. Not official figures.
+title: GTA 6 Nears 60 Million Copies in 12 Days, a New Estimate Says — Past $5 Billion, Nearly 80% on PS5
+description: GTA 6 sold about 60 million copies from 19 to 30 November, PS Store DB estimates, 47 million on PS5. Alinea says 57 million and past $5 billion. None of these are official figures.
 date: 2026-11-24T09:37:00+05:30
-updated: 2026-12-03T18:41:00+05:30
+updated: 2026-12-04T04:37:00+05:30
 tags: [sales, records, ps5, xbox]
 type: news
 sources:
+  - PC Guide — GTA 6 has reportedly surpassed 60 million copies sold, more than 75% of them for PS5 | https://www.pcguide.com/news/gta-6-has-reportedly-surpassed-60-million-copies-sold-more-than-75-of-them-for-playstation-5/
   - GamesRadar+ — GTA 6 surpasses $5 billion in revenue, analyst says | https://www.gamesradar.com/games/grand-theft-auto/gta-6-surpasses-usd5-billion-in-revenue-analyst-says-with-nearly-80-percent-of-rockstars-earnings-coming-from-ps5-alone-as-xbox-sales-steadily-decrease/
   - Forbes — GTA VI approaches staggering $5 billion in estimated revenue | https://www.forbes.com/sites/conormurray/2026/12/02/gta-vi-approaches-staggering-5-billion-in-estimated-revenue-has-cratered-rest-of-gaming-ecosystem/
   - Dynamite News — GTA 6 sales hit 57 million, disc-free release sparks environmental debate | https://www.dynamitenews.com/technology/gta-6-sales-57-million-disc-less-release-environmental-impact
@@ -20,6 +21,13 @@ sources:
   - KitGuru — GTA VI launch weekend pulled players away from Call of Duty, Fortnite and more | https://www.kitguru.net/gaming/matthew-wilson/gta-vi-launch-weekend-pulled-players-away-from-call-of-duty-fortnite-and-more/
   - Gizmodo — GTA VI crashing on PS5 | https://gizmodo.com/gta-vi-crashing-ps5-2000845327
 ---
+## Update, 4 December: a third estimate says about 60 million
+
+- **About 60 million copies on PS5 and Xbox Series X/S from 19 to 30 November,** sales tracker PS Store DB estimates, with a range of 56 to 63 million ([PC Guide](https://www.pcguide.com/news/gta-6-has-reportedly-surpassed-60-million-copies-sold-more-than-75-of-them-for-playstation-5/)).
+- **PS5 about 47 million (roughly 78%), Xbox about 13 million.** That matches Alinea's "nearly 80% on PS5" ([PC Guide](https://www.pcguide.com/news/gta-6-has-reportedly-surpassed-60-million-copies-sold-more-than-75-of-them-for-playstation-5/)).
+- **Top countries:** the US about 24.3 million, the UK about 5.2 million, Germany about 3.7 million. PC Guide's report gives no India figure ([PC Guide](https://www.pcguide.com/news/gta-6-has-reportedly-surpassed-60-million-copies-sold-more-than-75-of-them-for-playstation-5/)).
+- **Three trackers, one picture:** Alinea about 57 million, Sensor Tower about 55 million, PS Store DB about 60 million. Rockstar and Take-Two haven't confirmed any of them.
+
 ## Update, 3 December evening: past $5 billion
 
 - **More than $5 billion in revenue,** Alinea Analytics' head of market analysis Rhys Elliott now estimates, with **nearly 80% of it from PS5** and Xbox's share falling since launch ([GamesRadar+](https://www.gamesradar.com/games/grand-theft-auto/gta-6-surpasses-usd5-billion-in-revenue-analyst-says-with-nearly-80-percent-of-rockstars-earnings-coming-from-ps5-alone-as-xbox-sales-steadily-decrease/)).

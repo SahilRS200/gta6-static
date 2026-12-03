@@ -2,13 +2,22 @@
 title: GTA 6 PC Port? Take-Two Wipes About 7,800 GitHub Projects — There's Still No Official PC Version
 description: Take-Two's 11 DMCA notices on 1 December took down about 7,800 'GTA 6 PC port' repos on GitHub. GTA 6 is only on PS5 and Xbox Series X/S; any PC download is unofficial or a scam.
 date: 2026-12-02T12:37:00+05:30
+updated: 2026-12-04T04:37:00+05:30
 tags: [pc, scam, india, leak, malware]
 type: news
 sources:
+  - Insider Gaming — GTA 6 PC port dev allegedly arrested in $600,000 case | https://insider-gaming.com/gta-6-pc-port-dev-allegedly-arrested-600000-case/
+  - Notebookcheck — GTA 6 fan-made PC port shuts down after founder's alleged $600,000 AI exploit | https://www.notebookcheck.net/GTA-6-fan-made-PC-port-shuts-down-after-founder-s-alleged-600-000-AI-exploit.1466837.0.html
   - XDA Developers — Rockstar's biggest GTA 6 DMCA takedown yet wipes 7,800 unofficial PC ports off GitHub | https://www.xda-developers.com/rockstars-biggest-gta-6-dmca-takedown-yet-wipes-7800-pc-ports-off-github/
   - Rockstar Games — Grand Theft Auto VI (platforms) | https://www.rockstargames.com/VI
 ---
 Seen a "GTA 6 PC port" on GitHub, Telegram or YouTube? Take-Two has just pulled most of them down. Its **11 DMCA notices, dated 1 December**, led to roughly **7,800 GitHub repositories** being removed, XDA Developers reports ([XDA](https://www.xda-developers.com/rockstars-biggest-gta-6-dmca-takedown-yet-wipes-7800-pc-ports-off-github/)). GTA 6 is still only on **PS5 and Xbox Series X/S** ([Rockstar](https://www.rockstargames.com/VI)).
+
+## Update, 4 December: a big fan port shuts down
+
+- **Leonida Legacy, one of the best-known unofficial PC ports, says it is closing.** Its Discord claims founder "Orkan" was arrested by police, and he says the project won't continue ([Insider Gaming](https://insider-gaming.com/gta-6-pc-port-dev-allegedly-arrested-600000-case/), [Notebookcheck](https://www.notebookcheck.net/GTA-6-fan-made-PC-port-shuts-down-after-founder-s-alleged-600-000-AI-exploit.1466837.0.html)).
+- **He says it has nothing to do with Rockstar.** Orkan claims it’s over a flaw that he says gave him nearly unlimited AI tokens without paying, with a reported $600,000 damages claim ([Insider Gaming](https://insider-gaming.com/gta-6-pc-port-dev-allegedly-arrested-600000-case/)).
+- **None of it is confirmed.** Police haven't commented, and some community members suspect it's a cover story for ending the project ([Notebookcheck](https://www.notebookcheck.net/GTA-6-fan-made-PC-port-shuts-down-after-founder-s-alleged-600-000-AI-exploit.1466837.0.html)). Either way, there's still no official PC version.
 
 ## What happened
 
