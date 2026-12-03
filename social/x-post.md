@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-03T10:40:00+05:30
-source: /news/gta-6-leon-correo-messi-lookalike-trading-card-locations/
+slot: 2026-12-03T12:38:00+05:30
+source: /news/gta-6-no-kill-run-pacifist-story-45-hours-nonlethal-tips/
 ---
-GTA 6 has a Messi lookalike ⚽
+GTA 6 beaten with zero kills 🕊️
 
-León Correo's card: 53 goals, 18 assists in 60 matches
+One player finished the story in about 45 hours, no kills
 
 Also:
-🥇 Gold: Capri Island villa, top floor
-🩷 Dusty Pink: Waterfront Suites
-🥈 Silver: near Peacock Bay
+💾 Save often
+🟡 Aim at yellow Focus spots
+🚓 Let cops take hard targets
 
 Full guide: gta6info (link in bio)
 

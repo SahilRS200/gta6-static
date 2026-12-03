@@ -39,4 +39,4 @@ How long you can stay in Focus depends on your Focus training level ([Shacknews]
 
 Exact meter lengths and refill rates aren't published by Rockstar yet.
 
-Related: [8 side missions that permanently raise Health, Stamina and Focus](/news/gta-6-permanent-stat-boosts-health-stamina-focus-missions/) · [19 hidden features the game doesn't tell you](/news/gta-6-tips-hidden-features-spoiler-free/) · [wanted level and how to lose the cops](/news/gta-6-wanted-level-heat-system-explained/) · [weapons guide](/news/gta-6-weapons-guide-ammu-nation-buy-store-recover-guns/) · [GTA 6 in India](/gta-6-india/)
+Related: [a player beat the whole story with zero kills — how →](/news/gta-6-no-kill-run-pacifist-story-45-hours-nonlethal-tips/) · [8 side missions that permanently raise Health, Stamina and Focus](/news/gta-6-permanent-stat-boosts-health-stamina-focus-missions/) · [19 hidden features the game doesn't tell you](/news/gta-6-tips-hidden-features-spoiler-free/) · [wanted level and how to lose the cops](/news/gta-6-wanted-level-heat-system-explained/) · [weapons guide](/news/gta-6-weapons-guide-ammu-nation-buy-store-recover-guns/) · [GTA 6 in India](/gta-6-india/)
