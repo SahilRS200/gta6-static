@@ -34,3 +34,5 @@ That's it: the **Cursed Knife** goes into your inventory as a Legendary melee we
 - **Want to see the ship itself?** Go back up the lighthouse and look out with binoculars (VICE).
 
 Related: [Treasure diving and shipwrecks →](/news/gta-6-treasure-diving-scuba-kenton-shipwrecks/) · [More GTA 6 Easter eggs →](/news/gta-6-easter-eggs-fast-furious-car-tower-egg-cutscene/) · [Pennywise clown elevator scare →](/news/gta-6-pennywise-clown-easter-egg-haymarket-hotel-elevator/) · [Weapons guide →](/news/gta-6-weapons-guide-ammu-nation-buy-store-recover-guns/)
+
+Related: another eerie find, out in the swamps: [the giant python and the influencer's last video →](/news/gta-6-python-influencer-easter-egg-pelican-river-phone-video/)

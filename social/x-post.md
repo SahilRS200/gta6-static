@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-02T22:38:00+05:30
-source: /news/gta-6-scarface-easter-egg-little-friend-smg-ocean-beach/
+slot: 2026-12-03T06:38:00+05:30
+source: /news/gta-6-python-influencer-easter-egg-pelican-river-phone-video/
 ---
-GTA 6 has a Scarface Easter egg 🔫
+GTA 6 hides a python that ate an influencer 🐍
 
-Ocean Beach, 12-2 PM in-game = Little Friend SMG
+Her phone plays her last video
 
 Also:
-🚪 Try the first door, exit via back stairs
-🚗 Red car speeds off? Go back
-🚨 Grab it before cops come
+📍 South of Pelican River
+🚁 Land a chopper nearby
+⚠️ Don't shoot the snake
 
 Full guide: gta6info (link in bio)
 
