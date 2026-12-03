@@ -1,6 +1,6 @@
 ---
-updated: 2026-12-02T12:38:00+05:30
-headline: Update 01.003.000 is on every PS5 in India, but some players still report CE-108255-1 crashes, lost outfits and laggy controls.
+updated: 2026-12-03T22:38:00+05:30
+headline: GTA 6 sent India to gaming cafes — a Pune cafe was booked solid for a week, with some players travelling up to 70 km.
 price: ₹5,999 Standard · ₹7,499 Ultimate on PlayStation Store India
 ---
 ## 🛒 Buy it
@@ -32,7 +32,7 @@ price: ₹5,999 Standard · ₹7,499 Ultimate on PlayStation Store India
 
 ## 🇮🇳 Playing from India
 
-- **No console? Try a gaming cafe.** Cafes in Delhi, Bengaluru and Srinagar charge from about ₹250 an hour; some are booked through Sunday. [Before you go →](/news/gta-6-india-gaming-cafes-booked-carryminati-mythpat-views/)
+- **No console? Try a gaming cafe, but book ahead.** Pune's Wagmi Gaming charges ₹250 an hour or ₹1,200 for eight hours and was full every slot for GTA 6's first week; some players travel 50–70 km, CNA reports. Bengaluru has ₹600-an-hour theatre rooms. [Before you go →](/news/gta-6-india-gaming-cafes-booked-carryminati-mythpat-views/)
 - **No Hindi.** GTA 6 lists 13 languages, none of them Indian, and voice acting is English only. [Language list →](/news/gta-6-hindi-language-support/)
 - **But there's a Bengali song.** Rupa Biswas's 1982 disco track "Aaj Shanibar", from Kolkata, plays on the Worldwide FM station. [How to hear it →](/news/gta-6-bengali-song-rupa-biswas-aaj-shanibar-worldwide-fm/)
 - **Tollywood's take:** Telugu star Akhil Akkineni told Japan's Game*Spark that young Indians now spend on GTA and online games rather than parties or clubs. [What he said →](/news/gta-6-akhil-akkineni-young-indians-spend-on-gta-not-parties/)

@@ -2,7 +2,7 @@
 title: GTA 6 Relationship Meter Explained — Jason and Lucia's 4 Levels, How to Raise It and What Neglect Costs
 description: GTA 6 rates Jason and Lucia's relationship in 4 levels. Missions, texts and hanging out raise it, neglect lowers it, and after the story it locks with a padlock so it can't drop.
 date: 2026-11-20T10:38:00+05:30
-updated: 2026-12-01T02:37:00+05:30
+updated: 2026-12-03T22:38:00+05:30
 tags: [relationship, tips, beginner, guide]
 type: guide
 sources:
@@ -33,6 +33,7 @@ VGC's one-line rule: **do as much together as possible.**
 - **Text.** Send a quick check-in (hold right on the D-pad) and reply to texts promptly when the two are apart.
 - **Hang out:** working out, basketball or pool together all help. Our [gym guide](/news/gta-6-gym-workouts-strength-stamina-guide/) covers where to train.
 - **Crime counts too:** a clean robbery or a successful escape from the cops lifts it ([VGC](https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/)). Rockstar co-studio head Rob Nelson told Edge that beach walks, gym sessions and drives together all build closeness ([GTA Boom](https://www.gtaboom.com/edge-interview-breaks-down-how-the-gta-6-romance-works-f036)).
+- **Carve your initials:** take both of them, plus a knife, to the Old Goliath tree in north-west Ambrosia and carve "J+L" into the trunk for a noticeable bump. [Where and how →](/news/gta-6-old-goliath-tree-carve-initials-relationship-boost/)
 
 Quick extras from our [19 hidden features](/news/gta-6-tips-hidden-features-spoiler-free/): buying clothes for your partner and taking a shower also help.
 

@@ -1,16 +1,16 @@
 ---
-slot: 2026-12-03T20:38:00+05:30
-source: /news/gta-6-third-protagonist-scrapped-rockstar-rob-nelson/
+slot: 2026-12-03T22:39:00+05:30
+source: /news/gta-6-india-gaming-cafes-booked-carryminati-mythpat-views/
 ---
-GTA 6 almost had 3 leads 🎭
+Some fans travel 70 km to play GTA 6 🎮
 
-Rockstar tried 3 protagonists, then 1, before a couple
+Pune cafe: ₹250/hr, fully booked launch week
 
 Also:
-❤️ The love story won
-🚫 No hidden third character to unlock
-🧵 Leaked files: unconfirmed
+💸 PS5 + game: ~₹70,989
+🎬 Bengaluru rooms: ₹600/hr
+📞 Book ahead
 
 Full guide: gta6info (link in bio)
 
-#GTA6 #GTAVI #ViceCity #IndianGaming
+#GTA6 #GTAVI #ViceCity #PS5 #IndianGaming
