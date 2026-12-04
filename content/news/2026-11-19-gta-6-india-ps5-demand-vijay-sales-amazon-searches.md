@@ -1,15 +1,24 @@
 ---
-title: GTA 6 Is Selling PS5s in India — Vijay Sales Stock Went in 3–4 Days, Amazon PlayStation Searches Doubled
-description: GTA 6 pushed PS5 demand in India: Vijay Sales says console stock sold out in 3–4 days with 15–20 day waits, and Amazon India says PlayStation searches more than doubled in two weeks.
+title: GTA 6 PS5 Shortage in India — Out of Stock on Amazon India and Vijay Sales Two Weeks After Launch
+description: Two weeks after GTA 6's launch, the PS5 is out of stock on Amazon India and Vijay Sales, PCQuest reports, with no restock date. Before launch, Vijay Sales stock went in 3–4 days.
 date: 2026-11-19T08:37:00+05:30
-tags: [india, ps5, price, launch-day]
+updated: 2026-12-04T06:37:00+05:30
+tags: [india, ps5, price, stock, launch-day]
 sources:
+  - PCQuest — GTA 6 breaks sales records but drives PlayStation 5 shortages in India and the US | https://www.pcquest.com/gaming/gta-6-breaks-sales-records-but-drives-playstation-5-shortages-in-india-and-the-us-12861597
   - BestMediaInfo — GTA 6 fever grips India as console demand and creator activity surge | https://bestmediainfo.com/mediainfo/mediainfo-digital/gta-6-fever-grips-india-as-console-demand-and-creator-activity-surge-12819630
   - TalkEsport — GTA 6 India launch: global ads, no local campaign, no Hindi | https://www.talkesport.com/editorials/gta-6-india-marketing-launch-editorial/
 ---
-GTA 6 has been playable in India since **12:00 AM IST today**, and Indian retailers say the game has been pulling people into buying a PS5 for weeks. The numbers come from retailers speaking to the media trade site BestMediaInfo ([BestMediaInfo](https://bestmediainfo.com/mediainfo/mediainfo-digital/gta-6-fever-grips-india-as-console-demand-and-creator-activity-surge-12819630)).
+GTA 6 has been playable in India since **12:00 AM IST on 19 November**, and two weeks later the PS5 is hard to find. Before launch, Indian retailers said the game had been pulling people into buying a PS5 for weeks. The numbers come from retailers speaking to the media trade site BestMediaInfo ([BestMediaInfo](https://bestmediainfo.com/mediainfo/mediainfo-digital/gta-6-fever-grips-india-as-console-demand-and-creator-activity-surge-12819630)).
 
-## What retailers are saying
+## New, 4 December: PS5 out of stock two weeks in
+
+- **Amazon India and Vijay Sales are out.** On 3 December PCQuest reported the PS5 was not available on Amazon India or at Vijay Sales, two weeks after GTA 6 launched ([PCQuest](https://www.pcquest.com/gaming/gta-6-breaks-sales-records-but-drives-playstation-5-shortages-in-india-and-the-us-12861597)).
+- **Unofficial sellers are charging more** than the official price, the report says, without giving figures. There's no word on when stock returns, and the report carries no comment from Sony India.
+- **It's not just India.** In the US, Amazon lists the PS5 as "Currently Unavailable" and some resellers ask up to $2,000, PCQuest says.
+- **What to do:** buy only from an official retailer at the list price, and check Amazon, Flipkart, Croma and Vijay Sales again rather than paying a reseller premium. Stock changes by the hour, so a listing may come back before we can update this. No console yet? A [gaming cafe](/news/gta-6-india-gaming-cafes-booked-carryminati-mythpat-views/) or [Xbox Cloud Gaming on Xbox One](/news/gta-6-xbox-one-cloud-gaming-india-time/) gets you playing now.
+
+## On launch day: what retailers said
 
 - **Vijay Sales:** incoming PlayStation stock was **selling out within three to four days**. As supply improved, waiting periods came down to about **15–20 days**.
 - **Amazon India:** PlayStation-related searches on the site **more than doubled over two weeks** in the run-up to launch.
@@ -17,7 +26,7 @@ GTA 6 has been playable in India since **12:00 AM IST today**, and Indian retail
 
 TalkEsport repeats the same retailer figures and notes that the launch has run on Rockstar's global ads, with no India-specific campaign and no Hindi in the game ([TalkEsport](https://www.talkesport.com/editorials/gta-6-india-marketing-launch-editorial/)). More on that: [GTA 6 in Hindi? →](/news/gta-6-hindi-language-support/)
 
-## What this means if you're buying today
+## What this meant on launch day
 
 - **Check stock before you go.** These are retailer comments, not Sony India sales data, and availability varies by city. A 15–20 day wait is possible if a store is out.
 - **Know the full bill.** The game is ₹5,999 (Standard) on PS Store India; with a PS5 Slim the total runs past ₹70,000. [Full price breakdown →](/news/gta-6-price-in-india/)

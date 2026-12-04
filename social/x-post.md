@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-03T22:39:00+05:30
-source: /news/gta-6-india-gaming-cafes-booked-carryminati-mythpat-views/
+slot: 2026-12-04T06:38:00+05:30
+source: /news/gta-6-india-ps5-demand-vijay-sales-amazon-searches/
 ---
-Some fans travel 70 km to play GTA 6 🎮
+India's PS5 shelves are empty 📦
 
-Pune cafe: ₹250/hr, fully booked launch week
+2 weeks into GTA 6: out of stock on Amazon India and Vijay Sales
 
 Also:
-💸 PS5 + game: ~₹70,989
-🎬 Bengaluru rooms: ₹600/hr
-📞 Book ahead
+💸 Resellers charge above list price
+📅 No restock date yet
+🛒 Buy only at the official price
 
 Full guide: gta6info (link in bio)
 

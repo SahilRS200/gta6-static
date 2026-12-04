@@ -1,13 +1,13 @@
 ---
-updated: 2026-12-04T04:37:00+05:30
-headline: About 60 million GTA 6 copies in 12 days, a new estimate says — 47 million of them on PS5
-search: [60 million, 70 km, merch, PC port]
+updated: 2026-12-04T06:38:00+05:30
+headline: PS5 sold out on Amazon India and Vijay Sales — two weeks of GTA 6 and the console is gone
+search: [PS5 stock, 60 million, 70 km, merch]
 ---
 ## 🔥 Hot in India
 
-- **GTA 6 at about 60 million copies.** PS Store DB's estimate for 19–30 November tops Alinea's 57 million; still no India figure beyond Sensor Tower's 2.38 lakh. [The numbers →](/news/gta-6-45-million-copies-sold-4-days-alinea-estimate/)
-- **GTA 6 is booking out India's gaming cafes.** Pune's Wagmi Gaming told CNA some players travel 50–70 km for a ₹250-an-hour PS5 slot. [The cafe rush →](/news/gta-6-india-gaming-cafes-booked-carryminati-mythpat-views/)
-- **GTA 6 merch you can't order from India.** Rockstar's 31 new items run from a $0.99 poster to an $800 jacket, but its store doesn't ship here. [What dropped →](/news/gta-6-merch-drop-31-items-manatees-jersey-rockstar-store-india/)
+- **PS5 out of stock on Amazon India and Vijay Sales.** PCQuest says resellers are charging above list price and there's no restock date. Don't pay a premium; keep checking official stores. [What to do →](/news/gta-6-india-ps5-demand-vijay-sales-amazon-searches/)
+- **GTA 6 at about 60 million copies.** PS Store DB's estimate for 19–30 November tops Alinea's 57 million; India's only figure is still Sensor Tower's 2.38 lakh. [The numbers →](/news/gta-6-45-million-copies-sold-4-days-alinea-estimate/)
+- **No PS5? India's gaming cafes are full.** Pune's Wagmi Gaming told CNA some players travel 50–70 km for a ₹250-an-hour slot. [The cafe rush →](/news/gta-6-india-gaming-cafes-booked-carryminati-mythpat-views/)
 
 ## ✅ Try this today
 
@@ -19,5 +19,5 @@ search: [60 million, 70 km, merch, PC port]
 
 ## 🌍 Around the world
 
-- **A big GTA 6 PC port fan project shuts down.** Leonida Legacy's Discord claims its founder was arrested, over an AI exploit, not Rockstar; unconfirmed. There's still no official PC version. [What we know →](/news/gta-6-pc-port-github-dmca-7800-repositories-take-two/)
-- **GTA 6 nearly had a third protagonist,** Rockstar's Rob Nelson says. [What Rockstar said →](/news/gta-6-third-protagonist-scrapped-rockstar-rob-nelson/)
+- **GTA 6 merch you can't order from India.** Rockstar's 31 new items run from a $0.99 poster to an $800 jacket; its store doesn't ship here. [What dropped →](/news/gta-6-merch-drop-31-items-manatees-jersey-rockstar-store-india/)
+- **A big GTA 6 PC port fan project shuts down,** amid an unconfirmed arrest claim. Still no official PC version. [What we know →](/news/gta-6-pc-port-github-dmca-7800-repositories-take-two/)
