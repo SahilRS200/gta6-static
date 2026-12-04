@@ -1,16 +1,16 @@
 ---
-slot: 2026-12-04T12:38:00+05:30
-source: /news/gta-6-merch-drop-31-items-manatees-jersey-rockstar-store-india/
+slot: 2026-12-04T14:38:00+05:30
+source: /news/gta-6-old-goliath-tree-carve-initials-relationship-boost/
 ---
-31 new GTA 6 merch items just dropped 🛍️
+GTA 6's sweetest secret 🌳
 
-$0.99 poster to $799.99 varsity jacket
+Carve J+L on the Old Goliath tree for a relationship boost
 
 Also:
-⏱️ Some sold out in minutes
-🇮🇳 Rockstar Store won't ship to India
-👕 Dress up in the game instead
+📍 North-west Ambrosia
+🔪 Bring a knife
+👫 Bring Jason and Lucia
 
 Full guide: gta6info (link in bio)
 
-#GTA6 #GTAVI #ViceCity #IndianGaming
+#GTA6 #GTAVI #ViceCity #PS5 #Xbox #IndianGaming
