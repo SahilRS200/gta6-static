@@ -1,6 +1,6 @@
 ---
 title: GTA 6 Modder Finds a Liberty City Lookalike Hidden in a Zombie Minigame — DLC Hint or Just Detail?
-description: A modder walked through Freedom City, the map of GTA 6's Street Trash 3 zombie minigame, and found New York-style streets and a subway entrance. Fans read a Liberty City DLC hint; nothing is confirmed.
+description: A modder walked through Freedom City, the map of GTA 6's Street Trash 3 zombie minigame, and found New York-style streets and a subway entrance. Fans see a Liberty City hint; nothing is confirmed.
 date: 2026-12-04T22:37:00+05:30
 tags: [dlc, easter-eggs, mods, rockstar]
 type: news
