@@ -25,3 +25,5 @@ Played *Red Dead Redemption 2*? Rockstar has put **Arthur Morgan's hat** into GT
 ## More Rockstar callbacks
 
 Looking for more nods to older Rockstar games? See the [Michael and Jimmy De Santa poster](/news/gta-6-michael-jimmy-de-santa-easter-egg-righteous-slaughter-poster/), the [Vice City portal and Tommy Vercetti's shirt](/news/gta-6-vice-city-portal-tommy-vercetti-shirt-easter-egg/), the [Dexter apartment](/news/gta-6-dexter-easter-egg-trinity-apartments-slice-of-life-boat/), and the [Undead Nightmare jade mask painting](/news/gta-6-undead-nightmare-easter-egg-rialto-islands-jade-mask-painting/).
+
+Want the full cowboy outfit? Fans post Arthur Morgan-style looks on the fan site GTA Fits, with the shop for every piece: [GTA 6 outfits guide →](/news/gta-6-outfits-gta-fits-fan-site-where-to-buy-clothes-daily-challenge/)
