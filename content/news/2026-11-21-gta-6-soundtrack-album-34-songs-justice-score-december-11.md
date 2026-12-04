@@ -2,7 +2,7 @@
 title: GTA 6 Soundtrack Is the First Game Album to Hit No. 1 on the Billboard 200 — 165,000 Units in Week One
 description: Grand Theft Auto VI: The Album debuts at No. 1 on the Billboard 200 with 165,000 units, a first for a game soundtrack. The Deluxe Edition has 57 songs; Justice's score lands 11 December.
 date: 2026-11-21T10:37:00+05:30
-updated: 2026-11-30T07:38:00+05:30
+updated: 2026-12-05T04:37:00+05:30
 tags: [radio, music, rockstar, records]
 sources:
   - Complex — Grand Theft Auto VI makes history as first video game soundtrack to top Billboard 200 | https://www.complex.com/music/a/markelibert/gta-6-album-billboard-200-number-one-debut
@@ -12,6 +12,7 @@ sources:
   - Noisy Pixel — The Album Deluxe Edition now streaming with 23 bonus tracks | https://noisypixel.net/grand-theft-auto-vi-album-deluxe-edition-23-bonus-tracks-streaming/
   - XboxAchievements — GTA VI: The Album Deluxe Edition out now with 23 bonus tracks | https://www.xboxachievements.com/news/gta-6-the-album-deluxe-edition-out-now-23-bonus-tracks/
   - GTA BOOM — Rockstar drops a GTA 6 Deluxe album with 23 new tracks | https://www.gtaboom.com/rockstar-just-dropped-a-gta-6-deluxe-album-with-23-new-tracks-e16c
+  - Final Weapon — The Game Awards 2026 to feature a Music of Grand Theft Auto VI performance | https://finalweapon.net/2026/12/04/the-game-awards-2026-grand-theft-auto-vi-performance/
 ---
 **Loved a song on the radio while driving through Vice City? You can now play it outside the game.** *Grand Theft Auto VI: The Album* is out on streaming services with **34 original songs**, and an original score by the French duo Justice follows on **11 December 2026** ([Noisy Pixel](https://noisypixel.net/grand-theft-auto-vi-album-34-songs-justice-score-december-11/)).
 
@@ -37,7 +38,7 @@ sources:
 
 ## The Justice score
 
-Justice's score for the game comes out separately on **11 December 2026** on streaming services, with **30 tracks** plus digital bonus material ([Complex](https://www.complex.com/music/a/dimassanfiorenzo/grand-theft-auto-vi-album-tracklist-features)). In India that's the same day as The Game Awards (6:30 AM IST), where GTA 6 has [8 nominations →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
+Justice's score for the game comes out separately on **11 December 2026** on streaming services, with **30 tracks** plus digital bonus material ([Complex](https://www.complex.com/music/a/dimassanfiorenzo/grand-theft-auto-vi-album-tracklist-features)). In India that's the same day as The Game Awards (from 6 AM IST), where GTA 6 has 8 nominations and a one-night live "Music of Grand Theft Auto VI" performance ([Final Weapon](https://finalweapon.net/2026/12/04/the-game-awards-2026-grand-theft-auto-vi-performance/)). [What to know →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
 
 ## That Sidhu Moosewala clip
 
