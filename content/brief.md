@@ -1,17 +1,17 @@
 ---
-updated: 2026-12-04T10:39:00+05:30
-headline: GTA 6's hidden Sync Shot — tag two enemies and Jason and Lucia drop both at the same moment
-search: [sync shot, PS5 stock, 70 km, QR code]
+updated: 2026-12-04T12:38:00+05:30
+headline: Over 10,000 GTA 6 'PC port' repos taken down — and Take-Two's own notices hint at a PC version
+search: [PC port, PS5 stock, sync shot, 70 km]
 ---
 ## 🔥 Hot in India
 
-- **GTA 6's hidden Sync Shot.** With your partner close, tag two enemies and fire at one; Jason or Lucia drops the other at once. Ideal for two guards. [How it works →](/news/gta-6-sync-shot-jason-lucia-tag-two-enemies-takedown/)
-- **PS5 still out of stock in India, and Sony's own US store is empty too.** Sony is taking pre-orders for refurbished PS5s shipping 18 December. Don't pay a reseller premium. [What to do →](/news/gta-6-india-ps5-demand-vijay-sales-amazon-searches/)
+- **Take-Two's takedown notices hint at GTA 6 on PC.** They describe a working PC version made before Take-Two's own release; about 10,857 port repos are gone. Still no PC date, so skip every "PC download". [What it means →](/news/gta-6-pc-port-github-dmca-7800-repositories-take-two/)
+- **PS5 still out of stock in India.** Sony's own US store is empty too; don't pay a reseller premium. [What to do →](/news/gta-6-india-ps5-demand-vijay-sales-amazon-searches/)
 - **No PS5? India's gaming cafes are full.** Some Pune players travel 50–70 km for a ₹250-an-hour slot. [The cafe rush →](/news/gta-6-india-gaming-cafes-booked-carryminati-mythpat-views/)
 
 ## ✅ Try this today
 
-- **GTA 6's secret phone numbers and QR code.** A stuntman mission's QR code says text "MEOW" to 1-999-GETHAIR. Don't dial from India. [What they do →](/news/gta-6-phone-numbers-qr-codes-easter-egg-1-999-bad-guys/)
+- **GTA 6's hidden Sync Shot.** Tag two enemies, fire at one, and Jason or Lucia drops the other at once. [How it works →](/news/gta-6-sync-shot-jason-lucia-tag-two-enemies-takedown/)
 
 ## 🛠️ Fix of the day
 

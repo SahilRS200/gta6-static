@@ -1,15 +1,16 @@
 ---
-slot: 2026-12-04T10:39:00+05:30
-source: /news/gta-6-sync-shot-jason-lucia-tag-two-enemies-takedown/
+slot: 2026-12-04T12:38:00+05:30
+source: /news/gta-6-merch-drop-31-items-manatees-jersey-rockstar-store-india/
 ---
-GTA 6 has a hidden Sync Shot 🎯
+31 new GTA 6 merch items just dropped 🛍️
 
-Tag 2 enemies, shoot one, your partner drops the other at once
+$0.99 poster to $799.99 varsity jacket
 
 Also:
-👥 Keep your partner close
-🔇 Ideal for 2 guards
+⏱️ Some sold out in minutes
+🇮🇳 Rockstar Store won't ship to India
+👕 Dress up in the game instead
 
 Full guide: gta6info (link in bio)
 
-#GTA6 #GTAVI #ViceCity #PS5 #Xbox #IndianGaming
+#GTA6 #GTAVI #ViceCity #IndianGaming
