@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-04T12:38:00+05:30
+updated: 2026-12-04T22:38:00+05:30
 headline: Two weeks into GTA 6, the PS5 is out of stock on Amazon India and Vijay Sales, PCQuest reports.
 price: ₹5,999 Standard · ₹7,499 Ultimate on PlayStation Store India
 ---
@@ -38,4 +38,4 @@ price: ₹5,999 Standard · ₹7,499 Ultimate on PlayStation Store India
 - **Tollywood's take:** Telugu star Akhil Akkineni told Japan's Game*Spark that young Indians now spend on GTA and online games rather than parties or clubs. [What he said →](/news/gta-6-akhil-akkineni-young-indians-spend-on-gta-not-parties/)
 - **Padlock or won't start?** Check the account, restore licences, update the PS5 and redeem your code. [6 fixes →](/news/gta-6-locked-not-starting-ps5-fix-india/)
 - **On PC? No GTA 6 yet.** Rockstar hasn't announced a PC date; a GamesBeat report says early 2027, unconfirmed. Any PC download is a scam: a $200 dark-web kit now pushes fake "GTA 6 PC" links through YouTube Shorts. [What we know →](/news/gta-6-pc-release-date-gta-5-steam-players-rise/) · [Spot the scam →](/news/gta-6-free-download-apk-scam-warning/)
-- **Skip the leaked "Xbox build" and its PC ports.** Fan ports run stolen files, and fake copies carry malware. Take-Two has now had about 10,857 of these projects pulled off GitHub, and its notices hint at an official PC version (no date yet). [The takedown →](/news/gta-6-pc-port-github-dmca-7800-repositories-take-two/) · [The leak →](/news/gta-6-xbox-build-leak-cyberleek-209gb-november-23/)
+- **Skip the leaked "Xbox build" and its PC ports.** Fan ports run stolen files, and fake copies carry malware. Take-Two has now had 13,892 of these projects pulled off GitHub, and its notices hint at an official PC version (no date yet). [The takedown →](/news/gta-6-pc-port-github-dmca-7800-repositories-take-two/) · [The leak →](/news/gta-6-xbox-build-leak-cyberleek-209gb-november-23/)

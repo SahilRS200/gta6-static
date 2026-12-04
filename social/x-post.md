@@ -1,16 +1,15 @@
 ---
-slot: 2026-12-04T20:37:00+05:30
-source: /news/gta-6-best-selling-physical-game-us-2026-one-week-circana/
+slot: 2026-12-04T22:38:00+05:30
+source: /news/gta-6-liberty-city-map-street-trash-minigame-dlc-hint/
 ---
-No disc, still a record 📦
+Liberty City hiding in GTA 6? 🗽
 
-GTA 6 is 2026's best-selling US boxed game after 1 week (Circana).
+A modder walked the map behind GTA 6's zombie minigame: New York-style streets, even a subway.
 
 Also:
-🗾 Japan: 200,759 boxes in 4 days
-💷 UK: ~£32M in 3 days
-🔑 India's box is a code too
+🎮 Normally seen top-down
+⏳ No DLC announced
 
 Full guide: gta6info (link in bio)
 
-#GTA6 #GTAVI #ViceCity #PS5 #Xbox #IndianGaming
+#GTA6 #GTAVI #ViceCity #IndianGaming
