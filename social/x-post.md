@@ -1,14 +1,14 @@
 ---
-slot: 2026-12-04T16:37:00+05:30
-source: /news/gta-6-rockstar-quiet-moments-hardest-washington-post-interview/
+slot: 2026-12-04T18:38:00+05:30
+source: /news/gta-6-races-rubber-banding-how-to-win/
 ---
-GTA 6's hardest missions? The quiet ones 🍸
+GTA 6 races feel rigged? 🏁
 
-33,000+ NPCs who can talk, 100+ bars
+Rubber banding eats big leads. Sit 2nd or 3rd, save nitrous, boost in the last 15-20%.
 
 Also:
-🏢 1,000+ enterable buildings
-🚓 Fewer off-script mission fails
+💰 First street race: $3,000
+🔄 Crashed? Keep going
 
 Full guide: gta6info (link in bio)
 
