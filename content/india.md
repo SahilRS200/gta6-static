@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-04T06:37:00+05:30
+updated: 2026-12-04T10:39:00+05:30
 headline: Two weeks into GTA 6, the PS5 is out of stock on Amazon India and Vijay Sales, PCQuest reports.
 price: ₹5,999 Standard · ₹7,499 Ultimate on PlayStation Store India
 ---
@@ -13,7 +13,7 @@ price: ₹5,999 Standard · ₹7,499 Ultimate on PlayStation Store India
 
 ## 🎮 PS5 and Xbox
 
-- **PS5 out of stock on Amazon India and Vijay Sales,** PCQuest reported on 3 December, with resellers charging above list price and no restock date. Buy only at the official price. [What to do →](/news/gta-6-india-ps5-demand-vijay-sales-amazon-searches/)
+- **PS5 out of stock on Amazon India and Vijay Sales,** PCQuest reported on 3 December, with resellers charging above list price and no restock date. Even Sony's own US store is out, with refurbished PS5s on pre-order for 18 December (Kotaku). Buy only at the official price. [What to do →](/news/gta-6-india-ps5-demand-vijay-sales-amazon-searches/)
 - **About 2.38 lakh PlayStation copies sold in India in 3 days,** Sensor Tower estimates for 19–21 November. Rockstar hasn't given an official India figure. [The India numbers →](/news/gta-6-india-sales-238000-ps5-copies-3-days-sensor-tower/)
 - **Update 01.003.000 is out:** 1.178 GB on PS5, 2.34 GB on Xbox, now out for every PS5 after a three-wave rollout that ended about 9:30 PM IST on 30 November. It fixes stuck weather, the Chapter 3 switch softlock and many crashes, and ends the first-person phone glitch. [Patch notes →](/news/gta-6-update-01-003-000-patch-notes-weather-softlock-fix/)
 - **Crashing with CE-108255-1? Sony India is investigating.** It told one PS5 player London had no more fixes and offered a refund under the faulty-content rule; it's case by case. [Can you get one →](/news/gta-6-ce-108255-1-sony-india-refund-ps5-crash/)

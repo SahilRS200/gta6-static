@@ -1,14 +1,14 @@
 ---
-slot: 2026-12-04T08:37:00+05:30
-source: /news/gta-6-phone-numbers-qr-codes-easter-egg-1-999-bad-guys/
+slot: 2026-12-04T10:39:00+05:30
+source: /news/gta-6-sync-shot-jason-lucia-tag-two-enemies-takedown/
 ---
-GTA 6 hid jokes in its phone numbers 📞
+GTA 6 has a hidden Sync Shot 🎯
 
-Kotaku called 1-999-BAD-GUYS from a billboard: invalid
+Tag 2 enemies, shoot one, your partner drops the other at once
 
 Also:
-📱 A QR code says text MEOW to 1-999-GETHAIR
-🚫 Don't dial them from India
+👥 Keep your partner close
+🔇 Ideal for 2 guards
 
 Full guide: gta6info (link in bio)
 

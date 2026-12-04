@@ -19,6 +19,7 @@ GTA 6 isn't a stealth game, but one player has made it look like one. A clip of 
 
 - **Save first.** Military bases turn deadly fast; [save by hand](/news/gta-6-how-to-save-manual-save-crash-lost-progress/) before you go in.
 - **Know the base.** Our [fighter jet guide](/news/gta-6-fighter-jet-military-base-mile-zero-how-to-steal/) covers Mile Zero Air Station, the ways in and how to leave alive.
+- **Two guards at once?** Try the [Sync Shot](/news/gta-6-sync-shot-jason-lucia-tag-two-enemies-takedown/): tag both and Jason and Lucia drop them together.
 - **Stay quiet longer.** The [Focus ability](/news/gta-6-focus-ability-explained-how-to-use-level-up/) and [how the wanted level works](/news/gta-6-wanted-level-heat-system-explained/) help you pick your moment.
 
 Want to go further? [A player beat the whole story without killing anyone →](/news/gta-6-no-kill-run-pacifist-story-45-hours-nonlethal-tips/). Another viral escape this week: [Lucia rides a bike into a truck and Jason drives off →](/news/gta-6-viral-getaway-lucia-bike-into-truck-place-beyond-the-pines/). More on the [GTA 6 India hub](/gta-6-india/).

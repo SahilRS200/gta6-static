@@ -1,17 +1,17 @@
 ---
-updated: 2026-12-04T08:37:00+05:30
-headline: PS5 sold out on Amazon India and Vijay Sales — two weeks of GTA 6 and the console is gone
-search: [PS5 stock, 70 km, QR code, 60 million]
+updated: 2026-12-04T10:39:00+05:30
+headline: GTA 6's hidden Sync Shot — tag two enemies and Jason and Lucia drop both at the same moment
+search: [sync shot, PS5 stock, 70 km, QR code]
 ---
 ## 🔥 Hot in India
 
-- **PS5 out of stock on Amazon India and Vijay Sales.** PCQuest says resellers are charging above list price, with no restock date. Don't pay a premium. [What to do →](/news/gta-6-india-ps5-demand-vijay-sales-amazon-searches/)
-- **No PS5? India's gaming cafes are full.** Pune's Wagmi Gaming told CNA some players travel 50–70 km for a ₹250-an-hour slot. [The cafe rush →](/news/gta-6-india-gaming-cafes-booked-carryminati-mythpat-views/)
+- **GTA 6's hidden Sync Shot.** With your partner close, tag two enemies and fire at one; Jason or Lucia drops the other at once. Ideal for two guards. [How it works →](/news/gta-6-sync-shot-jason-lucia-tag-two-enemies-takedown/)
+- **PS5 still out of stock in India, and Sony's own US store is empty too.** Sony is taking pre-orders for refurbished PS5s shipping 18 December. Don't pay a reseller premium. [What to do →](/news/gta-6-india-ps5-demand-vijay-sales-amazon-searches/)
+- **No PS5? India's gaming cafes are full.** Some Pune players travel 50–70 km for a ₹250-an-hour slot. [The cafe rush →](/news/gta-6-india-gaming-cafes-booked-carryminati-mythpat-views/)
 
 ## ✅ Try this today
 
-- **GTA 6's secret phone numbers and QR code.** Kotaku tried them: 1-999-BAD-GUYS is dead, and a stuntman mission's QR code says text "MEOW" to 1-999-GETHAIR. Don't dial from India. [What they do →](/news/gta-6-phone-numbers-qr-codes-easter-egg-1-999-bad-guys/)
-- **Carve "J+L" into the Old Goliath tree** in north-west Ambrosia for a relationship boost. [Where and how →](/news/gta-6-old-goliath-tree-carve-initials-relationship-boost/)
+- **GTA 6's secret phone numbers and QR code.** A stuntman mission's QR code says text "MEOW" to 1-999-GETHAIR. Don't dial from India. [What they do →](/news/gta-6-phone-numbers-qr-codes-easter-egg-1-999-bad-guys/)
 
 ## 🛠️ Fix of the day
 
@@ -20,4 +20,3 @@ search: [PS5 stock, 70 km, QR code, 60 million]
 ## 🌍 Around the world
 
 - **GTA 6 at about 60 million copies,** per PS Store DB's 19–30 November estimate. [The numbers →](/news/gta-6-45-million-copies-sold-4-days-alinea-estimate/)
-- **GTA 6 merch you can't order from India.** Rockstar's store doesn't ship here. [What dropped →](/news/gta-6-merch-drop-31-items-manatees-jersey-rockstar-store-india/)
