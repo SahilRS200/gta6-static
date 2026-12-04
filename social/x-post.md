@@ -1,16 +1,15 @@
 ---
-slot: 2026-12-04T06:38:00+05:30
-source: /news/gta-6-india-ps5-demand-vijay-sales-amazon-searches/
+slot: 2026-12-04T08:37:00+05:30
+source: /news/gta-6-phone-numbers-qr-codes-easter-egg-1-999-bad-guys/
 ---
-India's PS5 shelves are empty 📦
+GTA 6 hid jokes in its phone numbers 📞
 
-2 weeks into GTA 6: out of stock on Amazon India and Vijay Sales
+Kotaku called 1-999-BAD-GUYS from a billboard: invalid
 
 Also:
-💸 Resellers charge above list price
-📅 No restock date yet
-🛒 Buy only at the official price
+📱 A QR code says text MEOW to 1-999-GETHAIR
+🚫 Don't dial them from India
 
 Full guide: gta6info (link in bio)
 
-#GTA6 #GTAVI #ViceCity #PS5 #IndianGaming
+#GTA6 #GTAVI #ViceCity #PS5 #Xbox #IndianGaming

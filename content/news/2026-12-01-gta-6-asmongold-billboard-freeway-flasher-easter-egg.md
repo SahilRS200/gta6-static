@@ -23,6 +23,6 @@ He saw it on stream and laughed: "So now even I'm in GTA 6. That's crazy." He jo
 
 - **Spot it yourself.** Billboards line Leonida's highways; keep an eye out on long drives. The exact spot hasn't been published yet.
 - **Streaming it?** Read our guide to [streaming GTA 6 on YouTube without strikes](/news/gta-6-youtube-strikes-copyright-claims-streamers-nudity-mute-music/).
-- **More hidden jokes:** the [self-aware NPC in Belville](/news/gta-6-self-aware-npc-belville-garage-simulation-conspiracy-board/) and [every Easter egg we've covered](/news/gta-6-easter-eggs-fast-furious-car-tower-egg-cutscene/).
+- **More hidden jokes:** [what happens when you call 1-999-BAD-GUYS or scan the game's QR code](/news/gta-6-phone-numbers-qr-codes-easter-egg-1-999-bad-guys/), the [self-aware NPC in Belville](/news/gta-6-self-aware-npc-belville-garage-simulation-conspiracy-board/) and [every Easter egg we've covered](/news/gta-6-easter-eggs-fast-furious-car-tower-egg-cutscene/).
 
 Related: [why GTA 6 has no '6-7' memes](/news/gta-6-no-6-7-memes-rockstar-rob-nelson-timeless-satire/) · [GTA 6 in India](/gta-6-india/)
