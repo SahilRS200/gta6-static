@@ -1,15 +1,14 @@
 ---
-slot: 2026-12-04T14:38:00+05:30
-source: /news/gta-6-old-goliath-tree-carve-initials-relationship-boost/
+slot: 2026-12-04T16:37:00+05:30
+source: /news/gta-6-rockstar-quiet-moments-hardest-washington-post-interview/
 ---
-GTA 6's sweetest secret 🌳
+GTA 6's hardest missions? The quiet ones 🍸
 
-Carve J+L on the Old Goliath tree for a relationship boost
+33,000+ NPCs who can talk, 100+ bars
 
 Also:
-📍 North-west Ambrosia
-🔪 Bring a knife
-👫 Bring Jason and Lucia
+🏢 1,000+ enterable buildings
+🚓 Fewer off-script mission fails
 
 Full guide: gta6info (link in bio)
 
