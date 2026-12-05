@@ -2,7 +2,7 @@
 title: GTA 6 at The Game Awards 2026 — 8 Nominations and a Live 'Music of GTA VI' Show, 11 December from 6 AM IST
 description: GTA 6 has eight Game Awards 2026 nominations, including Game of the Year, and gets a one-night live music performance. Vote by 10 December; watch from 6 AM IST on 11 December.
 date: 2026-11-20T14:38:00+05:30
-updated: 2026-12-05T04:37:00+05:30
+updated: 2026-12-05T12:38:00+05:30
 tags: [game-awards, reviews, rockstar, records, music]
 type: news
 sources:
@@ -11,6 +11,7 @@ sources:
   - CNBC — How GTA VI's launch fuels a booming content economy (eight nominations) | https://www.cnbc.com/2026/11/20/gta-vi-launch-streaming-content-economy.html
   - CBC — Grand Theft Auto VI nominated for game of the year | https://www.cbc.ca/news/entertainment/game-of-the-year-9.7425430
   - Final Weapon — The Game Awards 2026 to feature a 'Music of Grand Theft Auto VI' performance | https://finalweapon.net/2026/12/04/the-game-awards-2026-grand-theft-auto-vi-performance/
+  - VGTimes — The Game Awards 2026 Players' Voice Round 2 voting is now live | https://vgtimes.com/gaming-news/176693-the-game-awards-2026-players-voice-round-2-voting-is-now-live.html
   - Beebom — Justice to perform GTA 6 soundtrack live at The Game Awards 2026 | https://beebom.com/justice-to-perform-gta-6-soundtrack-live-at-the-game-awards-2026/
 ---
 GTA 6 has been out for a day and it is already up for **eight awards at The Game Awards 2026**, including **Game of the Year**. The nominations were announced on 17 November, two days before launch ([VGC](https://www.videogameschronicle.com/news/gta-6-is-the-most-nominated-game-at-the-game-awards-2026/), [CBC](https://www.cbc.ca/news/entertainment/game-of-the-year-9.7425430)).
@@ -42,6 +43,7 @@ There are **six** nominees this year: GTA 6, *007 First Light*, *Control Resonan
 ## When to vote and watch, in IST
 
 - **Fan voting** is open at thegameawards.com until **9 December, 6 PM PT — 7:30 AM IST on 10 December**. Fans' votes count for **10%**; the jury decides the other 90% ([VGC](https://www.videogameschronicle.com/news/gta-6-is-the-most-nominated-game-at-the-game-awards-2026/)).
+- **Players' Voice, round 2 is live,** and GTA 6 is one of the **10 games** left from the first 30. Pick up to five on the official bracket page at thegameawards.com; the top five go through to the final round, which starts right after this one ([VGTimes](https://vgtimes.com/gaming-news/176693-the-game-awards-2026-players-voice-round-2-voting-is-now-live.html)).
 - **The show** goes live on **Thursday 10 December at 4:30 PM PT / 7:30 PM ET**, which is **6:00 AM IST on Friday 11 December** ([Final Weapon](https://finalweapon.net/2026/12/04/the-game-awards-2026-grand-theft-auto-vi-performance/)). It streams free on YouTube, Twitch and TikTok, and on Disney+.
 
 Critics already gave it a 99 on Metacritic: [what the reviews said](/news/gta-6-reviews-metacritic-99/). For what players think, see [player reactions](/news/gta-6-player-reactions-critics-99-fans-split-30fps/). Everything else coming up is on [What's next](/whats-next/).

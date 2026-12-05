@@ -1,16 +1,15 @@
 ---
-slot: 2026-12-05T10:37:00+05:30
-source: /news/gta-6-online-leak-39-99-standalone-no-private-lobbies-rumour/
+slot: 2026-12-05T12:38:00+05:30
+source: /news/gta-6-france-national-library-bnf-archive-sketches-justice-score/
 ---
-Rumoured GTA 6 Online leak 👀
+GTA 6 is going into a national library 📚
 
-Claim: free with the game or $39.99 on its own
+Rockstar gave France's BnF sketches and early builds
 
 Also:
-🚫 No solo or private lobbies
-🎰 No casino at launch
-❓ Rockstar hasn't confirmed any of it
+🎵 Justice handed over the score
+🔬 For researchers, not players
 
 Full guide: gta6info (link in bio)
 
-#GTA6 #GTAVI #ViceCity #PS5 #Xbox #IndianGaming
+#GTA6 #GTAVI #ViceCity #IndianGaming

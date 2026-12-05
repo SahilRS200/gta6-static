@@ -1,20 +1,19 @@
 ---
-updated: 2026-12-05T10:37:00+05:30
-headline: Rumoured GTA 6 Online leak claims $39.99 standalone, no private lobbies and no casino at launch; Rockstar is silent
-search: [GTA 6 Online, PS5 stock, jepsen, game awards]
+updated: 2026-12-05T12:38:00+05:30
+headline: GTA 6 enters France's national library: Rockstar hands over sketches, early builds and Justice's score
+search: [library, PS5 stock, fountain, GTA 6 Online]
 ---
 ## 🔥 Hot in India
 
-- **A GTA 6 Online leak, rumoured.** An X account claims Online comes free with the game or $39.99 alone, with no private lobbies and Ultimate bonuses carrying over. No proof, no Rockstar word. [Every claim →](/news/gta-6-online-leak-39-99-standalone-no-private-lobbies-rumour/)
+- **GTA 6 is going into France's national library.** Rockstar gave the BnF sketches, work-in-progress versions and design files; Justice deposited the score. Researchers get it, not players. [What's in it →](/news/gta-6-france-national-library-bnf-archive-sketches-justice-score/)
 - **PS5 still out of stock in India.** Amazon India and Vijay Sales are empty and resellers charge above list price; buy only at the official price. [What to do →](/news/gta-6-india-ps5-demand-vijay-sales-amazon-searches/)
-- **Carly Rae Jepsen played her own GTA 6 mission.** The "Run Away With Me" jet ski race pushed her song to No. 12 in the UK. [Her clip →](/news/gta-6-carly-rae-jepsen-plays-run-away-with-me-jet-ski-mission/)
+- **A GTA 6 Online leak, rumoured.** An X account claims 9.99 standalone and no private lobbies. No proof, no Rockstar word. [Every claim →](/news/gta-6-online-leak-39-99-standalone-no-private-lobbies-rumour/)
 
 ## ✅ Try this today
 
-- **On Chapter 4? Don't start Sunset yet.** Fund BuckMe savings, claim two free Status Auto cars and catch Shayna's call first. [The checklist →](/news/gta-6-chapter-4-checklist-before-sunset-chapter-5/)
-- **Vote for GTA 6 at The Game Awards.** Voting closes 7:30 AM IST on 10 December; the live GTA 6 music show airs 6 AM IST on 11 December. [Times →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
+- **Drink from the Fountain of Youth.** A gazebo in southern Capri tops up Health, Stamina and Focus for a while; it has a cooldown. [Where →](/news/gta-6-fountain-of-youth-capri-location-health-stamina-focus-boost/)
+- **Vote for GTA 6 twice.** It's in the Players' Voice top 10, and main voting closes 7:30 AM IST on 10 December. [How →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
 
 ## 🌍 Around the world
 
-- **A Guinness record, reportedly.** Outlets say Guinness named GTA 6 the highest-rated game ever; its record page hasn't changed yet. [The details →](/news/gta-6-reviews-metacritic-99/)
-- **Ignore "GTA 6 Online early access" sellers.** No Online exists to buy. [Avoid scams →](/news/gta-6-free-download-apk-scam-warning/)
+- **Carly Rae Jepsen played her own GTA 6 mission.** Her song is now No. 12 in the UK. [Her clip →](/news/gta-6-carly-rae-jepsen-plays-run-away-with-me-jet-ski-mission/)
