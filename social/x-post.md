@@ -1,15 +1,14 @@
 ---
-slot: 2026-12-05T20:38:00+05:30
-source: /news/gta-6-capri-cops-by-invitation-only-secret-arrest-mission-moreland-shotgun/
+slot: 2026-12-05T22:37:00+05:30
+source: /news/gta-6-luxury-watches-belpoint-yacht-safe-code-731997/
 ---
-GTA 6's secret mission starts when you get busted 🚔
+GTA 6's "$2 million" watch is real. You can't sell it ⌚
 
-Chapter 3: let Capri's cops arrest you, don't resist
+Belpoint yacht wreck, safe code 731997
 
 Also:
-🔓 Kick the cage open
-🔫 CPD Moreland 850 in the cop car
-💾 Save first
+🚤 Boat to the south shore
+⏱️ 10 watches unlock a time cheat post-story
 
 Full guide: gta6info (link in bio)
 
