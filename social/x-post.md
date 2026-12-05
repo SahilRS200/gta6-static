@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-05T06:37:00+05:30
-source: /news/gta-6-outfits-gta-fits-fan-site-where-to-buy-clothes-daily-challenge/
+slot: 2026-12-05T08:39:00+05:30
+source: /news/gta-6-carly-rae-jepsen-plays-run-away-with-me-jet-ski-mission/
 ---
-Love a Jason or Lucia fit? 👕
+Carly Rae Jepsen played her own GTA 6 mission 🎵
 
-Fan site GTA Fits lists every piece and the in-game store that sells it.
+GTA 6 sent Run Away With Me to No. 12 in the UK, a new peak
 
 Also:
-🗳️ Daily themes like Date Night
-⚠️ It sells nothing; never give your login
+🎮 She steered the pad like a wheel
+🌊 It's the early jet ski race
 
 Full guide: gta6info (link in bio)
 
-#GTA6 #GTAVI #ViceCity #PS5 #Xbox #IndianGaming
+#GTA6 #GTAVI #ViceCity #PS5 #IndianGaming

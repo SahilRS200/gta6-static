@@ -22,6 +22,7 @@ sources:
 - **The old best was No. 26.** No game soundtrack had even reached the top 20 before; *BTS World* held the record at No. 26 ([Complex](https://www.complex.com/music/a/markelibert/gta-6-album-billboard-200-number-one-debut)).
 - **Vinyl did the heavy lifting.** It sold 85,000 copies, 57,000 of them on vinyl across 11 variants, and drew about 80.8 million on-demand streams. It also tops Top Album Sales and Top Streaming Albums ([Complex](https://www.complex.com/music/a/markelibert/gta-6-album-billboard-200-number-one-debut)).
 - **It beat Olivia Rodrigo,** whose album came second with 64,000 units ([Complex](https://www.complex.com/music/a/markelibert/gta-6-album-billboard-200-number-one-debut)).
+- **Single songs are climbing too.** Carly Rae Jepsen's 2015 "Run Away With Me", from an early jet ski mission, hit a new UK peak of No. 12, and she has now played the scene herself. [Her clip →](/news/gta-6-carly-rae-jepsen-plays-run-away-with-me-jet-ski-mission/)
 
 ## The Deluxe Edition adds 23 songs
 

@@ -1,17 +1,23 @@
 ---
-title: GTA 6 Reviews Are Out — 99 on Metacritic, Tied for the Highest Score Ever
-description: GTA 6 reviews went live on 18 November and the game sits at 99 on Metacritic, tying Zelda: Ocarina of Time. What critics praise, the complaints, and how to read them spoiler-free.
+title: GTA 6 Reviews — 99 on Metacritic, and a Reported Guinness Record as the Highest-Rated Game Ever
+description: GTA 6 sits at 99 on Metacritic, level with Zelda: Ocarina of Time, and Guinness has reportedly named it the highest-rated game on review count. What critics praise and the complaints.
 date: 2026-11-18T17:50:00+05:30
-updated: 2026-11-21T06:38:00+05:30
-tags: [reviews, launch-day, ps5, xbox]
+updated: 2026-12-05T08:38:00+05:30
+tags: [reviews, records, launch-day, ps5, xbox]
 sources:
   - Forbes — The GTA 6 Metacritic review score is in and ties an all-time record | https://www.forbes.com/sites/paultassi/2026/11/18/the-gta-6-metacritic-review-score-is-in-and-ties-an-all-time-record/
   - GamesRadar+ — GTA 6 Metacritic score matches Zelda: Ocarina of Time | https://www.gamesradar.com/games/grand-theft-auto/gta-6-metacritic-score-makes-it-the-highest-rated-game-of-all-time-matching-the-og-zelda-ocarina-of-time/
   - Dexerto — GTA 6 is the joint best-reviewed game of all time | https://www.dexerto.com/gta/gta-6-is-the-joint-best-reviewed-game-of-the-all-time-3429300/
   - Beebom — GTA 6 review roundup | https://beebom.com/gta-6-review-roundup/
   - VICE — GTA 6 review roundup | https://www.vice.com/en/article/gta-6-review-roundup/
+  - Gamemeca — GTA 6 takes Guinness record for highest-rated game, ahead of Zelda | https://www.gamemeca.com/en/view.php?gid=1784792
+  - MobiDevices — Guinness World Records names GTA 6 the highest-rated game | https://mobidevices.com/en/gta-6-guinness-record
+  - VGTimes — GTA 6 enters the Guinness World Records | https://vgtimes.com/gaming-news/176673-gta-6-enters-the-guinness-world-records.html
+  - Guinness World Records — Most critically acclaimed videogame (Metacritic) | https://www.guinnessworldrecords.com/world-records/455351-most-critically-acclaimed-videogame-metacritic
   - TechRadar — GTA 6 will launch at 30fps on PS5 and Xbox | https://techradar.com/gaming/gta-6-will-launch-at-30fps-on-ps5-and-xbox-for-now-confirms-rockstar-but-while-60fps-is-reportedly-possible-its-a-40fps-mode-we-really-want-to-see
 ---
+**Update, 5 December: a Guinness record, reportedly.** Guinness World Records has named GTA 6 the highest-rated game by critics, ahead of *Ocarina of Time*, Gamemeca, MobiDevices and VGTimes report. Both sit at 99 on Metacritic, so the tiebreak was volume: about **177 critic reviews** for GTA 6 (163 on PS5, 14 on Xbox) against **22** for Zelda's 1998 classic ([Gamemeca](https://www.gamemeca.com/en/view.php?gid=1784792), [MobiDevices](https://mobidevices.com/en/gta-6-guinness-record)). Guinness's own record page still lists *Ocarina of Time* as we write, so treat it as reported until that changes ([Guinness World Records](https://www.guinnessworldrecords.com/world-records/455351-most-critically-acclaimed-videogame-metacritic)). Players are less impressed: MobiDevices puts the PS5 user score at **6.0** as of 2 December. Next up: [GTA 6's 8 nominations at The Game Awards →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
+
 The rumour was right: **GTA 6 critic reviews went live today, 18 November**, a few hours before the game unlocks in India at **12:00 AM IST**. And the verdict is about as strong as it gets.
 
 ## The score: 99

@@ -41,6 +41,7 @@ The rest: AfroBank FM (31), Stockyard FM (37), Cocoteo FM (30), CircoLoco Record
 - **Streaming on YouTube?** Licensed radio songs can still draw copyright claims, even with the mute setting on. See [how to avoid YouTube strikes and claims →](/news/gta-6-youtube-strikes-copyright-claims-streamers-nudity-mute-music/)
 - **Liked a song?** Part of the soundtrack is on streaming services as [GTA 6's 57-song album, now No. 1 on the Billboard 200 →](/news/gta-6-soundtrack-album-34-songs-justice-score-december-11/)
 
+- **Love the jet ski song?** That's Carly Rae Jepsen's "Run Away With Me", and she just played the mission herself. [Watch her try →](/news/gta-6-carly-rae-jepsen-plays-run-away-with-me-jet-ski-mission/)
 - **Heard a Thanksgiving ad on WKTT?** It wasn't there at launch, and players think Christmas content could be next. [What we know →](/news/gta-6-thanksgiving-radio-ad-christmas-content-uncle-jacks/)
 
 Related: [car controls and radio shortcuts](/news/gta-6-car-controls-shortcuts-radio-headlights-double-tap/) · [Weird Al on Vice City FM and other discoveries](/news/gta-6-discoveries-bigfoot-pinkpantheress-radio/) · [why there are no '6-7' memes](/news/gta-6-no-6-7-memes-rockstar-rob-nelson-timeless-satire/) · [what the radio cost Rockstar](/news/gta-6-radio-music-licensing-cost-16-million-ankler/) · [every guide](/guides/)
