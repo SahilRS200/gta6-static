@@ -2,14 +2,19 @@
 title: GTA 6 Online Release Date — No Date Yet, GTA 6 Is Single-Player Only at Launch
 description: GTA 6 Online has no release date yet. GTA 6 launched on 19 November with no online multiplayer; datamined files hint at multiplayer, but Rockstar has confirmed no date.
 date: 2026-11-18T21:38:00+05:30
-updated: 2026-11-26T11:38:00+05:30
+updated: 2026-12-05T10:37:00+05:30
 tags: [gta-online, multiplayer, launch-day, ps5, xbox, fake]
 sources:
   - Push Square — PSA: GTA 6 does not have online multiplayer at launch | https://www.pushsquare.com/news/2026/11/psa-gta-6-does-not-have-online-multiplayer-at-launch
   - TalkEsport — That leaked GTA 6 Online press release is fake, and it admits it in the last line | https://www.talkesport.com/gta-6/gta-6-online-march-2027-press-release-fake/
+  - GameRant — GTA 6 Online details leak online | https://gamerant.com/gta-6-online-details-leak-price-features/
   - Insider Gaming — GTA 6 datamine reveals multiplayer references | https://insider-gaming.com/gta-6-datamine-reveals-multiplayer-references/
 ---
 **GTA 6 launched on 19 November as a single-player game.** There is no online multiplayer mode yet, and Rockstar has not announced a date for one.
+
+## Rumoured: a $39.99 standalone Online with no private lobbies
+
+On 4 December an X account posted a list of supposed GTA 6 Online details: free with the game or **$39.99** on its own, no solo or private lobbies, no casino at launch, and pre-order and Ultimate bonuses carrying over. It gave no evidence and Rockstar has confirmed nothing ([GameRant](https://gamerant.com/gta-6-online-details-leak-price-features/)). [Every claim in the leak →](/news/gta-6-online-leak-39-99-standalone-no-private-lobbies-rumour/)
 
 ## That "March 2027" GTA 6 Online press release is fake
 
