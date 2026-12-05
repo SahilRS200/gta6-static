@@ -33,3 +33,4 @@ Why does GTA 6 let you shower but not pay at a till? Why do some missions hand y
 - **Missions feel easy?** That's deliberate too: [Rockstar aimed between GTA 4 and GTA 5](/news/gta-6-missions-too-easy-rockstar-difficulty-by-design/).
 - **Find the interiors:** dark blue on the map means there's a way in. [Which buildings you can enter →](/news/gta-6-which-buildings-can-you-enter-interiors-map/)
 - More from Rockstar on what it left out: [cut features](/news/gta-6-cut-features-tennis-cinemas-crawling-crafting-rockstar/) and [why there are no '6-7' memes](/news/gta-6-no-6-7-memes-rockstar-rob-nelson-timeless-satire/).
+- Why GTA 6 bugs take time to fix: [Rockstar's design VP on how one change breaks another](/news/gta-6-bugs-why-one-fix-breaks-another-rockstar-stephen-donkin/).

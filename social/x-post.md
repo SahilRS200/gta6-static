@@ -1,14 +1,15 @@
 ---
-slot: 2026-12-05T14:37:00+05:30
-source: /news/gta-6-hidden-missing-person-side-quest-fox-hole-moses-garage/
+slot: 2026-12-05T16:38:00+05:30
+source: /news/gta-6-spider-man-car-spiderweb-coquette-key-lento-garage-code-092319/
 ---
-GTA 6's creepiest side quest has no map marker 🦊
+GTA 6 hides a Spider-Man car 🕷️
 
-Chapter 2: follow the foxes into a red-brick building by Moses' garage
+Key Lento garage code: 092319
 
 Also:
-📸 Find 3 photos on the wall
-🗺️ They point to Port Gellhorn
+🏠 Party house on Dolphin Drive
+📸 Code is on a living-room photo
+💰 Keep it for $8,750
 
 Full guide: gta6info (link in bio)
 
