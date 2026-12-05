@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-05T12:38:00+05:30
-source: /news/gta-6-france-national-library-bnf-archive-sketches-justice-score/
+slot: 2026-12-05T14:37:00+05:30
+source: /news/gta-6-hidden-missing-person-side-quest-fox-hole-moses-garage/
 ---
-GTA 6 is going into a national library 📚
+GTA 6's creepiest side quest has no map marker 🦊
 
-Rockstar gave France's BnF sketches and early builds
+Chapter 2: follow the foxes into a red-brick building by Moses' garage
 
 Also:
-🎵 Justice handed over the score
-🔬 For researchers, not players
+📸 Find 3 photos on the wall
+🗺️ They point to Port Gellhorn
 
 Full guide: gta6info (link in bio)
 
-#GTA6 #GTAVI #ViceCity #IndianGaming
+#GTA6 #GTAVI #ViceCity #PS5 #Xbox #IndianGaming
