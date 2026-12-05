@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-05T04:38:00+05:30
+updated: 2026-12-05T06:37:00+05:30
 headline: GTA 6's music goes live at The Game Awards — a one-night show on top of its 8 nominations
 search: [game awards, PS5 stock, outfits, chapter 4]
 ---
@@ -16,3 +16,4 @@ search: [game awards, PS5 stock, outfits, chapter 4]
 ## 🌍 Around the world
 
 - **A Liberty City lookalike hides in GTA 6's zombie minigame.** A modder walked its New York-style map; fans hope for DLC, but nothing is announced. [The find →](/news/gta-6-liberty-city-map-street-trash-minigame-dlc-hint/)
+- **Rockstar almost cut a fan-favourite side story.** The team nearly ran out of time for it; Rob Nelson calls it a favourite. [More from the interview →](/news/gta-6-rockstar-quiet-moments-hardest-washington-post-interview/)

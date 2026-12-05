@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-04T22:38:00+05:30
-source: /news/gta-6-liberty-city-map-street-trash-minigame-dlc-hint/
+slot: 2026-12-05T06:37:00+05:30
+source: /news/gta-6-outfits-gta-fits-fan-site-where-to-buy-clothes-daily-challenge/
 ---
-Liberty City hiding in GTA 6? 🗽
+Love a Jason or Lucia fit? 👕
 
-A modder walked the map behind GTA 6's zombie minigame: New York-style streets, even a subway.
+Fan site GTA Fits lists every piece and the in-game store that sells it.
 
 Also:
-🎮 Normally seen top-down
-⏳ No DLC announced
+🗳️ Daily themes like Date Night
+⚠️ It sells nothing; never give your login
 
 Full guide: gta6info (link in bio)
 
-#GTA6 #GTAVI #ViceCity #IndianGaming
+#GTA6 #GTAVI #ViceCity #PS5 #Xbox #IndianGaming
