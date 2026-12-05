@@ -2,7 +2,7 @@
 title: GTA 6 Christmas House — Where to Find It in Key Lento, the Festive Poodle and the Rudolph Tao Boat
 description: GTA 6 already has a Christmas House: a red-and-white stilt house in Key Lento. Visit at night, scan it, the Festive Poodle and the Rudolph Tao boat with WAiNK, then steal the boat.
 date: 2026-12-06T00:37:00+05:30
-tags: [guide, easter-eggs, christmas, waink, holiday]
+tags: [guide, easter-eggs, christmas, waink, holiday, tips]
 type: guide
 sources:
   - Insider Gaming — Where to find the Christmas House in GTA 6 | https://insider-gaming.com/christmas-house-gta-6/
