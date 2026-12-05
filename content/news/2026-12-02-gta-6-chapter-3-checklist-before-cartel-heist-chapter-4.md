@@ -1,12 +1,14 @@
 ---
-title: GTA 6 Chapter 3 Checklist — 7 Things to Do Before The Cartel Heist and Chapter 4
+title: GTA 6 Chapter 3 Checklist — 8 Things to Do Before The Cartel Heist and Chapter 4
 description: GTA 6's Chapter 3 ends with The Cartel Heist. First crack the apartment laptop for a free car, race Yago, deal with Halifax, get the Snap Gun and grab rare guns and cars.
 date: 2026-12-02T16:37:00+05:30
+updated: 2026-12-05T18:37:00+05:30
 tags: [saving, tips, first-hours, story-missions, missable]
 type: guide
 sources:
   - GAMINGbible — GTA 6 Chapter 3, essential checklist before Chapter 4 begins | https://www.gamingbible.com/news/gta-6-chapter-3-essential-checklist-502271-20261202
   - GTABase — The Cartel Heist mission | https://www.gtabase.com/gta-6/missions/the-cartel-heist
+  - VICE — All 1010 murals GTA 6 locations | https://www.vice.com/en/article/gta-6-1010-murals-locations/
   - TheGamesWiki — GTA 6 missable content and points of no return | https://thegameswiki.com/gta6/wiki/missable-content-and-points-of-no-return/history/fdb9bf6a-8d02-4c34-abe3-03fc56689663
 ---
 GTA 6's Chapter 3 ends with **The Cartel Heist**: Raul calls you in once the preparations are done ([GAMINGbible](https://www.gamingbible.com/news/gta-6-chapter-3-essential-checklist-502271-20261202), [GTABase](https://www.gtabase.com/gta-6/missions/the-cartel-heist)). Most Chapter 3 side missions can still be done in Chapter 4, but a few things can't. No story spoilers here: just what to finish first.
@@ -20,6 +22,7 @@ GTA 6's Chapter 3 ends with **The Cartel Heist**: Raul calls you in once the pre
 5. **Get the Snap Gun.** It comes shortly after you meet Yasmani in one of Boobie's missions, makes break-ins easier and gets you back into the Starlet Motel ([GAMINGbible](https://www.gamingbible.com/news/gta-6-chapter-3-essential-checklist-502271-20261202)). [Yasmani's jobs and safe codes →](/news/gta-6-yasmani-jewelry-jobs-safe-codes-snap-gun/)
 6. **Pick up rare guns and cars.** Story missions such as Safe Word hide rare weapons you lose if you don't pick them up, and gang hideouts hold fast cars, like a purple Progen Emerus on Waxman Island ([GAMINGbible](https://www.gamingbible.com/news/gta-6-chapter-3-essential-checklist-502271-20261202)). [Gang hideouts →](/news/gta-6-gang-hideouts-illegal-operations-39-pest-control-trophy/)
 7. **Playing as Lucia? Watch for Shayna.** This optional pickup is random and time-limited; it can show up in Chapter 3 or 4 and is gone if you're late ([GAMINGbible](https://www.gamingbible.com/news/gta-6-chapter-3-essential-checklist-502271-20261202)).
+8. **Photograph 1010's five murals.** After Dealer's Choice, a @1010 Snapmatic post starts a photo hunt that ends in a free custom Grotti Cheetah and garage, and the post disappears by Chapter 4 ([VICE](https://www.vice.com/en/article/gta-6-1010-murals-locations/)). [All 5 murals and the code →](/news/gta-6-1010-murals-locations-free-grotti-cheetah-garage-code/)
 
 **Then make a manual save in a spare slot.** GTA 6 has no mission replay. [How saves work →](/news/gta-6-replay-missions-no-replay-menu-save-slots/)
 

@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-05T16:38:00+05:30
-source: /news/gta-6-spider-man-car-spiderweb-coquette-key-lento-garage-code-092319/
+slot: 2026-12-05T18:38:00+05:30
+source: /news/gta-6-1010-murals-locations-free-grotti-cheetah-garage-code/
 ---
-GTA 6 hides a Spider-Man car 🕷️
+GTA 6's free Grotti Cheetah is missable 🐆
 
-Key Lento garage code: 092319
+Shoot 5 murals, then use garage code 1010
 
 Also:
-🏠 Party house on Dolphin Drive
-📸 Code is on a living-room photo
-💰 Keep it for $8,750
+📱 Starts after Dealer's Choice
+📍 Southside Storage, Salton
+⏳ Gone by Chapter 4
 
 Full guide: gta6info (link in bio)
 
