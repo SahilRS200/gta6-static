@@ -24,4 +24,4 @@ GTA 6's scariest moment might happen on an empty country road. Players are findi
 
 ## More creepy finds
 
-Try [the python that ate an influencer →](/news/gta-6-python-influencer-easter-egg-pelican-river-phone-video/), [the ghost ship and cursed knife →](/news/gta-6-ghost-ship-cursed-knife-st-lucia-lighthouse/), [the Pennywise elevator scare →](/news/gta-6-pennywise-clown-easter-egg-haymarket-hotel-elevator/) and [the secret Satan boss →](/news/gta-6-secret-satan-boss-hell-mission-hellspawn-shotgun/).
+Try [the python that ate an influencer →](/news/gta-6-python-influencer-easter-egg-pelican-river-phone-video/), [the ghost ship and cursed knife →](/news/gta-6-ghost-ship-cursed-knife-st-lucia-lighthouse/), [the Pennywise elevator scare →](/news/gta-6-pennywise-clown-easter-egg-haymarket-hotel-elevator/) , [the secret Satan boss →](/news/gta-6-secret-satan-boss-hell-mission-hellspawn-shotgun/) and [Christine, the possessed car →](/news/gta-6-christine-car-easter-egg-driveshaft-devanity-north-leonard-county/).

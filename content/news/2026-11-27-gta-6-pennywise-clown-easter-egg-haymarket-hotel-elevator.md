@@ -32,3 +32,4 @@ GTA 6 hides a nod to **Pennywise**, the clown from Stephen King's *IT*, in a hot
 - [Easter eggs: Fast and Furious car, tower egg and more](/news/gta-6-easter-eggs-fast-furious-car-tower-egg-cutscene/)
 - [Ninja Turtles storm drain](/news/gta-6-ninja-turtles-easter-egg-storm-drain-millport-pizza/)
 - [Giant python and the influencer's last video](/news/gta-6-python-influencer-easter-egg-pelican-river-phone-video/)
+- [Christine, the possessed car in a farm garage](/news/gta-6-christine-car-easter-egg-driveshaft-devanity-north-leonard-county/)
