@@ -22,7 +22,7 @@ GTA 6's radio is playing something it didn't play at launch. A **Thanksgiving ad
 
 - **The theory:** players think Rockstar may have tied some content to real-world dates, so more seasonal ads, or even decorations, could appear in December. That is **only a theory**: Rockstar hasn't said whether GTA 6 has a calendar-based system, and it's not known whether the ad comes from an update or a timer ([Beebom](https://beebom.com/gta-6-radio-ads-tease-timed-content/), [RockstarINTEL](https://rockstarintel.com/new-gta-vi-radio-discovery-could-hint-at-christmas-content-coming/)).
 - **Why fans hope so:** GTA Online has done Christmas for more than a decade, with snow over Los Santos and festive events ([RockstarINTEL](https://rockstarintel.com/new-gta-vi-radio-discovery-could-hint-at-christmas-content-coming/)). GTA 6 has no online mode yet, though, so a GTA Online-style event isn't a given.
-- **Already in the game:** some houses already have Christmas lights. Beebom points to a Christmas-themed house in **Key Lento** whose lights come on at night ([Beebom](https://beebom.com/gta-6-radio-ads-tease-timed-content/)).
+- **Already in the game:** some houses already have Christmas lights. Beebom points to a Christmas-themed house in **Key Lento** whose lights come on at night ([Beebom](https://beebom.com/gta-6-radio-ads-tease-timed-content/)). [How to find the Christmas House →](/news/gta-6-christmas-house-key-lento-festive-poodle-rudolph-tao-boat/)
 
 ## What you can do
 
