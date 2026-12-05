@@ -1,21 +1,21 @@
 ---
-updated: 2026-12-05T18:37:00+05:30
-headline: GTA 6's free 1010 Grotti Cheetah vanishes by Chapter 4: shoot 5 murals, then enter code 1010
-search: [PS5 stock, murals, spider-man, side quest]
+updated: 2026-12-05T20:37:00+05:30
+headline: GTA 6's secret Capri mission starts when you let the cops arrest you, and it pays a unique shotgun
+search: [PS5 stock, capri cops, murals, buckme]
 ---
 ## 🔥 Hot in India
 
-- **A free custom Grotti Cheetah, but only in Chapter 3.** After Dealer's Choice, open @1010's Snapmatic post, photograph five murals, then enter 1010 at Southside Storage in Salton. [All 5 murals →](/news/gta-6-1010-murals-locations-free-grotti-cheetah-garage-code/)
+- **A hidden mission that starts with getting busted.** In Chapter 3, let Capri's crooked cops arrest you, break out of their cage and grab the CPD Moreland 850 from the cop car. [How to start it →](/news/gta-6-capri-cops-by-invitation-only-secret-arrest-mission-moreland-shotgun/)
 - **PS5 still out of stock in India.** Amazon India and Vijay Sales are empty; skip resellers charging above list price. [What to do →](/news/gta-6-india-ps5-demand-vijay-sales-amazon-searches/)
 
 ## ✅ Try this today
 
-- **A Spider-Man-style Coquette, free in Key Lento.** Read the date on a living-room photo in the Dolphin Drive party house, then enter 092319 at its garage. [How to get it →](/news/gta-6-spider-man-car-spiderweb-coquette-key-lento-garage-code-092319/)
-- **A creepy side quest with no map marker.** In Chapter 2, follow the foxes into the building across from Moses' garage. [How to start →](/news/gta-6-hidden-missing-person-side-quest-fox-hole-moses-garage/)
+- **A free Grotti Cheetah, but only in Chapter 3.** Open @1010's Snapmatic post, photograph five murals, then enter 1010 at Southside Storage in Salton. [All 5 murals →](/news/gta-6-1010-murals-locations-free-grotti-cheetah-garage-code/)
+- **A Spider-Man-style Coquette, free in Key Lento.** Enter 092319 at the Dolphin Drive party-house garage. [How to get it →](/news/gta-6-spider-man-car-spiderweb-coquette-key-lento-garage-code-092319/)
 
 ## 🛠️ Fix of the day
 
-- **Why bugs take time to fix.** Rockstar's design VP says every change in GTA 6 broke something elsewhere. Keep a manual save. [What he said →](/news/gta-6-bugs-why-one-fix-breaks-another-rockstar-stephen-donkin/)
+- **"Unknown" payments in BuckMe?** Players think it's crime money hidden behind the label; Rockstar hasn't explained it. [What we know →](/news/gta-6-buckme-bank-limit-cant-deposit-money-family-savings/)
 
 ## 🌍 Around the world
 

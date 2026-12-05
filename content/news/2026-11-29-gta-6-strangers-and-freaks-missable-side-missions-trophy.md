@@ -2,6 +2,7 @@
 title: GTA 6 Strangers and Freaks — the Side Missions You Can Miss for Good, and the 8 Strands the Trophy Needs
 description: GTA 6 has a few missable side missions: Shirley's two jobs end with Chapter 1, and Yago's timed race and a Lucia call are time-limited. The Silver trophy needs 8 strands. Spoiler-free.
 date: 2026-11-29T17:38:00+05:30
+updated: 2026-12-05T20:37:00+05:30
 tags: [side-missions, trophies, progress, first-hours, guide]
 type: guide
 sources:
@@ -23,6 +24,7 @@ GTA 6 doesn't give you a side mission menu, so it's easy to walk past the oddbal
 
 - **It's a Silver trophy for finishing 8 stranger mission strands** across Leonida ([PowerPyx](https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/)). Not every questline counts.
 - **Strands guide writers say count:** Kirk's Skunk Ape hunt, Kyle's farm, Pilot Pete and Dr. Merle ([KeenGamer](https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/), [OutputLag](https://outputlag.com/guides/gta-6-side-missions-strangers-freaks/)). The guides don't fully agree on the rest yet, so watch the trophy's progress counter. [Skunk Ape and Kyle's farm →](/news/gta-6-skunk-ape-kirk-kyle-strawberries-strangers-side-quests/)
+- **A hidden one in Capri: By Invitation Only (Capri Cops).** In Chapter 3, let the crooked Capri police arrest you instead of resisting, break out of their holding cage and take the unique CPD Moreland 850 shotgun from the cop car's boot ([GTABase](https://www.gtabase.com/gta-6/strangers/by-invitation-only)). [How to start it →](/news/gta-6-capri-cops-by-invitation-only-secret-arrest-mission-moreland-shotgun/)
 - **Worth doing early: Dr. Merle's "The Final Flush".** Scan his "Don't Flush" poster, reply to his text and meet him at Frank's Waffles. The reward is a **permanent boost to your maximum stamina** ([KeenGamer](https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/), [OutputLag](https://outputlag.com/guides/gta-6-side-missions-strangers-freaks/)).
 
 ## How to find them
