@@ -1,14 +1,15 @@
 ---
-slot: 2026-12-06T06:37:00+05:30
-source: /news/gta-6-christine-car-easter-egg-driveshaft-devanity-north-leonard-county/
+slot: 2026-12-06T08:37:00+05:30
+source: /news/gta-6-christmas-house-key-lento-festive-poodle-rudolph-tao-boat/
 ---
-GTA 6 hides Stephen King's Christine 🚗
+GTA 6 already has a Christmas House 🎄
 
-Red Driveshaft Devanity, plate P05 ESD
+Striped stilt house in Key Lento
 
 Also:
-🏚️ Farm garage, North Leonard County
-🌙 Go at night for the red headlights
+🌙 Go at night for the lights
+🐩 Pet and scan the Santa poodle
+🚤 Tow away the Rudolph Tao boat, no tracker
 
 Full guide: gta6info (link in bio)
 
