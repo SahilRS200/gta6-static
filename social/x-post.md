@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-06T18:38:00+05:30
-source: /news/gta-6-free-tank-secret-bunker-codes-presidents-bunker/
+slot: 2026-12-06T20:36:00+05:30
+source: /news/gta-6-fountain-of-youth-capri-location-health-stamina-focus-boost/
 ---
-Did you know GTA 6 hides a free tank? 🪖
+GTA 6 has a real Fountain of Youth ⛲
 
-A president's secret bunker, keypad code 010317
+One sip in Capri tops up Health, Stamina and Focus
 
-🗣️ Start at Friends of Freedom, daytime only
-🔐 Safe code 2975 = a Legendary pistol
-🌲 Bunker 2: 085355, on a tree trunk
+📍 Gazebo near Woodhatch Ammu-Nation
+🎮 Triangle / Y at the spout
+⏳ Temporary, with a cooldown
 
-All steps: gta6info (link in bio)
+Drink before a big fight. Map: gta6info (link in bio)
 
-#GTA6 #GTAVI
+#GTA6 #ViceCity
