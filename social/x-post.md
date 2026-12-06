@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-06T08:37:00+05:30
-source: /news/gta-6-christmas-house-key-lento-festive-poodle-rudolph-tao-boat/
+slot: 2026-12-06T10:37:00+05:30
+source: /news/gta-6-prison-escape-tunnel-garage-code-120113-emancipator-stallion/
 ---
-GTA 6 already has a Christmas House 🎄
+GTA 6 hides a failed prison escape tunnel 🔦
 
-Striped stilt house in Key Lento
+Legendary .50 pistol at the end
 
 Also:
-🌙 Go at night for the lights
-🐩 Pet and scan the Santa poodle
-🚤 Tow away the Rudolph Tao boat, no tracker
+🔑 Garage code 120113
+🚗 Free Stallion with nitrous
+👤 Go as one character
 
 Full guide: gta6info (link in bio)
 
