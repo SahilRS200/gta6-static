@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-06T12:37:00+05:30
-source: /news/gta-6-bugs-why-one-fix-breaks-another-rockstar-stephen-donkin/
+slot: 2026-12-06T14:37:00+05:30
+source: /news/gta-6-no-flusher-tags-free-thrax-supercar-andrew-node-starfish-island/
 ---
-Why one GTA 6 fix breaks something else 🐛
+Free supercar in GTA 6? 🏎️
 
-Rockstar design VP Stephen Donkin: every change had a knock-on effect
+Scan 10 toilet tags in Vice Beach with WAiNK for the Thrax
 
 Also:
-👮 Cops are his example
-🩹 Patches come in waves
-💾 Keep a manual save
+🚽 Start in South Ocean Beach
+🏝️ It's on Starfish Island
+💰 Registering costs $70,000
 
 Full guide: gta6info (link in bio)
 

@@ -30,4 +30,4 @@ Someone in Leonida tried to dig their way out of prison, and gave up halfway. Th
 
 ## More free cars and guns
 
-[The Christine car →](/news/gta-6-christine-car-easter-egg-driveshaft-devanity-north-leonard-county/) · [the Spider-Man Coquette (code 092319) →](/news/gta-6-spider-man-car-spiderweb-coquette-key-lento-garage-code-092319/) · [free legendary weapons in Chapter 1 →](/news/gta-6-free-legendary-weapons-chapter-1-assassin-pistol-smuggler-shotgun/) · [how to register cars →](/news/gta-6-how-to-steal-cars-waink-app-hotwire-key-cloner/)
+[No Flusher tags and a free Thrax supercar →](/news/gta-6-no-flusher-tags-free-thrax-supercar-andrew-node-starfish-island/) · [The Christine car →](/news/gta-6-christine-car-easter-egg-driveshaft-devanity-north-leonard-county/) · [the Spider-Man Coquette (code 092319) →](/news/gta-6-spider-man-car-spiderweb-coquette-key-lento-garage-code-092319/) · [free legendary weapons in Chapter 1 →](/news/gta-6-free-legendary-weapons-chapter-1-assassin-pistol-smuggler-shotgun/) · [how to register cars →](/news/gta-6-how-to-steal-cars-waink-app-hotwire-key-cloner/)
