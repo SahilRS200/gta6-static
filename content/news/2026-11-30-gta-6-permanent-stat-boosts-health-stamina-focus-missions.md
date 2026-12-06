@@ -34,3 +34,5 @@ Gym sessions and the shooting range raise your stats slowly. These **eight side 
 ## How this fits with training
 
 Your stats still grow the normal way: weights and fitness studios for Strength, running, cycling and swimming for Cardio, and the $5 Market Range challenge at Rodgers Ranch for Focus ([PowerPyx](https://www.powerpyx.com/?p=370566)). Finish a workout or the gains are lost. See our [gym guide](/news/gta-6-gym-workouts-strength-stamina-guide/) and [how Focus works](/news/gta-6-focus-ability-explained-how-to-use-level-up/). None of the guides gives the exact size of each boost, so expect a bump, not a maxed bar. Want a quick top-up instead? The [Fountain of Youth in Capri](/news/gta-6-fountain-of-youth-capri-location-health-stamina-focus-boost/) maxes the bars for a while. More for completionists: the [100% checklist](/news/gta-6-100-percent-completion-checklist-requirements/).
+
+Related: [all 8 paranormal and creepy quests in GTA 6, from the UFO to the Ghost Ship →](/news/gta-6-paranormal-creepy-missions-all-8-ufo-bigfoot-ghost-ship-hell/)

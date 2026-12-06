@@ -48,3 +48,5 @@ The abduction is only part one. Finish the chain and **both Jason and Lucia get 
 - **Save first.** A night drive through the woods is an easy place to crash or get jumped: [how to save manually](/news/gta-6-how-to-save-manual-save-crash-lost-progress/).
 
 More secrets: the [unkillable NPC at the Key Lento radio tower](/news/gta-6-unkillable-npc-key-lento-radio-tower-sniper/), the [secret Satan boss fight for the Hellspawn shotgun](/news/gta-6-secret-satan-boss-hell-mission-hellspawn-shotgun/), the [jet-ski Cool Dog that pays $1,200](/news/gta-6-cool-dog-lucky-dog-jet-ski-1200-cash/), the [tower egg cutscene](/news/gta-6-easter-eggs-fast-furious-car-tower-egg-cutscene/) and [Bigfoot and other discoveries](/news/gta-6-discoveries-bigfoot-pinkpantheress-radio/). Everything for Indian players is on the [India hub](/gta-6-india/).
+
+Related: [all 8 paranormal and creepy quests in GTA 6, from the UFO to the Ghost Ship →](/news/gta-6-paranormal-creepy-missions-all-8-ufo-bigfoot-ghost-ship-hell/)
