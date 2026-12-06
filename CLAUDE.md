@@ -248,11 +248,17 @@ One post every 2 hours from 06:00 to 23:59 IST. You run at :35 IST, so the slots
 1. **Schedule.** Every run: `node tools/check-x-post.mjs --slot`. Exit 0 means this run is a posting slot
    (an even IST hour 06–22, not used yet); anything else means **do not touch `social/x-post.md` this run**.
    Never edit the file outside a slot, and never to fix a typo after it went out: any change is a new post.
-2. **Pick.** The brief's `headline:` story by default. If that story was already posted (`--slot` lists
-   the recent sources), take the newest post in `content/news/` that hasn't been posted. If neither is new,
-   **skip the slot**: write nothing. Never repeat a post, never pad with filler. India stories first when
-   they are the hottest.
-3. **Write** `social/x-post.md` in the plan's format ("What to post" in `docs/SOCIAL_X_PLAN.md`):
+2. **Pick (owner decision 6 Dec 2026: the goal is followers, so pick what is likeliest to get seen,
+   replied to and followed).** You decide the post. Hot news is still first when it is the strongest
+   story: the brief's `headline:` story, or the newest unposted post in `content/news/`. Now that the game
+   is 20+ days out, a game-help tip or tidbit from any guide or fix on the site (any age) is also a good
+   post: a money trick, a hidden spot, a missable item, a fix that works. Never use a source listed by
+   `--slot` as recently posted. If nothing fits, **skip the slot**: write nothing. Never repeat a post,
+   never pad with filler. India stories first when they are the hottest.
+3. **Write** `social/x-post.md`. The front matter is fixed; the text is yours (owner decision 6 Dec
+   2026). The plan's old format ("What to post" in `docs/SOCIAL_X_PLAN.md`) is one example, not a
+   template: vary the shape from post to post (a question, a "did you know", a one-line tip, a number
+   up front, a short list) so the feed doesn't read like a bot. The 19 Nov format was:
 
    ```
    ---
@@ -270,16 +276,23 @@ One post every 2 hours from 06:00 to 23:59 IST. You run at :35 IST, so the slots
 
    Full guide: gta6info (link in bio)
 
-   #GTA6 #GTAVI #ViceCity #PS5 #Xbox #IndianGaming
+   #GTA6 <1-2 hashtags you picked for this post>
    ```
 
+   - **Text only** for now (owner, 6 Dec 2026): no image, no media upload.
+   - **The first line is the hook and does the work:** curiosity, a number, a question or a "you missed
+     this". Click-worthy but true: no fake urgency, no claim the source post doesn't carry.
+   - Keep a line with `gta6info (link in bio)` (the checker needs it); its wording around it is yours.
    - **Every number and claim must be in the source post and its `sources:`.** Never add a fact the site
      doesn't carry. Spoiler-free; rumours labelled "rumoured".
    - **No URL and no domain anywhere** (a link costs $0.20 instead of $0.015): write `gta6info` without the
      dot, never `gta6info.in`, never tricks like `[dot]`.
-   - **Hashtags (owner rules):** up to 6; always `#GTA6 #GTAVI #ViceCity`; `#PS5 #Xbox` when it applies to
-     console players; `#IndianGaming`. Never invent tags (`#GTA6Tips`), never `#RockstarGames`,
-     `#GrandTheftAuto`, `#GTA6Trailer`, `#LuciaAndJason`. Trim the text before dropping a wanted tag.
+   - **Hashtags (owner decision 6 Dec 2026, replaces the fixed 19 Nov set):** you pick them while you do
+     the research for this post. 2 or 3 in all: always `#GTA6`, plus 1-2 punchy tags that fit this post
+     and that you saw people actually using for this topic in your WebSearch results (X, Reddit, YouTube,
+     Instagram), e.g. `#GTA6Online`, `#ViceCity`, `#PS5`, `#IndianGaming`, or a trending topic tag. Never
+     the same extra tags as the previous post (the checker refuses it). Never a tag you didn't see in use,
+     never `#RockstarGames`, `#GrandTheftAuto`, `#GTA6Trailer`, `#LuciaAndJason`.
 4. **Check.** `node tools/check-x-post.mjs` must exit 0. It counts characters the way X does (limit 280;
    emoji count 2) and checks the URL, hashtag, sign-off, schedule and repeat rules. Fix and re-run until it
    passes. If you can't make it pass, put the file back (`git checkout -- social/x-post.md`) and skip the

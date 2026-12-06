@@ -92,6 +92,12 @@ Rough traffic expectation (estimates, not data): about 50–300 site visits from
 
 ### Hot-news posts (every 2 hours)
 
+**Owner decision 6 Dec 2026 (after 8+ days of identical posts and no new followers):** the goal is
+followers. The news agent decides each post's content, shape and hashtags; game-help tips and tidbits
+from any guide or fix are allowed alongside news; posts stay **text only** for now; hooks should be
+click-worthy but true. The source and format notes below are the 19 Nov approach, kept for reference;
+`CLAUDE.md` → "X posts" has the current rules.
+
 - **Source (Recommended):** the `headline:` in `content/brief.md`. It is already the most important
   verified line of the hour, original wording, under ~110 characters (see the AI Brief rules in
   `CLAUDE.md`). If the headline has not changed since our last post, fall back to the title of the
@@ -269,6 +275,13 @@ The welcome post should be pinned to the profile (owner does this by hand in the
    reach signal on a new account).
 
 ### Hashtags (Owner rules)
+
+**Owner decision 6 Dec 2026 (replaces the fixed set below):** the agent picks the hashtags for each post
+while it researches: always `#GTA6`, plus 1-2 punchy tags it saw in real use for that topic (2-3 tags in
+all), never the same extra tags as the previous post. The ban on `#RockstarGames`, `#GrandTheftAuto`,
+`#GTA6Trailer` and `#LuciaAndJason` still stands. `tools/check-x-post.mjs` enforces it.
+
+19 Nov 2026 rules (superseded 6 Dec, kept for reference):
 
 - **Up to 6 hashtags.** More reads as spam on a new account.
 - Always: **`#GTA6 #GTAVI #ViceCity`** (the owner insisted `#ViceCity` stays).

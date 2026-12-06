@@ -15,8 +15,10 @@ const NEWS_DIR = 'content/news';
 const FIRST_HOUR = 6; // 06:xx IST
 const LAST_HOUR = 22; // 22:xx IST — the last slot before 23:59 (the agent runs at :35 IST)
 const MAX_WEIGHT = 280;
-const MAX_TAGS = 6;
-const REQUIRED_TAGS = ['#GTA6', '#GTAVI', '#ViceCity'];
+// Owner decision 6 Dec 2026: the agent picks the hashtags for each post (replaces the fixed 19 Nov set).
+// #GTA6 always, plus 1-2 tags it saw in real use while researching; never the same extra tags as the last post.
+const MAX_TAGS = 3;
+const REQUIRED_TAGS = ['#GTA6'];
 const BANNED_TAGS = ['#RockstarGames', '#GrandTheftAuto', '#GTA6Trailer', '#LuciaAndJason'];
 const SIGN_OFF = 'gta6info (link in bio)';
 const FRESH_MS = 90 * 60 * 1000;
@@ -132,11 +134,14 @@ const postCheck = () => {
   for (const t of REQUIRED_TAGS) if (!lower.includes(t.toLowerCase())) problems.push(`hashtags: missing ${t}`);
   for (const t of BANNED_TAGS) if (lower.includes(t.toLowerCase())) problems.push(`hashtags: ${t} is not allowed`);
   if (new Set(lower).size !== lower.length) problems.push('hashtags: a tag is repeated');
+  const extra = (tags) => [...new Set(tags.map((t) => t.toLowerCase()))].filter((t) => !REQUIRED_TAGS.some((r) => r.toLowerCase() === t)).sort().join(' ');
+  if (!extra(tags)) problems.push('hashtags: add 1-2 tags besides #GTA6 that fit this post');
   if (!text.includes(SIGN_OFF)) problems.push(`text: must include "${SIGN_OFF}"`);
 
   // repeats: never the same text as the last post, never the same source as a recent one
   const prev = parse(git('show', `HEAD:${FILE}`));
   if (prev && prev.body === text) problems.push('text: identical to the previous post');
+  if (prev && extra(tags) && extra(prev.body.match(/#[\p{L}\p{N}_]+/gu) || []) === extra(tags)) problems.push('hashtags: same tags as the previous post; pick tags for this post');
   const recent = recentSources().map((r) => r.source);
   if (recent.includes(source) && prev?.data.source !== source) problems.push(`source: ${source} was posted recently; pick something new or skip the slot`);
   if (prev?.data.source === source && prev.body !== text) problems.push(`source: ${source} is the same story as the previous post; pick something new or skip the slot`);
