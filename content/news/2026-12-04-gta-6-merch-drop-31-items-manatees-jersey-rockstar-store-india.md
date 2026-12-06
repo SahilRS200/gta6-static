@@ -24,6 +24,7 @@ Rockstar has put a second wave of official GTA 6 merchandise on the Rockstar Sto
 Not from the official store. The Rockstar Store ships its GTA 6 collection to a fixed list of countries in North America, Europe, Asia-Pacific and South Africa, and **India isn't on it**; orders from countries off the list can't be placed ([Allthings.how](https://allthings.how/gta-6-merch-collection-prices-items-and-where-it-ships/)).
 
 - **Be careful with "official" listings.** Since Rockstar's store doesn't sell into India, check who the seller is before paying for anything sold here as official GTA 6 merch.
+- **Or try for a free box:** Rockstar gave r/GTA6 gift boxes to raffle until 10 December. [How to enter →](/news/gta-6-reddit-giveaway-rockstar-gift-boxes-r-gta6-how-to-enter/)
 - **Dress up in the game instead:** [how to change clothes, outfits and hair in GTA 6](/news/gta-6-how-to-change-clothes-outfits-hair-barber/).
 
 Related: [GTA 6 in India](/gta-6-india/) · [the GTA 6 soundtrack album](/news/gta-6-soundtrack-album-34-songs-justice-score-december-11/)

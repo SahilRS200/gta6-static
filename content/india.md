@@ -1,12 +1,12 @@
 ---
-updated: 2026-12-04T22:38:00+05:30
+updated: 2026-12-07T02:38:00+05:30
 headline: Two weeks into GTA 6, the PS5 is out of stock on Amazon India and Vijay Sales, PCQuest reports.
 price: ₹5,999 Standard · ₹7,499 Ultimate on PlayStation Store India
 ---
 ## 🛒 Buy it
 
 - **PlayStation Store India:** ₹5,999 Standard, ₹7,499 Ultimate, as reported by Business Today. No Black Friday discount on GTA 6; Sony's sale cuts older Rockstar games like RDR2 instead. [Price and where to buy →](/gta-6-price-in-india/) · [Black Friday →](/news/gta-6-black-friday-sale-india-no-discount-ps-store/)
-- **Official GTA 6 merch?** Rockstar added 31 items on 3 December, but its store doesn't ship to India; check the seller before buying anything sold here as official. [What dropped →](/news/gta-6-merch-drop-31-items-manatees-jersey-rockstar-store-india/)
+- **Official GTA 6 merch?** Rockstar added 31 items on 3 December, but its store doesn't ship to India; check the seller before buying anything sold here as official. Free option: r/GTA6 is raffling Rockstar gift boxes until 10 December (18+, shipping to India unconfirmed). [What dropped →](/news/gta-6-merch-drop-31-items-manatees-jersey-rockstar-store-india/) · [Giveaway →](/news/gta-6-reddit-giveaway-rockstar-gift-boxes-r-gta6-how-to-enter/)
 - **Bought Ultimate (₹7,499)?** Its 16 extras unlock chapter by chapter; the '95 Grotti Cheetah only arrives in Chapter 5. [What unlocks when →](/news/gta-6-ultimate-edition-bonuses-unlock-chapters/)
 - **Want the GTA 6 controller?** The limited-edition GTA 6 DualSense is listed at ₹7,490 (Vijay Sales, pre-book). The custom GTA 6 PS5 Pro is not for sale: only about 100 were made, as gifts. [What to know →](/news/gta-6-ps5-pro-limited-edition-100-consoles-not-for-sale/)
 - **Missed the pre-order pack?** The Vintage Vice City Pack is now a $4.99 add-on on PS5 and Xbox; no ₹ price confirmed yet. Bought digitally by 19 November? Claim your free GTA+ month by 31 March 2027. [What's in it →](/news/gta-6-vintage-vice-city-pack-paid-dlc-499/) · [GTA+ month →](/news/gta-6-free-gta-plus-month-offer-deadline/)
