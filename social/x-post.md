@@ -1,14 +1,15 @@
 ---
-slot: 2026-12-06T16:37:00+05:30
-source: /news/gta-6-kitty-litter-labs-locations-balsero-code-1999-gold-smg/
+slot: 2026-12-06T18:38:00+05:30
+source: /news/gta-6-free-tank-secret-bunker-codes-presidents-bunker/
 ---
-Stuck at the Balsero garage in GTA 6? The code is 1999 🔑
+Did you know GTA 6 hides a free tank? 🪖
 
-1 of 20 Kitty Litter labs, each worth about $2,000-$2,500
+A president's secret bunker, keypad code 010317
 
-💥 Wreck 15 to unlock Tyrone's next mission
-🔫 The chain ends in a gold SMG
+🗣️ Start at Friends of Freedom, daytime only
+🔐 Safe code 2975 = a Legendary pistol
+🌲 Bunker 2: 085355, on a tree trunk
 
-Every lab: gta6info (link in bio)
+All steps: gta6info (link in bio)
 
-#GTA6 #ViceCity #PS5
+#GTA6 #GTAVI
