@@ -1,16 +1,14 @@
 ---
-slot: 2026-12-06T14:37:00+05:30
-source: /news/gta-6-no-flusher-tags-free-thrax-supercar-andrew-node-starfish-island/
+slot: 2026-12-06T16:37:00+05:30
+source: /news/gta-6-kitty-litter-labs-locations-balsero-code-1999-gold-smg/
 ---
-Free supercar in GTA 6? 🏎️
+Stuck at the Balsero garage in GTA 6? The code is 1999 🔑
 
-Scan 10 toilet tags in Vice Beach with WAiNK for the Thrax
+1 of 20 Kitty Litter labs, each worth about $2,000-$2,500
 
-Also:
-🚽 Start in South Ocean Beach
-🏝️ It's on Starfish Island
-💰 Registering costs $70,000
+💥 Wreck 15 to unlock Tyrone's next mission
+🔫 The chain ends in a gold SMG
 
-Full guide: gta6info (link in bio)
+Every lab: gta6info (link in bio)
 
-#GTA6 #GTAVI #ViceCity #PS5 #Xbox #IndianGaming
+#GTA6 #ViceCity #PS5

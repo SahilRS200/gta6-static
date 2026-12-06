@@ -24,6 +24,8 @@ GTA 6's Chapter 3 ends with **The Cartel Heist**: Raul calls you in once the pre
 7. **Playing as Lucia? Watch for Shayna.** This optional pickup is random and time-limited; it can show up in Chapter 3 or 4 and is gone if you're late ([GAMINGbible](https://www.gamingbible.com/news/gta-6-chapter-3-essential-checklist-502271-20261202)).
 8. **Photograph 1010's five murals.** After Dealer's Choice, a @1010 Snapmatic post starts a photo hunt that ends in a free custom Grotti Cheetah and garage, and the post disappears by Chapter 4 ([VICE](https://www.vice.com/en/article/gta-6-1010-murals-locations/)). [All 5 murals and the code →](/news/gta-6-1010-murals-locations-free-grotti-cheetah-garage-code/)
 
+Related: Tyrone's Kitty Litter labs open in this chapter too, 20 of them at about $2,000–$2,500 each. [All lab locations and the Balsero code →](/news/gta-6-kitty-litter-labs-locations-balsero-code-1999-gold-smg/)
+
 **Then make a manual save in a spare slot.** GTA 6 has no mission replay. [How saves work →](/news/gta-6-replay-missions-no-replay-menu-save-slots/)
 
 Guide writers don't all agree on what is truly missable: some say almost everything can still be done after the credits. These lists come from players and guide sites, not Rockstar. Still on Chapter 2? [Before Checking Out →](/news/gta-6-chapter-2-checklist-before-checking-out-motel/) · Reached Chapter 4? [Chapter 4 checklist →](/news/gta-6-chapter-4-checklist-before-sunset-chapter-5/) · Stuck waiting for Raul's call in Chapter 4? [The fix →](/news/gta-6-chapter-4-softlock-raul-call-never-comes-lucia/) · Playing from India? [GTA 6 India hub →](/gta-6-india/)

@@ -42,4 +42,4 @@ Source: [PowerPyx](https://www.powerpyx.com/?p=369740); [eGamers](https://egamer
 - **Save $100,000 before buying a garage.** That tier knocks 20% off; see [garage prices](/news/gta-6-buy-property-garages-prices-real-estate-app/).
 - **Don't carry the overflow around.** Pocket cash is lost if you die or get busted, so [stash it safely](/news/gta-6-lose-money-when-you-die-hide-cash-floorboards/) until you can bank it.
 
-Also read: [how to make money fast →](/news/gta-6-how-to-make-money-fast-early-game/) · [everything Indian players need to know →](/gta-6-india/)
+Also read: [Kitty Litter labs, about $2,000–$2,500 each →](/news/gta-6-kitty-litter-labs-locations-balsero-code-1999-gold-smg/) · [how to make money fast →](/news/gta-6-how-to-make-money-fast-early-game/) · [everything Indian players need to know →](/gta-6-india/)
