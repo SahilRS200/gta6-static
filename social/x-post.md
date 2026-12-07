@@ -1,14 +1,14 @@
 ---
-slot: 2026-12-07T12:38:00+05:30
-source: /news/gta-6-how-many-players-finished-story-trophy-data-under-1-percent/
+slot: 2026-12-07T14:37:00+05:30
+source: /news/gta-6-chapter-4-softlock-raul-call-never-comes-lucia/
 ---
-Still stuck in GTA 6's Chapter 4? So is almost everyone 🐢
+Raul never calls Lucia in GTA 6's Chapter 4? It's a known softlock 📵
 
-Nearly 9 in 10 tracked players haven't got past it, trophy data shows.
+Get update 01.003.000. Still stuck?
+🧹 Clear Lucia's phone alerts
+💾 Save by hand as Lucia
+🔌 Power off fully, not rest mode
 
-💾 Save before Sunset: no way back
-⏳ The story runs 50+ hours
+Full fix: gta6info (link in bio)
 
-Full guide: gta6info (link in bio)
-
-#GTA6 #PS5 #Xbox
+#GTA6 #GTAVI
