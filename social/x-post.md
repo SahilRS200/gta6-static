@@ -1,15 +1,14 @@
 ---
-slot: 2026-12-07T08:37:00+05:30
-source: /news/gta-6-paranormal-creepy-missions-all-8-ufo-bigfoot-ghost-ship-hell/
+slot: 2026-12-07T10:36:00+05:30
+source: /news/gta-6-declasse-vamos-garage-code-2727-moses-grayson/
 ---
-GTA 6 hides 8 creepy quests that aren't on your map 👽
+Stuck at Moses' locked garage in GTA 6? The code is 2727 🔑
 
-Some give permanent stat boosts:
-🛸 UFO: starts on a road at night
-👹 Hell mission: health boost
-🧠 Project Rumba: Focus boost (save first)
-🚢 Ghost Ship: only after 10 PM
+Use the side door keypad.
 
-All 8: gta6info (link in bio)
+🚗 Hotwire the Vamos before raising the shutter
+💰 About $4,200 from Moses, less if damaged
 
-#GTA6 #ViceCity
+Full guide: gta6info (link in bio)
+
+#GTA6 #GTAVI
