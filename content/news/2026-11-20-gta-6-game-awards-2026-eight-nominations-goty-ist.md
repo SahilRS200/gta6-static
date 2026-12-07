@@ -2,7 +2,7 @@
 title: GTA 6 at The Game Awards 2026 — 8 Nominations and a Live 'Music of GTA VI' Show, 11 December from 6 AM IST
 description: GTA 6 has eight Game Awards 2026 nominations, including Game of the Year, and gets a one-night live music performance. Vote by 10 December; watch from 6 AM IST on 11 December.
 date: 2026-11-20T14:38:00+05:30
-updated: 2026-12-05T12:38:00+05:30
+updated: 2026-12-07T22:37:00+05:30
 tags: [game-awards, reviews, rockstar, records, music]
 type: news
 sources:
@@ -12,9 +12,12 @@ sources:
   - CBC — Grand Theft Auto VI nominated for game of the year | https://www.cbc.ca/news/entertainment/game-of-the-year-9.7425430
   - Final Weapon — The Game Awards 2026 to feature a 'Music of Grand Theft Auto VI' performance | https://finalweapon.net/2026/12/04/the-game-awards-2026-grand-theft-auto-vi-performance/
   - VGTimes — The Game Awards 2026 Players' Voice Round 2 voting is now live | https://vgtimes.com/gaming-news/176693-the-game-awards-2026-players-voice-round-2-voting-is-now-live.html
+  - TIME — The 10 best video games of 2026 | https://time.com/article/2026/12/01/the-10-best-video-games-of-2026/
   - Beebom — Justice to perform GTA 6 soundtrack live at The Game Awards 2026 | https://beebom.com/justice-to-perform-gta-6-soundtrack-live-at-the-game-awards-2026/
 ---
 GTA 6 has been out for a day and it is already up for **eight awards at The Game Awards 2026**, including **Game of the Year**. The nominations were announced on 17 November, two days before launch ([VGC](https://www.videogameschronicle.com/news/gta-6-is-the-most-nominated-game-at-the-game-awards-2026/), [CBC](https://www.cbc.ca/news/entertainment/game-of-the-year-9.7425430)).
+
+Going in, TIME has already named GTA 6 its **best video game of 2026**. [TIME's top 10 →](/news/gta-6-time-best-video-game-of-2026-number-one/)
 
 ## New: a live 'Music of GTA VI' performance on the night
 

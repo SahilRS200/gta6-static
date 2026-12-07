@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-07T20:37:00+05:30
-source: /news/gta-6-vice-city-portal-tommy-vercetti-shirt-easter-egg/
+slot: 2026-12-07T22:37:00+05:30
+source: /news/gta-6-time-best-video-game-of-2026-number-one/
 ---
-GTA 6 hides a portal to 2002's Vice City. Found it? 🌀
+TIME's best video game of 2026? GTA 6 🏆
 
-12 substations spell an old cheat: "Life Is Passing Me By"
+No. 1, ahead of 007 First Light and Cairn. The 13-year wait was worth it, says TIME.
 
-📡 Start at Key Lento's radio tower
-🌙 Reactor 2 portal: 7 PM to 6 AM
-👕 Go in as Jason, get Tommy's shirt
+Next: 8 Game Awards nods
+🗳️ Fan vote closes 7:30 AM IST, 10 Dec
+📺 Show starts 6 AM IST, 11 Dec
 
-Full guide: gta6info (link in bio)
+Top 10: gta6info (link in bio)
 
-#GTA6 #GTAVI
+#GTA6 #TheGameAwards
