@@ -1,14 +1,16 @@
 ---
-slot: 2026-12-07T14:37:00+05:30
-source: /news/gta-6-chapter-4-softlock-raul-call-never-comes-lucia/
+slot: 2026-12-07T16:37:00+05:30
+source: /news/gta-6-fighter-jet-military-base-mile-zero-how-to-steal/
 ---
-Raul never calls Lucia in GTA 6's Chapter 4? It's a known softlock 📵
+You can steal a fighter jet in GTA 6 from Chapter 1 ✈️
 
-Get update 01.003.000. Still stuck?
-🧹 Clear Lucia's phone alerts
-💾 Save by hand as Lucia
-🔌 Power off fully, not rest mode
+The P-996 Lazer at Mile Zero Air Station.
 
-Full fix: gta6info (link in bio)
+💾 Save first
+🦺 Wear a vest
+🏍️ Use the stunt jump by the fence
+⭐ Expect 5 stars
 
-#GTA6 #GTAVI
+Full guide: gta6info (link in bio)
+
+#GTA6 #PS5 #Xbox
