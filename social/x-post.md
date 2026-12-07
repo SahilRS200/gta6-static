@@ -1,16 +1,15 @@
 ---
-slot: 2026-12-07T16:37:00+05:30
-source: /news/gta-6-fighter-jet-military-base-mile-zero-how-to-steal/
+slot: 2026-12-07T18:38:00+05:30
+source: /news/gta-6-christmas-house-key-lento-festive-poodle-rudolph-tao-boat/
 ---
-You can steal a fighter jet in GTA 6 from Chapter 1 ✈️
+GTA 6 already has a Christmas House. Found it yet? 🎄
 
-The P-996 Lazer at Mile Zero Air Station.
+Red-and-white stilts in Key Lento. Go at night.
 
-💾 Save first
-🦺 Wear a vest
-🏍️ Use the stunt jump by the fence
-⭐ Expect 5 stars
+🐩 Scan the Santa poodle
+🚤 Steal the Rudolph Tao boat (no tracker)
+🛷 Stand on the roof sleigh
 
 Full guide: gta6info (link in bio)
 
-#GTA6 #PS5 #Xbox
+#GTA6 #ViceCity
