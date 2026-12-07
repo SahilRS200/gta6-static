@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-07T06:36:00+05:30
-source: /news/gta-6-reddit-giveaway-rockstar-gift-boxes-r-gta6-how-to-enter/
+slot: 2026-12-07T08:37:00+05:30
+source: /news/gta-6-paranormal-creepy-missions-all-8-ufo-bigfoot-ghost-ship-hell/
 ---
-Want free GTA 6 merch from Rockstar? 🎁
+GTA 6 hides 8 creepy quests that aren't on your map 👽
 
-9 gift boxes raffled on r/GTA6 until 10 Dec
+Some give permanent stat boosts:
+🛸 UFO: starts on a road at night
+👹 Hell mission: health boost
+🧠 Project Rumba: Focus boost (save first)
+🚢 Ghost Ship: only after 10 PM
 
-📝 Comment on GIVEAWAY posts
-🔞 18+ only
-🇮🇳 India not excluded, shipping unconfirmed
+All 8: gta6info (link in bio)
 
-How to enter: gta6info (link in bio)
-
-#GTA6 #IndianGaming
+#GTA6 #ViceCity
