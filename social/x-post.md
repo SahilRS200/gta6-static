@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-06T22:36:00+05:30
-source: /news/gta-6-free-garage-pink-growler-la-perla-code-92665/
+slot: 2026-12-07T06:36:00+05:30
+source: /news/gta-6-reddit-giveaway-rockstar-gift-boxes-r-gta6-how-to-enter/
 ---
-GTA 6 has a free garage in La Perla 🎁
+Want free GTA 6 merch from Rockstar? 🎁
 
-Code 92665. A pink Pfister Growler waits inside
+9 gift boxes raffled on r/GTA6 until 10 Dec
 
-🔑 Code is on the apartment laptop
-🎀 Keypad under a pink bow
-💵 Sell the car for $20,600
+📝 Comment on GIVEAWAY posts
+🔞 18+ only
+🇮🇳 India not excluded, shipping unconfirmed
 
-Do it in Chapter 3. Steps: gta6info (link in bio)
+How to enter: gta6info (link in bio)
 
-#GTA6 #GTAVI
+#GTA6 #IndianGaming
