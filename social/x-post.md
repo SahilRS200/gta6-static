@@ -1,14 +1,14 @@
 ---
-slot: 2026-12-07T10:36:00+05:30
-source: /news/gta-6-declasse-vamos-garage-code-2727-moses-grayson/
+slot: 2026-12-07T12:38:00+05:30
+source: /news/gta-6-how-many-players-finished-story-trophy-data-under-1-percent/
 ---
-Stuck at Moses' locked garage in GTA 6? The code is 2727 🔑
+Still stuck in GTA 6's Chapter 4? So is almost everyone 🐢
 
-Use the side door keypad.
+Nearly 9 in 10 tracked players haven't got past it, trophy data shows.
 
-🚗 Hotwire the Vamos before raising the shutter
-💰 About $4,200 from Moses, less if damaged
+💾 Save before Sunset: no way back
+⏳ The story runs 50+ hours
 
 Full guide: gta6info (link in bio)
 
-#GTA6 #GTAVI
+#GTA6 #PS5 #Xbox

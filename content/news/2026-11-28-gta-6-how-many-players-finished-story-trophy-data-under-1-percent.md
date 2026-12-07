@@ -2,10 +2,11 @@
 title: GTA 6 Trophy Data — About 1.5 Million PS5 Players Have Finished the Story, Alinea Estimates
 description: How many players have finished GTA 6? About 1.5 million on PS5, Alinea estimates; Sony's own trophy data had 1.7% done by 28 November and 55.7% past Chapter 1.
 date: 2026-11-28T21:38:00+05:30
-updated: 2026-12-03T14:40:00+05:30
+updated: 2026-12-07T12:37:00+05:30
 tags: [trophies, progress, reactions]
 type: news
 sources:
+  - Forbes — GTA 6 has been out for 2 weeks and almost 90 percent of tracked players still haven't made it past the same point | http://www.forbes.com/sites/brianmazique/2026/12/05/gta-6-has-been-out-for-2-weeks-and-almost-90-percent-of-tracked-players-still-havent-made-it-past-the-same-point/
   - Tech4Gamers — Nearly 1.5 million PS5 players have completed GTA 6's story | https://tech4gamers.com/1-5-million-ps5-players-completed-gta-6/
   - 3DMGame — GTA 6 estimated to have nearly 1.5 million PS5 completions | https://en.3dmgame.com/news/12334
   - GGRecon — GTA 6: only 1 in 60 PS5 players has finished the story | https://www.ggrecon.com/articles/gta-6-players-finished-story-console-data/
@@ -16,6 +17,11 @@ sources:
   - VGTimes — Only 40% of GTA 6 players have cleared Chapter 2 | https://vgtimes.com/gaming-news/175648-only-40-of-gta-6-players-have-cleared-chapter-2-achievement-data-shows.html
 ---
 Still stuck in the early chapters and feeling slow? You're in the majority. A week after launch, **fewer than 1 in 100 players had reached the end of GTA 6's story**, according to the public trophy and achievement trackers; two weeks in, it's still only a few percent. No story spoilers below; we only use chapter numbers.
+
+## Update, 7 December: Chapter 4 is where most players are
+
+- **Two weeks in, almost 9 in 10 tracked players still hadn't got past the same point,** and Forbes, reading PSNProfiles and TrueAchievements trophy data on 5 December, says that point is Chapter 4 ([Forbes](http://www.forbes.com/sites/brianmazique/2026/12/05/gta-6-has-been-out-for-2-weeks-and-almost-90-percent-of-tracked-players-still-havent-made-it-past-the-same-point/)).
+- **If that's you, don't rush Sunset.** The mission that ends Chapter 4 is a point of no return, so clear our [Chapter 4 checklist](/news/gta-6-chapter-4-checklist-before-sunset-chapter-5/) first. Waiting for a call from Raul that never comes? See the [Chapter 4 softlock fix](/news/gta-6-chapter-4-softlock-raul-call-never-comes-lucia/).
 
 ## Update, 3 December: about 1.5 million have finished on PS5
 
