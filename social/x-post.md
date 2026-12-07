@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-07T18:38:00+05:30
-source: /news/gta-6-christmas-house-key-lento-festive-poodle-rudolph-tao-boat/
+slot: 2026-12-07T20:37:00+05:30
+source: /news/gta-6-vice-city-portal-tommy-vercetti-shirt-easter-egg/
 ---
-GTA 6 already has a Christmas House. Found it yet? 🎄
+GTA 6 hides a portal to 2002's Vice City. Found it? 🌀
 
-Red-and-white stilts in Key Lento. Go at night.
+12 substations spell an old cheat: "Life Is Passing Me By"
 
-🐩 Scan the Santa poodle
-🚤 Steal the Rudolph Tao boat (no tracker)
-🛷 Stand on the roof sleigh
+📡 Start at Key Lento's radio tower
+🌙 Reactor 2 portal: 7 PM to 6 AM
+👕 Go in as Jason, get Tommy's shirt
 
 Full guide: gta6info (link in bio)
 
-#GTA6 #ViceCity
+#GTA6 #GTAVI
