@@ -1,14 +1,15 @@
 ---
-slot: 2026-12-08T12:37:00+05:30
-source: /news/gta-6-randys-wish-list-all-15-cars-locations-payouts/
+slot: 2026-12-08T18:37:00+05:30
+source: /news/gta-6-update-01-003-001-patch-notes-mission-fixes-december-8/
 ---
-Need cash in GTA 6? Randy pays up to $20,200 a car 💰
+Stuck on Fully Catered, Power Play or The Cartel Heist? GTA 6's new patch fixes all 3 🛠️
 
-15 cars, about $196,000 for the full set. Opens in Chapter 3.
+Update 01.003.001: about 612 MB on PS5.
 
-🚗 No scratches = full payout
-🚓 Most have trackers: drive fast
+Also fixed:
+💾 Autosave
+👻 Invisible players
 
-All 15 spots: gta6info (link in bio)
+Save first, then update. Notes: gta6info (link in bio)
 
-#GTA6 #GTAVI
+#GTA6 #PS5

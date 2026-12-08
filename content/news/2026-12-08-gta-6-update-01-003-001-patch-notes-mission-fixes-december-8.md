@@ -1,0 +1,40 @@
+---
+title: GTA 6 Update 01.003.001 Patch Notes — Fully Catered, Power Play and Cartel Heist Fixes (612 MB on PS5)
+description: GTA 6 update 01.003.001 is out on PS5 (612 MB) and Xbox (1.77 GB): fixes for Fully Catered, Power Play and The Cartel Heist blockers, autosave, invisible players and LOD pop-in.
+date: 2026-12-08T18:37:00+05:30
+tags: [patch, bugs, ps5, xbox, softlock]
+sources:
+  - RockstarINTEL — New GTA VI update released, full 1.0.3.1 patch notes revealed | https://rockstarintel.com/new-gta-vi-update-released-full-1-0-3-1-patch-notes-revealed/
+  - Insider Gaming — New GTA 6 update today features several key mission and autosave fixes | https://insider-gaming.com/gta-6-update-today-features-rockstar-game/
+  - GamesRadar+ — GTA 6 update patch notes for December 8 | https://www.gamesradar.com/games/grand-theft-auto/gta-6-update-patch-notes/
+  - Insider Gaming — GTA 6 money glitch quietly patched by Rockstar, it seems | https://insider-gaming.com/gta-6-glitch-quietly-patched-rockstar-games-seems
+---
+GTA 6 has its **third update since launch**. Version **01.003.001** on PS5 (1.0.3.1 on Xbox Series X/S) came out on **Tuesday, 8 December**, eight days after [update 01.003.000](/news/gta-6-update-01-003-000-patch-notes-weather-softlock-fix/). It's a small one with no new content, but it clears three story missions that were stopping players ([RockstarINTEL](https://rockstarintel.com/new-gta-vi-update-released-full-1-0-3-1-patch-notes-revealed/), [Insider Gaming](https://insider-gaming.com/gta-6-update-today-features-rockstar-game/)). No story spoilers below.
+
+## The numbers
+
+- **PS5:** about 612 MB (it varies slightly by region).
+- **Xbox Series X/S:** 1.77 GB; the full install there is now 211.9 GB ([RockstarINTEL](https://rockstarintel.com/new-gta-vi-update-released-full-1-0-3-1-patch-notes-revealed/)).
+
+## The fixes that matter most
+
+In our words, from Rockstar's notes as reported by [RockstarINTEL](https://rockstarintel.com/new-gta-vi-update-released-full-1-0-3-1-patch-notes-revealed/) and [GamesRadar+](https://www.gamesradar.com/games/grand-theft-auto/gta-6-update-patch-notes/):
+
+- **Fully Catered:** the mission showing up twice in your list and crashing the game when you finished it. The last patch only said a restart would clear it; this one fixes it.
+- **Power Play:** you couldn't photograph the objective items or flip the whiteboard, so the mission couldn't be finished.
+- **The Cartel Heist:** the explosive bags vanished from the van if you died during the mission. If you were stuck here, update and retry. [Chapter 3 checklist →](/news/gta-6-chapter-3-checklist-before-cartel-heist-chapter-4/)
+- **Other mission blockers:** "several" more bugs that stopped missions from progressing.
+- **Autosave:** more reliable saving. Still keep a manual save. [How to save →](/news/gta-6-how-to-save-manual-save-crash-lost-progress/)
+- **Glitches you might have seen:** player models merged together or invisible, getting stuck inside **Joey's Mod Shop**, falling through the map while using the phone, and wanted levels not applying properly.
+- **Graphics:** a heat-haze bug and **LOD pop-in** (scenery popping in late).
+- **Also:** wrong links on Store page tiles and text errors in several languages.
+
+## What isn't in the notes
+
+- **Chapter 4, Raul's call** isn't named. If it never rings, the workaround still applies. [The fix →](/news/gta-6-chapter-4-softlock-raul-call-never-comes-lucia/)
+- **The stash-bag money glitch** isn't mentioned either, but Insider Gaming reports it **seems to have been quietly removed** by the latest update. That isn't confirmed, so don't count on it. [The glitch →](/news/gta-6-money-glitch-red-barn-unlimited-cash/)
+- **No 60fps mode, no new content, no GTA 6 Online.**
+
+## Before you update
+
+Make a manual save in a slot you won't overwrite. On PS5, highlight GTA VI and press **Options → Check for Update**; on Xbox, open **My games & apps → Manage → Updates**. Every patch so far is on [What's next](/whats-next/), open problems are on our [fixes page](/fixes/), and the [India hub](/gta-6-india/) has what matters for players here.

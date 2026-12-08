@@ -2,7 +2,7 @@
 title: GTA 6 Update 01.003.000 Patch Notes — Weather, Chapter 3 Softlock and Crash Fixes (1.18 GB on PS5)
 description: GTA 6 update 01.003.000 is out on PS5 (1.178 GB) and Xbox (2.34 GB): fixes for stuck weather, the Chapter 3 character-switch softlock, crashes, autosave warnings and blurry roads.
 date: 2026-11-30T17:37:00+05:30
-updated: 2026-12-02T08:38:00+05:30
+updated: 2026-12-08T18:37:00+05:30
 tags: [patch, bugs, ps5, xbox, weather, softlock]
 sources:
   - RockstarINTEL — GTA VI's latest update includes 2 secret gameplay improvements | https://rockstarintel.com/gta-vis-latest-update-includes-2-secret-gameplay-improvements/
@@ -15,6 +15,8 @@ sources:
   - Insider Gaming — New GTA 6 update rolling out today in phases | https://insider-gaming.com/new-gta-6-update-rolling-out-today-in-phases/
   - Dexerto — GTA 6 players demand first-person mode after Rockstar patches out glitch to access it | https://www.dexerto.com/gaming/gta-6-players-demand-first-person-mode-after-rockstar-patches-out-glitch-to-access-it-3432167/
 ---
+**Update, 8 December:** a newer patch, **01.003.001**, is out with Fully Catered, Power Play and Cartel Heist fixes. [What it fixes →](/news/gta-6-update-01-003-001-patch-notes-mission-fixes-december-8/)
+
 GTA 6 has its **second update since launch**, and it's the biggest yet. Version **01.003.000** started rolling out on **Monday, 30 November** on PS5 and Xbox Series X/S, a week after [update 01.002.002](/news/gta-6-first-update-01-002-002-patch-notes-size/). Rockstar's notes list fixes for stuck story progress, weather, crashes and much more ([Push Square](https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here)). No story spoilers below.
 
 ## The numbers

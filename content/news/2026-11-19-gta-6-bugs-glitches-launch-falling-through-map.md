@@ -2,11 +2,12 @@
 title: GTA 6 Bugs Update 01.003.000 Didn't Fix — Lost Outfits, Input Lag, Softlocks and Falling Through the Map
 description: GTA 6 bugs players still report after update 01.003.000: vanishing outfits, input lag on PS5 and Xbox, Raul's missing call and CE-108255-1 crashes, plus the launch bugs and what helps.
 date: 2026-11-19T03:37:00+05:30
-updated: 2026-12-02T06:39:00+05:30
+updated: 2026-12-08T18:37:00+05:30
 tags: [bugs, patch, ps5, launch-day, india]
 type: fix
 status: open
 sources:
+  - RockstarINTEL — GTA VI update 1.0.3.1 patch notes | https://rockstarintel.com/new-gta-vi-update-released-full-1-0-3-1-patch-notes-revealed/
   - Sportskeeda — All GTA 6 bugs and glitches found so far | https://tech.sportskeeda.com/gaming-news/all-gta-6-bugs-glitches-found-far
   - Sportskeeda — GTA 6 player slams Rockstar for release-day bugs | https://tech.sportskeeda.com/gaming-news/news-it-s-cyberpunk-2077-again-gta-6-player-slams-rockstar-games-release-day-bugs
   - PlayStation LifeStyle — GTA 6 players report FPS drops on PS5 | https://www.playstationlifestyle.net/2026/11/18/gta-6-players-report-fps-drops-ps5
@@ -43,6 +44,10 @@ The second patch fixed a lot ([patch notes](/news/gta-6-update-01-003-000-patch-
 - **CE-108255-1 crashes** on a PS5 Slim, even on a new save. [What helps →](/news/gta-6-crashing-freezing-ps5-overheating-xbox-fix/)
 
 These are player reports, not confirmed by Rockstar. Report them to Rockstar Support with your platform and game version.
+
+## Update, 8 December: patch 01.003.001 fixes more
+
+The third patch, **01.003.001** (about 612 MB on PS5), fixes the **Fully Catered**, **Power Play** and **Cartel Heist** mission blockers, invisible or merged player models, getting stuck in Joey's Mod Shop, **falling through the map while using the phone**, wanted levels not applying and LOD pop-in, Rockstar's notes say ([RockstarINTEL](https://rockstarintel.com/new-gta-vi-update-released-full-1-0-3-1-patch-notes-revealed/)). It doesn't name the outfit losses, input lag or Raul's call, so this page stays open. [The full patch notes →](/news/gta-6-update-01-003-001-patch-notes-mission-fixes-december-8/)
 
 ## Is a patch coming on 25 November?
 

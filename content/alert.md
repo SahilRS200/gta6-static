@@ -1,8 +1,8 @@
 ---
-updated: 2026-12-02T06:39:00+05:30
-text: On update 01.003.000 and still losing outfits, fighting laggy controls or waiting for Raul's call? You're not alone: here's what players report and what helps.
-link: /news/gta-6-bugs-glitches-launch-falling-through-map/
-label: What's still broken
+updated: 2026-12-08T18:37:00+05:30
+text: GTA 6 update 01.003.001 is out (about 612 MB on PS5): it fixes the Fully Catered, Power Play and Cartel Heist mission blockers. Save first, then update.
+link: /news/gta-6-update-01-003-001-patch-notes-mission-fixes-december-8/
+label: What it fixes
 ---
 The one-line banner on top of every page. The news agent rewrites `text:` (and `link:` / `label:`) when
 something more urgent happens: a patch, an outage, the day's biggest story. Leave `text:` empty to hide
