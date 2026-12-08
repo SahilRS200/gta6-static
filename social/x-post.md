@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-07T22:37:00+05:30
-source: /news/gta-6-time-best-video-game-of-2026-number-one/
+slot: 2026-12-08T06:36:00+05:30
+source: /news/gta-6-permanent-stat-boosts-health-stamina-focus-missions/
 ---
-TIME's best video game of 2026? GTA 6 🏆
+Gym grind in GTA 6 too slow? 💪
 
-No. 1, ahead of 007 First Light and Cairn. The 13-year wait was worth it, says TIME.
+8 side missions boost max Health, Stamina or Focus for good.
 
-Next: 8 Game Awards nods
-🗳️ Fan vote closes 7:30 AM IST, 10 Dec
-📺 Show starts 6 AM IST, 11 Dec
+🍹 Shirley's rum: do it before Tourist Trap
+🚽 Final Flush: flush yourself before leaving
+🍄 Mushroom Trip: only who eats it gets it
 
-Top 10: gta6info (link in bio)
+All 8: gta6info (link in bio)
 
-#GTA6 #TheGameAwards
+#GTA6 #PS5
