@@ -1,14 +1,14 @@
 ---
-slot: 2026-12-08T10:36:00+05:30
-source: /news/gta-6-game-awards-2026-eight-nominations-goty-ist/
+slot: 2026-12-08T12:37:00+05:30
+source: /news/gta-6-randys-wish-list-all-15-cars-locations-payouts/
 ---
-GTA 6 for Game of the Year? Fan voting closes in under 2 days 🗳️
+Need cash in GTA 6? Randy pays up to $20,200 a car 💰
 
-Deadline: 7:30 AM IST, 10 Dec. Fans count for 10%.
+15 cars, about $196,000 for the full set. Opens in Chapter 3.
 
-🏆 8 nominations, incl. GOTY
-📺 Show: 6 AM IST, Fri 11 Dec
+🚗 No scratches = full payout
+🚓 Most have trackers: drive fast
 
-IST times: gta6info (link in bio)
+All 15 spots: gta6info (link in bio)
 
-#GTA6 #TheGameAwards
+#GTA6 #GTAVI
