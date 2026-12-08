@@ -1,15 +1,14 @@
 ---
-slot: 2026-12-08T08:36:00+05:30
-source: /news/gta-6-which-buildings-can-you-enter-interiors-map/
+slot: 2026-12-08T10:36:00+05:30
+source: /news/gta-6-game-awards-2026-eight-nominations-goty-ist/
 ---
-Which GTA 6 buildings can you actually walk into? 🗺️
+GTA 6 for Game of the Year? Fan voting closes in under 2 days 🗳️
 
-A fan counted 1,563 of 5,588, about 28% of Leonida. The map shows which:
+Deadline: 7:30 AM IST, 10 Dec. Fans count for 10%.
 
-🔵 Dark blue = a way in
-⚪ Light blue = scenery
-🚪 Focus on a door: white is open, red is alarmed
+🏆 8 nominations, incl. GOTY
+📺 Show: 6 AM IST, Fri 11 Dec
 
-How to read it: gta6info (link in bio)
+IST times: gta6info (link in bio)
 
-#GTA6 #GTAVI
+#GTA6 #TheGameAwards
