@@ -242,11 +242,11 @@ first. Every game next."), cadence, post format, hashtags and guardrails. Rules 
   checker passes (below). The SEO agent never touches `social/`. Never call an X API any other way.
 
 ### X posts (news agent, owner decision 19 Nov 2026)
-One post every 2 hours from 06:00 to 23:59 IST. You run at :35 IST, so the slots are 06:35, 08:35 …
-22:35 IST (9 a day). **You are the only gate** between this file and a public post.
+Four posts a day (owner decision 8 Dec 2026; was every 2 hours, 9 a day). You run at :35 IST, so the
+slots are 08:35, 12:35, 18:35 and 22:35 IST. **You are the only gate** between this file and a public post.
 
 1. **Schedule.** Every run: `node tools/check-x-post.mjs --slot`. Exit 0 means this run is a posting slot
-   (an even IST hour 06–22, not used yet); anything else means **do not touch `social/x-post.md` this run**.
+   (08, 12, 18 or 22 IST, not used yet); anything else means **do not touch `social/x-post.md` this run**.
    Never edit the file outside a slot, and never to fix a typo after it went out: any change is a new post.
 2. **Pick (owner decision 6 Dec 2026: the goal is followers, so pick what is likeliest to get seen,
    replied to and followed).** You decide the post. Hot news is still first when it is the strongest

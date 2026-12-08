@@ -12,8 +12,8 @@ import { pathToFileURL } from 'node:url';
 
 const FILE = 'social/x-post.md';
 const NEWS_DIR = 'content/news';
-const FIRST_HOUR = 6; // 06:xx IST
-const LAST_HOUR = 22; // 22:xx IST — the last slot before 23:59 (the agent runs at :35 IST)
+// Owner decision 8 Dec 2026: 4 posts a day (was every even hour 06-22, 9 a day). The agent runs at :35 IST.
+const SLOT_HOURS = [8, 12, 18, 22]; // IST
 const MAX_WEIGHT = 280;
 // Owner decision 6 Dec 2026: the agent picks the hashtags for each post (replaces the fixed 19 Nov set).
 // #GTA6 always, plus 1-2 tags it saw in real use while researching; never the same extra tags as the last post.
@@ -37,7 +37,7 @@ const istParts = (ms) => {
   return { date: `${p.year}-${p.month}-${p.day}`, hour: Number(p.hour) };
 };
 
-const isSlotHour = (hour) => hour % 2 === 0 && hour >= FIRST_HOUR && hour <= LAST_HOUR;
+const isSlotHour = (hour) => SLOT_HOURS.includes(hour);
 
 const git = (...args) => {
   try { return execFileSync('git', args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim(); } catch { return ''; }
@@ -80,7 +80,7 @@ const recentSources = () => git('log', `-${RECENT}`, '--format=%H %cI', '--', FI
 const slotCheck = () => {
   const now = istParts(Date.now());
   if (!isSlotHour(now.hour)) {
-    console.log(`NOT A SLOT: it is ${String(now.hour).padStart(2, '0')}:xx IST. Posts go out only in even IST hours 06–22. Leave ${FILE} alone.`);
+    console.log(`NOT A SLOT: it is ${String(now.hour).padStart(2, '0')}:xx IST. Posts go out only at 08, 12, 18 and 22 IST. Leave ${FILE} alone.`);
     return NOT_SLOT;
   }
   const last = git('log', '-1', '--format=%cI', '--', FILE);
@@ -112,7 +112,7 @@ const postCheck = () => {
   else {
     if (at > now + CLOCK_SKEW_MS) problems.push('slot: is in the future; take it from the clock');
     if (now - at > FRESH_MS) problems.push('slot: is more than 90 minutes old');
-    if (!isSlotHour(istParts(at).hour)) problems.push('slot: is not in an even IST hour between 06 and 22');
+    if (!isSlotHour(istParts(at).hour)) problems.push('slot: is not in a posting hour (08, 12, 18 or 22 IST)');
   }
   const nowIst = istParts(now);
   if (!isSlotHour(nowIst.hour)) problems.push(`now is ${nowIst.hour}:xx IST, outside the posting slots: don't commit ${FILE} now`);

@@ -157,7 +157,9 @@ click-worthy but true. The source and format notes below are the 19 Nov approach
 **Decided (owner):**
 - **The hourly news agent decides the post.** The same agent that writes the AI Brief and the news picks
   and writes the hot-news post, following "What to post" and the "Publishing playbook" rules.
-- **Every 2 hours between 06:00 and 23:59 IST.** The agent runs at :35 IST, so the slots are 06:35,
+- **Owner decision 8 Dec 2026 (replaces the next line): 4 posts a day, at 08:35, 12:35, 18:35 and 22:35
+  IST**, to stop a new account drowning its own posts. `tools/check-x-post.mjs` enforces the slots.
+- (19 Nov, superseded 8 Dec) **Every 2 hours between 06:00 and 23:59 IST.** The agent runs at :35 IST, so the slots are 06:35,
   08:35 … 22:35 IST: 9 posts a day. (This replaces the earlier "06:00 to 00:00, 10 a day".)
 - **Posts go to X through the X API, not Typefully** (Typefully is too expensive). How the agent's
   decision reaches X is open (owner: "a git action, another agent, whatever"); it must actually post.
