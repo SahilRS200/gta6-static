@@ -29,4 +29,4 @@ GTA 6's radio is playing something it didn't play at launch. A **Thanksgiving ad
 - **Listen in:** tune to WKTT on a long drive and you may catch the ad. We'll update this post if Rockstar confirms holiday content or new seasonal ads show up.
 - **Before you dive in again,** check you're on [the latest update](/news/gta-6-update-01-003-000-patch-notes-weather-softlock-fix/).
 
-Related: [every GTA 6 radio station](/news/gta-6-radio-stations-list-21-stations-742-songs/) · [more GTA 6 easter eggs](/news/gta-6-undead-nightmare-easter-egg-rialto-islands-jade-mask-painting/) · [India hub](/gta-6-india/)
+Related: [snow found in GTA 6's files (modded, not official)](/news/gta-6-snow-hidden-weather-game-files-modders-not-official/) · [every GTA 6 radio station](/news/gta-6-radio-stations-list-21-stations-742-songs/) · [more GTA 6 easter eggs](/news/gta-6-undead-nightmare-easter-egg-rialto-islands-jade-mask-painting/) · [India hub](/gta-6-india/)

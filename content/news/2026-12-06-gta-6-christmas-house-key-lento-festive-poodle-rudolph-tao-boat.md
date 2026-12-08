@@ -29,6 +29,6 @@ Yes. Both guides say you can steal the Rudolph Tao: back up with a vehicle that 
 
 ## Is a Christmas update coming?
 
-Not announced. A Thanksgiving radio ad appeared after launch with no patch note, which has players hoping for festive content, but Rockstar hasn't said anything. [What we know →](/news/gta-6-thanksgiving-radio-ad-christmas-content-uncle-jacks/)
+Not announced. A Thanksgiving radio ad appeared after launch with no patch note, which has players hoping for festive content, but Rockstar hasn't said anything. [What we know →](/news/gta-6-thanksgiving-radio-ad-christmas-content-uncle-jacks/) Snow clips doing the rounds are modded, not official. [Snow explained →](/news/gta-6-snow-hidden-weather-game-files-modders-not-official/)
 
 Related: [Spider-Man car, also in Key Lento](/news/gta-6-spider-man-car-spiderweb-coquette-key-lento-garage-code-092319/) · [More GTA 6 easter eggs](/news/gta-6-undead-nightmare-easter-egg-rialto-islands-jade-mask-painting/) · [All GTA 6 guides](/guides/) · Playing from India? See our [India hub](/gta-6-india/).
