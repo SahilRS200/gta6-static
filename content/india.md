@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-07T02:38:00+05:30
+updated: 2026-12-08T20:36:00+05:30
 headline: Two weeks into GTA 6, the PS5 is out of stock on Amazon India and Vijay Sales, PCQuest reports.
 price: ₹5,999 Standard · ₹7,499 Ultimate on PlayStation Store India
 ---
@@ -15,7 +15,7 @@ price: ₹5,999 Standard · ₹7,499 Ultimate on PlayStation Store India
 
 - **PS5 out of stock on Amazon India and Vijay Sales,** PCQuest reported on 3 December, with resellers charging above list price and no restock date. Even Sony's own US store is out, with refurbished PS5s on pre-order for 18 December (Kotaku). Buy only at the official price. [What to do →](/news/gta-6-india-ps5-demand-vijay-sales-amazon-searches/)
 - **About 2.38 lakh PlayStation copies sold in India in 3 days,** Sensor Tower estimates for 19–21 November. Rockstar hasn't given an official India figure. [The India numbers →](/news/gta-6-india-sales-238000-ps5-copies-3-days-sensor-tower/)
-- **Update 01.003.000 is out:** 1.178 GB on PS5, 2.34 GB on Xbox, now out for every PS5 after a three-wave rollout that ended about 9:30 PM IST on 30 November. It fixes stuck weather, the Chapter 3 switch softlock and many crashes, and ends the first-person phone glitch. [Patch notes →](/news/gta-6-update-01-003-000-patch-notes-weather-softlock-fix/)
+- **Update 01.003.001 is out (8 December):** about 612 MB on PS5, 1.77 GB on Xbox. It fixes the Fully Catered, Power Play and Cartel Heist mission blockers, autosave, invisible players and LOD pop-in. Make a manual save, then update. [Patch notes →](/news/gta-6-update-01-003-001-patch-notes-mission-fixes-december-8/)
 - **Crashing with CE-108255-1? Sony India is investigating.** It told one PS5 player London had no more fixes and offered a refund under the faulty-content rule; it's case by case. [Can you get one →](/news/gta-6-ce-108255-1-sony-india-refund-ps5-crash/)
 - **PS5 switching off mid-game?** Some owners report shutdowns in long GTA 6 sessions; it's unconfirmed and Sony hasn't commented. Clean the vents, take breaks in a warm room, save by hand. [What helps →](/news/gta-6-crashing-freezing-ps5-overheating-xbox-fix/)
 - **39 million players on PS5 in four days:** Sony calls GTA 6 the biggest launch in PlayStation history, and says 70% of new PS5s played it first. Take-Two puts day-one sales at $3.79 billion, and analysts estimate 44.9 million (Alinea) to 47.8 million (Sensor Tower) copies by 22 November. [Sony's numbers →](/news/gta-6-39-million-ps5-players-biggest-playstation-launch/) · [The estimate →](/news/gta-6-45-million-copies-sold-4-days-alinea-estimate/)
