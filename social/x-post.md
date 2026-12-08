@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-08T06:36:00+05:30
-source: /news/gta-6-permanent-stat-boosts-health-stamina-focus-missions/
+slot: 2026-12-08T08:36:00+05:30
+source: /news/gta-6-which-buildings-can-you-enter-interiors-map/
 ---
-Gym grind in GTA 6 too slow? 💪
+Which GTA 6 buildings can you actually walk into? 🗺️
 
-8 side missions boost max Health, Stamina or Focus for good.
+A fan counted 1,563 of 5,588, about 28% of Leonida. The map shows which:
 
-🍹 Shirley's rum: do it before Tourist Trap
-🚽 Final Flush: flush yourself before leaving
-🍄 Mushroom Trip: only who eats it gets it
+🔵 Dark blue = a way in
+⚪ Light blue = scenery
+🚪 Focus on a door: white is open, red is alarmed
 
-All 8: gta6info (link in bio)
+How to read it: gta6info (link in bio)
 
-#GTA6 #PS5
+#GTA6 #GTAVI
