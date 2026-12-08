@@ -2,11 +2,13 @@
 title: GTA 6 Update 01.003.001 Patch Notes — Fully Catered, Power Play and Cartel Heist Fixes (612 MB on PS5)
 description: GTA 6 update 01.003.001 is out on PS5 (612 MB) and Xbox (1.77 GB): fixes for Fully Catered, Power Play and The Cartel Heist blockers, autosave, invisible players and LOD pop-in.
 date: 2026-12-08T18:37:00+05:30
+updated: 2026-12-08T22:36:00+05:30
 tags: [patch, bugs, ps5, xbox, softlock]
 sources:
   - RockstarINTEL — New GTA VI update released, full 1.0.3.1 patch notes revealed | https://rockstarintel.com/new-gta-vi-update-released-full-1-0-3-1-patch-notes-revealed/
   - Insider Gaming — New GTA 6 update today features several key mission and autosave fixes | https://insider-gaming.com/gta-6-update-today-features-rockstar-game/
   - GamesRadar+ — GTA 6 update patch notes for December 8 | https://www.gamesradar.com/games/grand-theft-auto/gta-6-update-patch-notes/
+  - Insider Gaming — GTA 6 update fixes notorious wall-clipping glitch | https://insider-gaming.com/gta-6-update-fixes-notorious-wall-clipping-glitch/
   - Insider Gaming — GTA 6 money glitch quietly patched by Rockstar, it seems | https://insider-gaming.com/gta-6-glitch-quietly-patched-rockstar-games-seems
 ---
 GTA 6 has its **third update since launch**. Version **01.003.001** on PS5 (1.0.3.1 on Xbox Series X/S) came out on **Tuesday, 8 December**, eight days after [update 01.003.000](/news/gta-6-update-01-003-000-patch-notes-weather-softlock-fix/). It's a small one with no new content, but it clears three story missions that were stopping players ([RockstarINTEL](https://rockstarintel.com/new-gta-vi-update-released-full-1-0-3-1-patch-notes-revealed/), [Insider Gaming](https://insider-gaming.com/gta-6-update-today-features-rockstar-game/)). No story spoilers below.
@@ -28,6 +30,10 @@ In our words, from Rockstar's notes as reported by [RockstarINTEL](https://rocks
 - **Glitches you might have seen:** player models merged together or invisible, getting stuck inside **Joey's Mod Shop**, falling through the map while using the phone, and wanted levels not applying properly.
 - **Graphics:** a heat-haze bug and **LOD pop-in** (scenery popping in late).
 - **Also:** wrong links on Store page tiles and text errors in several languages.
+
+## The phone wall-clip trick is gone
+
+The fix for "clipping through the map when using the phone" has a side effect, Insider Gaming points out: it closes the crouch-and-phone trick that let Jason or Lucia slip through walls. Insider Gaming says that means **glitching into Mandy's House** and the trick for **getting the fastest car for free** no longer work after this update ([Insider Gaming](https://insider-gaming.com/gta-6-update-fixes-notorious-wall-clipping-glitch/)). If you relied on either, they're done; the legit ways to get fast cars are in our [fastest cars guide](/news/gta-6-fastest-cars-where-to-find-ruiner-nitrous-early/).
 
 ## What isn't in the notes
 

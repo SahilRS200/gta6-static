@@ -1,15 +1,13 @@
 ---
-slot: 2026-12-08T18:37:00+05:30
-source: /news/gta-6-update-01-003-001-patch-notes-mission-fixes-december-8/
+slot: 2026-12-08T22:36:00+05:30
+source: /news/gta-6-snow-hidden-weather-game-files-modders-not-official/
 ---
-Stuck on Fully Catered, Power Play or The Cartel Heist? GTA 6's new patch fixes all 3 🛠️
+Seen snow in Leonida? Real clips, but modded ❄️
 
-Update 01.003.001: about 612 MB on PS5.
+The snow sits unused in GTA 6's files. You can't get it on PS5 or Xbox, and Rockstar is silent.
 
-Also fixed:
-💾 Autosave
-👻 Invisible players
+Want festive now? Find the Christmas House in Key Lento 🎄
 
-Save first, then update. Notes: gta6info (link in bio)
+More: gta6info (link in bio)
 
-#GTA6 #PS5
+#GTA6 #ViceCity
