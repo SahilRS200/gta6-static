@@ -1,8 +1,8 @@
 ---
 title: GTA 6 PC Release Date — Still Not Announced; RDR2 Hits a Record 105,033 Steam Players as PC Fans Wait
-description: GTA 6 is on PS5 and Xbox Series X/S only; Rockstar has not announced a PC date. RDR2 just set a Steam record of 105,033 players. GamesBeat reports early 2027, unconfirmed.
+description: GTA 6 is on PS5 and Xbox Series X/S only; Rockstar has not announced a PC date. New Rockstar North Steam placeholders point to GTA IV, not GTA 6. GamesBeat reports early 2027, unconfirmed.
 date: 2026-11-20T11:38:00+05:30
-updated: 2026-12-02T12:37:00+05:30
+updated: 2026-12-09T20:37:00+05:30
 tags: [pc, whats-next, gta-5, india, rumours]
 type: news
 sources:
@@ -14,6 +14,8 @@ sources:
   - GTA BOOM — GamesBeat reports GTA 6 PC version targets Q1 2027 | https://www.gtaboom.com/gamesbeat-reports-gta-6-will-hit-pc-in-early-2027
   - GameGPU — GTA 6 will be released on PC in March 2027 (leak claim) | https://en.gamegpu.com/news/igry/gta-6-vyjdet-na-pk-v-marte-2027-goda-vmeste-s-zapuskom-gta-6-online
   - TalkEsport — The GTA 6 Online March 2027 press release is fake | https://www.talkesport.com/gta-6/gta-6-online-march-2027-press-release-fake/
+  - Beebom — GTA 6 PC reveal hopes rise after mysterious Rockstar North Steam backend update | https://beebom.com/gta-6-pc-hopes-rise-rockstar-north-steam-backend-update/
+  - GamingBolt — GTA 6 studio's placeholder Steam listings spark hope for PC release | https://gamingbolt.com/gta-6-studios-placeholder-steam-listings-spark-hope-for-pc-release-happening-soon-rumor
 ---
 **Short answer: there is no GTA 6 PC release date.** GTA 6 launched on 19 November (12:00 AM IST in India) on PS5 and Xbox Series X/S only, and Rockstar has not announced a PC version or a date. If you game on a PC, as a huge share of Indian players do, you are still waiting.
 
@@ -26,6 +28,7 @@ sources:
 
 ## The early-2027 report (not confirmed)
 
+- **New (9 December): Rockstar North Steam entries are not a GTA 6 PC listing.** About 44 blank "ValveTestApp" placeholders showed up under Rockstar North's developer page on SteamDB, and fans hoped for a PC reveal at The Game Awards (6:00 AM IST, 11 December). Beebom and GamingBolt both say they confirm nothing about GTA 6: two of them (app IDs 2028006 and 2028039) point to GTA IV, and others look like old bundles such as a 2012 GTA IV sale. Rockstar and Take-Two have said nothing ([Beebom](https://beebom.com/gta-6-pc-hopes-rise-rockstar-north-steam-backend-update/), [GamingBolt](https://gamingbolt.com/gta-6-studios-placeholder-steam-listings-spark-hope-for-pc-release-happening-soon-rumor)). Treat a PC reveal at the show as fan speculation. [Game Awards times →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
 - **GamesBeat reported in October** that Rockstar plans to bring GTA 6 to PC in the **first quarter of 2027** (January to March), citing four industry sources who did not want to be named. Rockstar did not respond, and has not confirmed it ([GTA BOOM on the GamesBeat report](https://www.gtaboom.com/gamesbeat-reports-gta-6-will-hit-pc-in-early-2027)).
 - **New rumour (25 November): March 2027, alongside GTA 6 Online.** GameGPU claims PC and GTA 6 Online will both arrive in March 2027. Its basis is thin: an X account's reading of Take-Two's roughly $8 billion yearly bookings forecast, not a Rockstar document or store listing ([GameGPU](https://en.gamegpu.com/news/igry/gta-6-vyjdet-na-pk-v-marte-2027-goda-vmeste-s-zapuskom-gta-6-online)). Treat it as a rumour. A separate "official" March 2027 press release doing the rounds is fake ([TalkEsport](https://www.talkesport.com/gta-6/gta-6-online-march-2027-press-release-fake/)).
 - **Treat it as reported, not announced.** PC Gamer notes Rockstar has in the past held PC versions back by at least seven months, so early 2027 would be unusually quick ([PC Gamer](https://tech.yahoo.com/gaming/articles/gta-5s-steam-concurrents-gone-220043170.html)).

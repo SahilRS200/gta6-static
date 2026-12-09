@@ -45,7 +45,7 @@ On 4 December, Game Awards host Geoff Keighley announced **"The Music of Grand T
 - Best Score and Music
 - Best Audio Design
 - Best Action/Adventure
-- Best Performance — **Manni L. Perez as Lucia**
+- Best Performance — **Manni L. Perez as Lucia** (she and Jason actor Dylan Rourke have just [signed with UTA](/news/gta-6-jason-lucia-actors-manni-perez-dylan-rourke-sign-uta/))
 
 TrueAchievements and CNBC also count eight ([TrueAchievements](https://www.trueachievements.com/news/gta-6-leads-the-game-awards-2026-with-eight-nominations), [CNBC](https://www.cnbc.com/2026/11/20/gta-vi-launch-streaming-content-economy.html)).
 
