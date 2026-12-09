@@ -1,15 +1,14 @@
 ---
-slot: 2026-12-09T08:36:00+05:30
-source: /news/gta-6-samsung-smart-tv-xbox-cloud-gaming-no-console/
+slot: 2026-12-09T12:38:00+05:30
+source: /news/gta-6-bafta-games-awards-2027-longlist-12-entries/
 ---
-GTA 6 on a Samsung TV, no console? Yes 📺
+GTA 6 just got 12 spots on BAFTA's 2027 longlist. No game got more 🏆
 
-Own the Xbox version? Stream it on 2021+ Samsung TVs via the Xbox app.
+Best Game, British Game, Music, plus acting spots for Jason, Lucia and Cal.
 
-🎮 Bluetooth controller
-📶 About 20 Mbps
-🇮🇳 India not confirmed: check your TV's Xbox app first
+Nominations: 11 March
+Game Awards vote closes 7:30 AM IST tomorrow
 
-Details: gta6info (link in bio)
+All of it: gta6info (link in bio)
 
-#GTA6 #Xbox #IndianGaming
+#GTA6 #ViceCity

@@ -57,3 +57,5 @@ There are **six** nominees this year: GTA 6, *007 First Light*, *Control Resonan
 - **The show** goes live on **Thursday 10 December at 4:30 PM PT / 7:30 PM ET**, which is **6:00 AM IST on Friday 11 December** ([Final Weapon](https://finalweapon.net/2026/12/04/the-game-awards-2026-grand-theft-auto-vi-performance/)). It streams free on YouTube, Twitch and TikTok, and on Disney+.
 
 Critics already gave it a 99 on Metacritic: [what the reviews said](/news/gta-6-reviews-metacritic-99/). For what players think, see [player reactions](/news/gta-6-player-reactions-critics-99-fans-split-30fps/). Everything else coming up is on [What's next](/whats-next/).
+
+Related: GTA 6 also [leads BAFTA's 2027 Games Awards longlist with 12 entries](/news/gta-6-bafta-games-awards-2027-longlist-12-entries/).

@@ -38,4 +38,6 @@ GTA 6 is up for **eight awards**, including Game of the Year, at The Game Awards
 
 It adds to a long run of praise: GTA 6 sits at 99 on Metacritic. [The reviews →](/news/gta-6-reviews-metacritic-99/)
 
+Next up: GTA 6 [leads the 2027 BAFTA Games Awards longlist](/news/gta-6-bafta-games-awards-2027-longlist-12-entries/) with 12 entries.
+
 Playing from India? Everything on prices, stock and streams is on our [India hub](/gta-6-india/).
