@@ -1,16 +1,21 @@
 ---
 title: GTA 6 Online Release Date — No Date Yet, GTA 6 Is Single-Player Only at Launch
-description: GTA 6 Online has no release date yet. GTA 6 launched on 19 November with no online multiplayer; datamined files hint at multiplayer, but Rockstar has confirmed no date.
+description: GTA 6 Online has no release date. GTA 6 launched single-player only; Kotaku's sources say Online likely won't arrive until summer 2027 or later, and Rockstar has confirmed nothing.
 date: 2026-11-18T21:38:00+05:30
-updated: 2026-12-05T10:37:00+05:30
+updated: 2026-12-10T02:37:00+05:30
 tags: [gta-online, multiplayer, launch-day, ps5, xbox, fake]
 sources:
+  - Kotaku — Sources: GTA 6's multiplayer mode might not arrive until summer 2027 or later | https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683
   - Push Square — PSA: GTA 6 does not have online multiplayer at launch | https://www.pushsquare.com/news/2026/11/psa-gta-6-does-not-have-online-multiplayer-at-launch
   - TalkEsport — That leaked GTA 6 Online press release is fake, and it admits it in the last line | https://www.talkesport.com/gta-6/gta-6-online-march-2027-press-release-fake/
   - GameRant — GTA 6 Online details leak online | https://gamerant.com/gta-6-online-details-leak-price-features/
   - Insider Gaming — GTA 6 datamine reveals multiplayer references | https://insider-gaming.com/gta-6-datamine-reveals-multiplayer-references/
 ---
 **GTA 6 launched on 19 November as a single-player game.** There is no online multiplayer mode yet, and Rockstar has not announced a date for one.
+
+## Reported: not before summer 2027
+
+Kotaku reported on 9 December, citing multiple sources, that GTA 6 Online is still in development and likely won't arrive until **summer 2027 or later**; late-December launch rumours are wrong. One source said the plan was roughly six months after launch, possibly as a beta. Rockstar didn't comment ([Kotaku](https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683)). [What Kotaku was told →](/news/gta-6-online-summer-2027-or-later-kotaku-sources/)
 
 ## Rumoured: a $39.99 standalone Online with no private lobbies
 

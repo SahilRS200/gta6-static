@@ -2,6 +2,7 @@
 title: GTA 6 Online Leak (Rumoured) — $39.99 Standalone, No Private Lobbies, No Casino at Launch
 description: A rumoured GTA 6 Online leak claims it comes free with the game or $39.99 on its own, with no solo or private lobbies and no casino at launch. Rockstar has confirmed none of it.
 date: 2026-12-05T10:37:00+05:30
+updated: 2026-12-10T02:37:00+05:30
 tags: [gta-online, multiplayer, leaks, ultimate-edition]
 type: news
 sources:
@@ -27,4 +28,5 @@ GameRant and VGTimes both say to treat it as a rumour until Rockstar announces s
 
 - **Nothing to buy yet.** There is no GTA 6 Online to pre-order. Anyone selling "early access", codes or accounts is scamming you. [Avoid these scams →](/news/gta-6-free-download-apk-scam-warning/)
 - **Paid ₹7,499 for Ultimate?** If the carry-over claim is true, your extras would follow you online. For now they unlock chapter by chapter in story mode. [What unlocks when →](/news/gta-6-ultimate-edition-bonuses-unlock-chapters/)
+- **When could it come?** Kotaku's sources say summer 2027 or later, not December. [Kotaku's report →](/news/gta-6-online-summer-2027-or-later-kotaku-sources/)
 - **What's confirmed so far:** GTA 6 is single-player only, and no Online date exists. [GTA 6 Online status →](/news/gta-6-online-multiplayer-not-at-launch/) · [Everything for Indian players →](/gta-6-india/)
