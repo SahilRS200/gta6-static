@@ -49,6 +49,8 @@ Want more music in the game? Unlock the [secret radio station, The Vault, with o
 
 Justice's Xavier de Rosnay also deposited the score at France's national library: [GTA 6 goes into the BnF →](/news/gta-6-france-national-library-bnf-archive-sketches-justice-score/)
 
+Coming next: **Vice City Dreamin'**, the full CircoLoco Records Radio station as an album, in March 2027. [What's on it →](/news/gta-6-vice-city-dreamin-circoloco-album-march-2027/)
+
 Related: [Weird Al hosts Vice City FM, plus other GTA 6 discoveries →](/news/gta-6-discoveries-bigfoot-pinkpantheress-radio/)
 
 In the game itself there's far more: [21 radio stations and 742 songs, station by station →](/news/gta-6-radio-stations-list-21-stations-742-songs/)

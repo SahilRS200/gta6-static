@@ -28,4 +28,6 @@ Tune your car radio to **CircoLoco Records Radio** (one of the game's 21 station
 
 GTA 6 already has one eerie lighthouse: the **St. Lucia Lighthouse** on Little Hardin Island, where the ghost ship Easter egg starts at night. [Ghost ship and Cursed Knife →](/news/gta-6-ghost-ship-cursed-knife-st-lucia-lighthouse/) Nothing links it to the radio message yet.
 
+The station is getting its own album: **Vice City Dreamin'**, every CircoLoco Records Radio track, in March 2027. [What's on it →](/news/gta-6-vice-city-dreamin-circoloco-album-march-2027/)
+
 Related: [every radio station and how many songs each has →](/news/gta-6-radio-stations-list-21-stations-742-songs/) · [the secret radio station you unlock with a poster →](/news/gta-6-secret-radio-station-the-vault-waink-poster/) · [the Evergreen cabin code 7304 mystery →](/news/gta-6-evergreen-cabin-code-7304-leonidan-supremacy-mystery/) · [all 8 paranormal missions →](/news/gta-6-paranormal-creepy-missions-all-8-ufo-bigfoot-ghost-ship-hell/)
