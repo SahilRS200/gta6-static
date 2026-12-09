@@ -43,5 +43,6 @@ The rest: AfroBank FM (31), Stockyard FM (37), Cocoteo FM (30), CircoLoco Record
 
 - **Love the jet ski song?** That's Carly Rae Jepsen's "Run Away With Me", and she just played the mission herself. [Watch her try →](/news/gta-6-carly-rae-jepsen-plays-run-away-with-me-jet-ski-mission/)
 - **Heard a Thanksgiving ad on WKTT?** It wasn't there at launch, and players think Christmas content could be next. [What we know →](/news/gta-6-thanksgiving-radio-ad-christmas-content-uncle-jacks/)
+- **Heard a hidden voice on CircoLoco Records Radio?** Players found a distorted message about a burning lighthouse inside one of its tracks, and it's still unsolved. [The mystery →](/news/gta-6-hidden-radio-message-circoloco-burning-lighthouse-mystery/)
 
 Related: [car controls and radio shortcuts](/news/gta-6-car-controls-shortcuts-radio-headlights-double-tap/) · [Weird Al on Vice City FM and other discoveries](/news/gta-6-discoveries-bigfoot-pinkpantheress-radio/) · [why there are no '6-7' memes](/news/gta-6-no-6-7-memes-rockstar-rob-nelson-timeless-satire/) · [what the radio cost Rockstar](/news/gta-6-radio-music-licensing-cost-16-million-ankler/) · [every guide](/guides/)

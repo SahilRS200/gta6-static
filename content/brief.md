@@ -1,18 +1,18 @@
 ---
-updated: 2026-12-09T14:37:00+05:30
-headline: GTA 6 is No. 1 on Google's Year in Search 2026 games list, beating Pokémon and Forza worldwide
-search: [Game Awards, google, samsung, BAFTA]
+updated: 2026-12-09T16:38:00+05:30
+headline: GTA 6's sunny-weather bug survived two patches; some players say they've barely seen rain in 100+ hours
+search: [weather, Game Awards, radio, google]
 ---
-## 🌍 Around the world
+## 🛠️ Fix of the day
 
-- **GTA 6 tops Google's 2026 games searches.** No. 1 worldwide, ahead of Pokémon Pokopia and Forza Horizon 6. Google's India page has no games chart. [The top 10 →](/news/gta-6-google-year-in-search-2026-most-searched-game/)
-- **12 spots on BAFTA's 2027 longlist,** more than any other game, including Best Game. Nominations come on 11 March. [The full list →](/news/gta-6-bafta-games-awards-2027-longlist-12-entries/)
+- **Weather still stuck on sunny after update 01.003.001.** r/GTA6 players on PS5 and Xbox say the 8 Dec patch changed nothing, and Rockstar is silent. Try the two-minute PS5 cache clear; saves are safe. [Workarounds →](/news/gta-6-weather-stuck-sunny-bug-after-patch/)
 
 ## 🔥 Hot in India
 
-- **GTA 6 is in the Players' Voice final five.** Pick one game at thegameawards.com before about 7:30 AM IST tomorrow (10 Dec); the show streams free from 6 AM IST Friday. [How to vote →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
-- **GTA 6 on a Samsung TV, no Xbox.** Xbox version owners can stream it on 2021-onward Samsung TVs with a controller and 20 Mbps. Check the Xbox app on your TV first. [How it works →](/news/gta-6-samsung-smart-tv-xbox-cloud-gaming-no-console/)
+- **Last call for the Players' Voice vote.** GTA 6 is in the final five; pick one game at thegameawards.com before about 7:30 AM IST tomorrow (10 Dec). The show streams free from 6 AM IST Friday. [How to vote →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
+- **GTA 6 on a Samsung TV, no Xbox.** Xbox version owners can stream it on 2021-onward Samsung TVs with a controller and 20 Mbps. [How it works →](/news/gta-6-samsung-smart-tv-xbox-cloud-gaming-no-console/)
 
-## 🛠️ Fix of the day
+## 🌍 Around the world
 
-- **Update 01.003.001 fixes three mission blockers.** 612 MB on PS5: Fully Catered, Power Play and Cartel Heist. Save, then update. [Patch notes →](/news/gta-6-update-01-003-001-patch-notes-mission-fixes-december-8/)
+- **A hidden voice on CircoLoco Records Radio.** Isolated vocals mention a burning lighthouse and a city under grass. Unsolved, and Rockstar hasn't explained it. [The mystery →](/news/gta-6-hidden-radio-message-circoloco-burning-lighthouse-mystery/)
+- **No. 1 on Google's Year in Search 2026 games list** worldwide, plus 12 spots on BAFTA's 2027 longlist. [The top 10 →](/news/gta-6-google-year-in-search-2026-most-searched-game/)

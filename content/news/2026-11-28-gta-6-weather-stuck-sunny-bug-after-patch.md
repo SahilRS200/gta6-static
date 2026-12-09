@@ -1,12 +1,13 @@
 ---
-title: GTA 6 Weather Stuck on Sunny? Update 01.003.000 Fixes It — and the PS5 Cache Clear if It Doesn't
-description: GTA 6 weather stuck on clear skies? Update 01.003.000 (30 November) fixes stuck weather. Still sunny after it? Clear the PS5 system cache in Safe Mode; saves are safe.
+title: GTA 6 Weather Still Stuck on Sunny After Two Patches? The PS5 Cache Clear and Other Workarounds
+description: GTA 6 weather still stuck on sunny for many players after updates 01.003.000 and 01.003.001. Clear the PS5 system cache in Safe Mode (saves are safe) and report it to Rockstar.
 date: 2026-11-28T07:37:00+05:30
-updated: 2026-11-30T17:37:00+05:30
+updated: 2026-12-09T16:37:00+05:30
 tags: [bugs, weather, patch, ps5, xbox]
 type: fix
-status: fixed in patch 01.003.000
+status: workaround
 sources:
+  - ComicBook.com — GTA 6 fans say the new update still hasn't fixed the weather | https://comicbook.com/gaming/news/gta-6-update-december-8-weather-system-reaction/
   - Push Square — GTA 6 PS5 patch 1.003 out now | https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here
   - Game Rant — Key GTA 6 feature is still completely broken, one week after launch | https://gamerant.com/gta-6-weather-system-broken/
   - Game Rant — GTA 6 update patch notes, 23 November 2026 | https://gamerant.com/new-gta-6-update-patch-notes-november-23-2026/
@@ -16,9 +17,13 @@ sources:
 ---
 Been playing GTA 6 for hours and still haven't seen a proper storm? You're not imagining it. A week after launch, many players say Leonida is stuck on **clear, sunny skies** for long stretches, and some say they've barely seen weather outside scripted story moments ([Game Rant](https://gamerant.com/gta-6-weather-system-broken/)). No story spoilers below.
 
-## Update, 30 November: update 01.003.000 fixes the weather
+## Update, 9 December: still broken for many after update 01.003.001
 
-Rockstar's notes for **update 01.003.000** say it fixes "multiple" weather problems that left weather **stuck or changing very quickly**, and time of day not moving in Chapter 2 ([Push Square](https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here)). Install it first (1.178 GB on PS5, 2.34 GB on Xbox). Only if the sky still never changes after a few in-game days, try the cache clear below. [Everything in the patch →](/news/gta-6-update-01-003-000-patch-notes-weather-softlock-fix/)
+Rockstar's 8 December update (01.003.001) didn't touch the weather, and players say it's **still stuck on sunny**. A top-voted r/GTA6 thread has Xbox Series X owners reporting "two minutes of light rain and then it's just clear skies 24/7", and ComicBook.com says many players have seen almost nothing but sunshine after **100+ hours**, apart from scripted story weather. One player notes that even if a new game behaves, **existing saves** still need a fix ([ComicBook.com](https://comicbook.com/gaming/news/gta-6-update-december-8-weather-system-reaction/)). Rockstar hasn't commented. Until it does, the cache clear below is the best thing to try. [What 01.003.001 did fix →](/news/gta-6-update-01-003-001-patch-notes-mission-fixes-december-8/)
+
+## Update, 30 November: update 01.003.000 was meant to fix the weather
+
+Rockstar's notes for **update 01.003.000** say it fixes "multiple" weather problems that left weather **stuck or changing very quickly**, and time of day not moving in Chapter 2 ([Push Square](https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here)). Install it first (1.178 GB on PS5, 2.34 GB on Xbox). It worked for some players but not all (see above). Only if the sky still never changes after a few in-game days, try the cache clear below. [Everything in the patch →](/news/gta-6-update-01-003-000-patch-notes-weather-softlock-fix/)
 
 ## Didn't the first patch fix it?
 
@@ -50,4 +55,4 @@ Shut the console down fully, **unplug the power cable for about two minutes**, t
 
 It doesn't block the story, but weather changes how the game plays: rain makes roads slippery and storms change how boats and planes handle. If you're chasing photos or the full experience, it's worth reporting to Rockstar Support with your platform and game version.
 
-Rockstar hasn't commented on the bug since the patch. Update 01.003.000 is Rockstar's fix (see above). Every open problem is on our [fixes page](/fixes/), and the [India hub](/gta-6-india/) has what matters for players here.
+Rockstar hasn't commented on the bug since the patch. Rockstar's patches haven't fixed it for everyone yet (see above). Every open problem is on our [fixes page](/fixes/), and the [India hub](/gta-6-india/) has what matters for players here.
