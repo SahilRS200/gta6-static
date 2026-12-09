@@ -30,4 +30,4 @@ A longlist is not a nomination. More than **1,700 BAFTA members** picked **60 ga
 
 Before BAFTA, GTA 6 goes into **The Game Awards** with eight nominations, including Game of the Year. Fan voting closes about **7:30 AM IST on 10 December**, and the show streams free from **6:00 AM IST on 11 December**. See [how to vote and watch from India](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/).
 
-Rockstar's Bengaluru studio worked on the game too: read [how Rockstar India's 1,600 developers helped build GTA 6](/news/gta-6-bengaluru-rockstar-india-1600-developers/). Earlier this week TIME also named it [the best video game of 2026](/news/gta-6-time-best-video-game-of-2026-number-one/).
+Rockstar's Bengaluru studio worked on the game too: read [how Rockstar India's 1,600 developers helped build GTA 6](/news/gta-6-bengaluru-rockstar-india-1600-developers/). Earlier this week TIME also named it [the best video game of 2026](/news/gta-6-time-best-video-game-of-2026-number-one/), and it [tops Google's Year in Search 2026 games list](/news/gta-6-google-year-in-search-2026-most-searched-game/).

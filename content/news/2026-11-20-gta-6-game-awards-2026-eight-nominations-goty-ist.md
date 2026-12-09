@@ -2,7 +2,7 @@
 title: GTA 6 at The Game Awards 2026 — 8 Nominations and a Live 'Music of GTA VI' Show, 11 December from 6 AM IST
 description: GTA 6 has eight Game Awards 2026 nominations, including Game of the Year, and gets a one-night live music performance. Vote by 10 December; watch from 6 AM IST on 11 December.
 date: 2026-11-20T14:38:00+05:30
-updated: 2026-12-09T10:37:00+05:30
+updated: 2026-12-09T14:37:00+05:30
 tags: [game-awards, reviews, rockstar, records, music]
 type: news
 sources:
@@ -14,13 +14,14 @@ sources:
   - VGTimes — The Game Awards 2026 Players' Voice Round 2 voting is now live | https://vgtimes.com/gaming-news/176693-the-game-awards-2026-players-voice-round-2-voting-is-now-live.html
   - TIME — The 10 best video games of 2026 | https://time.com/article/2026/12/01/the-10-best-video-games-of-2026/
   - Covers — Game Awards odds and predictions: can GTA 6 win GOTY? | https://www.covers.com/entertainment/gta-6-game-awards-odds-predictions
+  - Beebom — The Game Awards 2026 Players' Voice finalists | https://beebom.com/the-game-awards-2026-players-voice-finalists/
   - Beebom — Justice to perform GTA 6 soundtrack live at The Game Awards 2026 | https://beebom.com/justice-to-perform-gta-6-soundtrack-live-at-the-game-awards-2026/
 ---
 GTA 6 has been out for a day and it is already up for **eight awards at The Game Awards 2026**, including **Game of the Year**. The nominations were announced on 17 November, two days before launch ([VGC](https://www.videogameschronicle.com/news/gta-6-is-the-most-nominated-game-at-the-game-awards-2026/), [CBC](https://www.cbc.ca/news/entertainment/game-of-the-year-9.7425430)).
 
-Going in, TIME has already named GTA 6 its **best video game of 2026**. [TIME's top 10 →](/news/gta-6-time-best-video-game-of-2026-number-one/)
+Going in, TIME has already named GTA 6 its **best video game of 2026**. [TIME's top 10 →](/news/gta-6-time-best-video-game-of-2026-number-one/) It also tops **Google's Year in Search 2026 games list** worldwide. [Google's list →](/news/gta-6-google-year-in-search-2026-most-searched-game/)
 
-## New: 93% favourite on the betting markets
+## 93% favourite on the betting markets
 
 - **GTA 6 is a 93% favourite for Game of the Year** on the prediction market Kalshi, as of 7 December; the next closest pick sits at 4% ([Covers](https://www.covers.com/entertainment/gta-6-game-awards-odds-predictions)).
 - **Markets don't decide it.** The winner is picked mostly by the jury, with fans voting only in Players' Voice, so treat the odds as a mood check, not a result.
@@ -53,7 +54,7 @@ There are **six** nominees this year: GTA 6, *007 First Light*, *Control Resonan
 ## When to vote and watch, in IST
 
 - **Fan voting** is open at thegameawards.com until **9 December, 6 PM PT — 7:30 AM IST on 10 December**. Fans' votes count for **10%**; the jury decides the other 90% ([VGC](https://www.videogameschronicle.com/news/gta-6-is-the-most-nominated-game-at-the-game-awards-2026/)).
-- **Players' Voice, round 2 is live,** and GTA 6 is one of the **10 games** left from the first 30. Pick up to five on the official bracket page at thegameawards.com; the top five go through to the final round, which starts right after this one ([VGTimes](https://vgtimes.com/gaming-news/176693-the-game-awards-2026-players-voice-round-2-voting-is-now-live.html)).
+- **Players' Voice: GTA 6 made the final five,** with *Pragmata*, *Resident Evil Requiem*, *The Legend of Zelda: Ocarina of Time* and *Wuthering Waves*. In this last round you pick **one** game on the Players' Voice page at thegameawards.com, and the one with the most votes wins. It closes at **6 PM PT on 9 December, 7:30 AM IST on 10 December**, and the winner is named during the show ([Beebom](https://beebom.com/the-game-awards-2026-players-voice-finalists/)).
 - **The show** goes live on **Thursday 10 December at 4:30 PM PT / 7:30 PM ET**, which is **6:00 AM IST on Friday 11 December** ([Final Weapon](https://finalweapon.net/2026/12/04/the-game-awards-2026-grand-theft-auto-vi-performance/)). It streams free on YouTube, Twitch and TikTok, and on Disney+.
 
 Critics already gave it a 99 on Metacritic: [what the reviews said](/news/gta-6-reviews-metacritic-99/). For what players think, see [player reactions](/news/gta-6-player-reactions-critics-99-fans-split-30fps/). Everything else coming up is on [What's next](/whats-next/).
