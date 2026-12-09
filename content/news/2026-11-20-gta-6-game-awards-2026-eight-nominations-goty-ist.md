@@ -2,7 +2,7 @@
 title: GTA 6 at The Game Awards 2026 — 8 Nominations and a Live 'Music of GTA VI' Show, 11 December from 6 AM IST
 description: GTA 6 has eight Game Awards 2026 nominations, including Game of the Year, and gets a one-night live music performance. Vote by 10 December; watch from 6 AM IST on 11 December.
 date: 2026-11-20T14:38:00+05:30
-updated: 2026-12-09T14:37:00+05:30
+updated: 2026-12-09T18:37:00+05:30
 tags: [game-awards, reviews, rockstar, records, music]
 type: news
 sources:
@@ -15,15 +15,17 @@ sources:
   - TIME — The 10 best video games of 2026 | https://time.com/article/2026/12/01/the-10-best-video-games-of-2026/
   - Covers — Game Awards odds and predictions: can GTA 6 win GOTY? | https://www.covers.com/entertainment/gta-6-game-awards-odds-predictions
   - Beebom — The Game Awards 2026 Players' Voice finalists | https://beebom.com/the-game-awards-2026-players-voice-finalists/
+  - Beebom — The Game Awards 2026 winner predictions | https://beebom.com/the-game-awards-2026-winner-predictions/
   - Beebom — Justice to perform GTA 6 soundtrack live at The Game Awards 2026 | https://beebom.com/justice-to-perform-gta-6-soundtrack-live-at-the-game-awards-2026/
 ---
 GTA 6 has been out for a day and it is already up for **eight awards at The Game Awards 2026**, including **Game of the Year**. The nominations were announced on 17 November, two days before launch ([VGC](https://www.videogameschronicle.com/news/gta-6-is-the-most-nominated-game-at-the-game-awards-2026/), [CBC](https://www.cbc.ca/news/entertainment/game-of-the-year-9.7425430)).
 
 Going in, TIME has already named GTA 6 its **best video game of 2026**. [TIME's top 10 →](/news/gta-6-time-best-video-game-of-2026-number-one/) It also tops **Google's Year in Search 2026 games list** worldwide. [Google's list →](/news/gta-6-google-year-in-search-2026-most-searched-game/)
 
-## 93% favourite on the betting markets
+## 96% favourite on the betting markets
 
 - **GTA 6 is a 93% favourite for Game of the Year** on the prediction market Kalshi, as of 7 December; the next closest pick sits at 4% ([Covers](https://www.covers.com/entertainment/gta-6-game-awards-odds-predictions)).
+- **Now 96%, and tipped for six more awards.** Beebom's 8 December predictions, built on Kalshi odds, put GTA 6 at **96% for Game of the Year** and pick it for Game Direction (83%), Narrative (78%), Audio Design (78%), Score and Music (75%), Action/Adventure (91%) and Performance for Manni L. Perez as Lucia (68%). It does not pick GTA 6 for Art Direction ([Beebom](https://beebom.com/the-game-awards-2026-winner-predictions/)).
 - **Markets don't decide it.** The winner is picked mostly by the jury, with fans voting only in Players' Voice, so treat the odds as a mood check, not a result.
 - **Last day to vote:** fan voting closes at about 7:30 AM IST on 10 December. The show starts at 6 AM IST on Friday, 11 December (Opening Act; main show from 6:30 AM IST) ([Covers](https://www.covers.com/entertainment/gta-6-game-awards-odds-predictions)).
 

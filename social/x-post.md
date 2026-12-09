@@ -1,14 +1,15 @@
 ---
-slot: 2026-12-09T12:38:00+05:30
-source: /news/gta-6-bafta-games-awards-2027-longlist-12-entries/
+slot: 2026-12-09T18:36:00+05:30
+source: /news/gta-6-weather-stuck-sunny-bug-after-patch/
 ---
-GTA 6 just got 12 spots on BAFTA's 2027 longlist. No game got more 🏆
+Seen rain in GTA 6 lately? Many players haven't ☀️
 
-Best Game, British Game, Music, plus acting spots for Jason, Lucia and Cal.
+Two patches in, some report near-nonstop sunshine after 100+ hours.
 
-Nominations: 11 March
-Game Awards vote closes 7:30 AM IST tomorrow
+Try on PS5:
+🔧 Safe Mode, Clear System Software Cache (2 min)
+💾 Saves stay safe
 
-All of it: gta6info (link in bio)
+Steps: gta6info (link in bio)
 
-#GTA6 #ViceCity
+#GTA6 #PS5
