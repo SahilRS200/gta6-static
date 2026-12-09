@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-09T18:36:00+05:30
-source: /news/gta-6-weather-stuck-sunny-bug-after-patch/
+slot: 2026-12-09T22:37:00+05:30
+source: /news/gta-6-bulletproof-cars-devils-rope-gauntlet-location/
 ---
-Seen rain in GTA 6 lately? Many players haven't ☀️
+Cops shooting your tyres out in GTA 6? Steal this car 🛡️
 
-Two patches in, some report near-nonstop sunshine after 100+ hours.
+The Devil's Rope Gauntlet is bulletproof: windows, roof and tyres.
 
-Try on PS5:
-🔧 Safe Mode, Clear System Software Cache (2 min)
-💾 Saves stay safe
+📍 Hog Stars garage, Ambrosia
+🪜 Skip the gate, use the skylight
+💰 ,500 at Pay 'n' Spray to keep it
 
-Steps: gta6info (link in bio)
+Map and steps: gta6info (link in bio)
 
-#GTA6 #PS5
+#GTA6 #GTAVI
