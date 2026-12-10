@@ -1,17 +1,17 @@
 ---
-updated: 2026-12-10T02:37:00+05:30
+updated: 2026-12-10T06:37:00+05:30
 headline: No GTA 6 Online this year — Kotaku's sources say summer 2027 or later, December launch rumours are wrong
-search: [Game Awards, gta online, circoloco, bulletproof]
+search: [gta online, Game Awards, leviathan, bulletproof]
 ---
 ## 🔥 Hot in India
 
-- **GTA 6 Online is months away.** Kotaku's sources say summer 2027 or later, maybe as a beta; Rockstar hasn't even announced it. Anyone selling "early access" is a scammer. [What Kotaku heard →](/news/gta-6-online-summer-2027-or-later-kotaku-sources/)
-- **Last call: Game Awards voting shuts 7:30 AM IST.** GTA 6 is in the Players' Voice final five; the show starts 6 AM IST Friday. [How to vote →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
-- **Another GTA 6 album, Vice City Dreamin'.** All 26 CircoLoco Radio tracks hit streaming in March 2027; pre-save is open. [What's on it →](/news/gta-6-vice-city-dreamin-circoloco-album-march-2027/)
+- **GTA 6 Online is months away.** Kotaku's sources say summer 2027 or later, maybe as a beta; Rockstar hasn't announced it. Anyone selling "early access" is a scammer. [What Kotaku heard →](/news/gta-6-online-summer-2027-or-later-kotaku-sources/)
+- **Game Awards voting shuts 7:30 AM IST today.** GTA 6 is in the Players' Voice final five; the show starts 6 AM IST Friday. [How to vote →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
 
 ## ✅ Try this today
 
-- **Steal GTA 6's bulletproof car.** The Devil's Rope Gauntlet sits in a biker garage in Ambrosia; go in through the skylight, $8,500 to keep it. [Where it is →](/news/gta-6-bulletproof-cars-devils-rope-gauntlet-location/)
+- **Dive to GTA 6's giant sea monster skeleton.** The Leviathan lies on the seabed west of Bobcat Key; take scuba gear in daylight, and it counts as an Underwater Discovery. [How to find it →](/news/gta-6-leviathan-sea-monster-skeleton-bobcat-key-location/)
+- **Steal the bulletproof car.** The Devil's Rope Gauntlet sits in a biker garage in Ambrosia; ,500 to keep it. [Where it is →](/news/gta-6-bulletproof-cars-devils-rope-gauntlet-location/)
 
 ## 🛠️ Fix of the day
 
@@ -19,4 +19,4 @@ search: [Game Awards, gta online, circoloco, bulletproof]
 
 ## 🌍 Around the world
 
-- **Lucia and Jason's actors sign with UTA,** Variety reports. [Who they are →](/news/gta-6-jason-lucia-actors-manni-perez-dylan-rourke-sign-uta/)
+- **A whole album of CircoLoco Radio, Vice City Dreamin',** hits streaming in March 2027. [What's on it →](/news/gta-6-vice-city-dreamin-circoloco-album-march-2027/)

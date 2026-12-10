@@ -25,4 +25,4 @@ GTA 6 keeps its weirdest content off the map. VGC has rounded up **8 paranormal 
 
 - **Do the stat-boost ones first:** the UFO, Hell and Project Rumba make the rest of the game easier.
 - **Some only trigger at night:** the UFO starts on a road at night and the Ghost Ship appears after 10 PM, so if nothing happens, come back after dark.
-- **More creepy finds:** [La Llorona's haunted car →](/news/gta-6-la-llorona-ghost-woman-haunted-car-easter-egg-lummox-county/) · [the Christine car →](/news/gta-6-christine-car-easter-egg-driveshaft-devanity-north-leonard-county/) · [all guides →](/guides/)
+- **More creepy finds:** [the Leviathan sea monster skeleton →](/news/gta-6-leviathan-sea-monster-skeleton-bobcat-key-location/) · [La Llorona's haunted car →](/news/gta-6-la-llorona-ghost-woman-haunted-car-easter-egg-lummox-county/) · [the Christine car →](/news/gta-6-christine-car-easter-egg-driveshaft-devanity-north-leonard-county/) · [all guides →](/guides/)
