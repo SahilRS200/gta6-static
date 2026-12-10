@@ -1,15 +1,14 @@
 ---
-slot: 2026-12-09T22:37:00+05:30
-source: /news/gta-6-bulletproof-cars-devils-rope-gauntlet-location/
+slot: 2026-12-10T08:37:00+05:30
+source: /news/gta-6-online-summer-2027-or-later-kotaku-sources/
 ---
-Cops shooting your tyres out in GTA 6? Steal this car 🛡️
+Waiting for GTA 6 Online this December? Don't 🕹️
 
-The Devil's Rope Gauntlet is bulletproof: windows, roof and tyres.
+Kotaku's sources: summer 2027 or later, maybe as a beta.
 
-📍 Hog Stars garage, Ambrosia
-🪜 Skip the gate, use the skylight
-💰 ,500 at Pay 'n' Spray to keep it
+🚫 Anyone selling "early access" is a scammer
+⏳ GTA 5 Online came 2 weeks after launch
 
-Map and steps: gta6info (link in bio)
+More: gta6info (link in bio)
 
-#GTA6 #GTAVI
+#GTA6 #GTA6Online

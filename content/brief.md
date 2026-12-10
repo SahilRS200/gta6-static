@@ -1,17 +1,17 @@
 ---
-updated: 2026-12-10T06:37:00+05:30
-headline: No GTA 6 Online this year — Kotaku's sources say summer 2027 or later, December launch rumours are wrong
-search: [gta online, Game Awards, leviathan, bulletproof]
+updated: 2026-12-10T08:37:00+05:30
+headline: GTA 6 goes for Game of the Year in under 24 hours — 8 nominations, live from 6 AM IST Friday
+search: [Game Awards, gta online, leviathan, bulletproof]
 ---
 ## 🔥 Hot in India
 
-- **GTA 6 Online is months away.** Kotaku's sources say summer 2027 or later, maybe as a beta; Rockstar hasn't announced it. Anyone selling "early access" is a scammer. [What Kotaku heard →](/news/gta-6-online-summer-2027-or-later-kotaku-sources/)
-- **Game Awards voting shuts 7:30 AM IST today.** GTA 6 is in the Players' Voice final five; the show starts 6 AM IST Friday. [How to vote →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
+- **GTA 6's Game of the Year shot is tomorrow morning.** Eight nominations; The Game Awards streams free on YouTube from 6 AM IST Friday, with a live Music of GTA VI set. Fan voting has closed. [Times and nominations →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
+- **GTA 6 Online is months away.** Kotaku's sources say summer 2027 or later, maybe as a beta. Anyone selling "early access" is a scammer. [What Kotaku heard →](/news/gta-6-online-summer-2027-or-later-kotaku-sources/)
 
 ## ✅ Try this today
 
-- **Dive to GTA 6's giant sea monster skeleton.** The Leviathan lies on the seabed west of Bobcat Key; take scuba gear in daylight, and it counts as an Underwater Discovery. [How to find it →](/news/gta-6-leviathan-sea-monster-skeleton-bobcat-key-location/)
-- **Steal the bulletproof car.** The Devil's Rope Gauntlet sits in a biker garage in Ambrosia; ,500 to keep it. [Where it is →](/news/gta-6-bulletproof-cars-devils-rope-gauntlet-location/)
+- **Dive to GTA 6's giant sea monster skeleton.** The Leviathan lies west of Bobcat Key; take scuba gear in daylight. [How to find it →](/news/gta-6-leviathan-sea-monster-skeleton-bobcat-key-location/)
+- **Steal the bulletproof car.** The Devil's Rope Gauntlet sits in a biker garage in Ambrosia; $8,500 to keep it. [Where it is →](/news/gta-6-bulletproof-cars-devils-rope-gauntlet-location/)
 
 ## 🛠️ Fix of the day
 
@@ -19,4 +19,4 @@ search: [gta online, Game Awards, leviathan, bulletproof]
 
 ## 🌍 Around the world
 
-- **A whole album of CircoLoco Radio, Vice City Dreamin',** hits streaming in March 2027. [What's on it →](/news/gta-6-vice-city-dreamin-circoloco-album-march-2027/)
+- **GamesRadar+ joins TIME in naming GTA 6 the best game of 2026;** AP ranks it second. [The lists →](/news/gta-6-time-best-video-game-of-2026-number-one/)
