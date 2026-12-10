@@ -2,13 +2,14 @@
 title: GTA 6 Easter Eggs — Fast and Furious Car, Tower Egg, Michael's Boat and a Looney Tunes Painted Tunnel
 description: GTA 6 Easter eggs, spoiler-free: Brian O'Conner's green Eclipse in a Vespucci Island garage, a 7-minute tower climb with an egg cutscene, Michael's GTA 5 boat and a fake painted tunnel.
 date: 2026-11-20T15:37:00+05:30
-updated: 2026-11-25T13:38:00+05:30
+updated: 2026-12-11T04:36:00+05:30
 type: guide
 tags: [tips, gameplay, easter-eggs]
 sources:
   - BGR — GTA 6 has a hidden Fast and Furious Easter egg | https://www.bgr.com/2322463/gta-6-hidden-fast-and-furious-paul-walker-car/
   - GamingBible — GTA 6 secret cutscene behind a seven-minute tower climb | https://www.gamingbible.com/news/gta-6-secret-cutscene-seven-minute-tower-easter-egg-795530-20261119
   - IBTimes UK — GTA 6 Easter egg is literally an egg | https://www.ibtimes.co.uk/gta-6-player-discovers-literal-easter-egg-leonida-1833342
+  - Player.One — GTA 6 hides a secret Easter egg on a radio tower | https://www.player.one/gta-6-hides-secret-easter-egg-radio-tower-that-unlocks-hidden-cutscene-164776
   - PowerPyx — GTA 6 collectibles (RX Men comic, Key Lento) | https://www.powerpyx.com/?p=374112
   - Game Rant — GTA 6 players think they've found a big GTA 5 reference | https://gamerant.com/grand-theft-auto-6-gta-5-easter-egg-michael-boat/
   - GamingBible — GTA 6 players discover hidden GTA 5 Mount Chiliad Easter egg | https://www.gamingbible.com/news/gta-6-gta-5-mount-chiliad-mystery-easter-egg-802897-20261120
@@ -30,7 +31,10 @@ Two days in, players are hunting GTA 6's Easter eggs as hard as its story. Here 
 
 - **What it is:** a nest of large, colourful eggs at the top of one of Leonida's tallest communications towers. Throw one at the road below and a **short cutscene** plays as it hits a passing car, [GamingBible](https://www.gamingbible.com/news/gta-6-secret-cutscene-seven-minute-tower-easter-egg-795530-20261119) and [IBTimes UK](https://www.ibtimes.co.uk/gta-6-player-discovers-literal-easter-egg-leonida-1833342) report. X user xGarbett shared the first clip.
 - **Why it's funny:** *GTA: Vice City* (2002) hid a literal Easter egg too. Kotaku's writer also found the nest ([Kotaku](https://kotaku.com/18-coolest-details-players-have-spotted-in-gta-6-so-far-2000758435)).
-- **Before you climb:** the ladder takes **about seven minutes**. Neither outlet gives the exact tower, and the throw may take a few tries. **Save first** in case you fall: [how to save →](/news/gta-6-how-to-save-manual-save-crash-lost-progress/)
+- **Which tower (new, 11 Dec):** guides now name it the **Bluegrass Antenna Mast**, the tall red-and-white tower on farmland just **north of Hamlet in southern Vice-Dale County**. The nest is on its highest platform and no story mission is needed, [Player.One reports](https://www.player.one/gta-6-hides-secret-easter-egg-radio-tower-that-unlocks-hidden-cutscene-164776). Rockstar hasn't documented it, so treat the spot as player-found.
+- **How to trigger it:** you need to throw **just one egg**. Pick it up, choose **throw** (not drop), face the road, hold to build power and let go. If nothing happens, try another side of the platform (Player.One).
+- **Before you climb:** the ladder takes **about six to seven minutes**. Lose any wanted level first, and **save** in case you fall: [how to save →](/news/gta-6-how-to-save-manual-save-crash-lost-progress/)
+- **Getting down:** guides report a **parachute** on a platform near the nest, so you can BASE jump off instead of climbing back (Player.One). The reward is the cutscene alone: no cash, weapon or trophy.
 - IBTimes UK says you can also talk to an influencer at the top.
 
 ## 3. The RX Men comic (an X-Men parody)
