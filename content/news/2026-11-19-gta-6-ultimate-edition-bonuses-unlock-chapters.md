@@ -16,7 +16,7 @@ Bought the **Ultimate Edition** (₹7,499 on PlayStation Store India, against �
 ## What unlocks when
 
 - **Chapter 1:** six shops (One-Eyed Willie's, Rideout Customs, PTT Youngin$ Compound, Stock 305 Clothing, Sara's Unisex Salon and Electric Fang Tattoo Parlor), Jason's personalised weapon variants, and three vehicles: the **Ganado Retro Build, Jason's Dinka Enduro and the Crest Kayak**. Those three can be used **only during Chapter 1**, so enjoy them while you can. The Ganado does come back after the main story, in McClane Garage, as [GAMINGbible](https://www.gamingbible.com/news/gta-6-secret-hides-jasons-chapter-1-ganado-510841-20261202) reports. [How to get it back →](/news/gta-6-jasons-ganado-truck-back-after-story-mcclane-garage/)
-- **Chapter 2:** Lucia's weapon variants, the Hawk & Little Morgan revolvers, the '67 Vapid Dominator Buggy with a garage, and a classic car collection you track down for restoration.
+- **Chapter 2:** Lucia's weapon variants, the Hawk & Little Morgan revolvers, the '67 Vapid Dominator Buggy with a garage, and a classic car collection you track down for restoration. [All 5 of Wyman's cars and where the scraps are →](/news/gta-6-wyman-classic-cars-all-5-cars-15-scraps-locations/)
 - **Chapter 4:** the Vice City Style outfits and tattoos, and the Shitzu Squalo boat.
 - **Chapter 5:** the **'95 Grotti Cheetah** sports car.
 
