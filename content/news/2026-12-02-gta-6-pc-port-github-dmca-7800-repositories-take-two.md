@@ -3,7 +3,7 @@ title: GTA 6 PC Port Takedowns Hit 13,892 GitHub Repos — and Take-Two's Own No
 description: Take-Two's 22 DMCA notices have now removed 13,892 'GTA 6 PC port' repos from GitHub, and its notices speak of a PC version before its own release. No PC version is announced; PC downloads are fake.
 date: 2026-12-02T12:37:00+05:30
 updated: 2026-12-04T22:38:00+05:30
-tags: [pc, scam, india, leak, malware]
+tags: [pc, scam, india, leaks, malware]
 type: news
 sources:
   - PC Games Hardware — GTA 6 auf PC: Take-Two lässt nun auch Xbox-Projekte sperren (13,892 repositories, 22 notices) | https://www.pcgameshardware.de/GTA-6-Spiel-55239/News/PC-14000-Repositorys-gesperrt-Xbox-Projekte-1561854/
