@@ -1,14 +1,14 @@
 ---
-slot: 2026-12-10T08:37:00+05:30
-source: /news/gta-6-online-summer-2027-or-later-kotaku-sources/
+slot: 2026-12-10T12:37:00+05:30
+source: /news/gta-6-money-glitch-red-barn-unlimited-cash/
 ---
-Waiting for GTA 6 Online this December? Don't 🕹️
+GTA 6's old money glitch is dead. The new one doubles your bag 💰
 
-Kotaku's sources: summer 2027 or later, maybe as a beta.
+Hand Over Bag, take cover, Hand Over Bag again. A $19,380 bag became $38,760.
 
-🚫 Anyone selling "early access" is a scammer
-⏳ GTA 5 Online came 2 weeks after launch
+⏱️ You get a couple of seconds
+💾 Keep a spare manual save
 
-More: gta6info (link in bio)
+Steps: gta6info (link in bio)
 
-#GTA6 #GTA6Online
+#GTA6 #PS5

@@ -58,3 +58,5 @@ Can you still surrender? That depends on your [Criminal Profile: the 5 levels an
 Carrying a rifle in the open draws attention: see our [weapons guide](/news/gta-6-weapons-guide-ammu-nation-buy-store-recover-guns/) for holstering and getting lost guns back. More for your first hours: [19 hidden features the game doesn't tell you](/news/gta-6-tips-hidden-features-spoiler-free/), [settings to change first](/news/gta-6-first-hours-tips-settings/), and [why cheats are locked](/news/gta-6-cheats-locked-until-story-complete/). Indian players: [everything you need to know →](/gta-6-india/)
 
 Cops keep shooting your tyres out? The [Devil's Rope Gauntlet is bulletproof, and here's where to steal it →](/news/gta-6-bulletproof-cars-devils-rope-gauntlet-location/)
+
+Locals pulling guns over a bump? [Rockstar explains why GTA 6 NPCs are so aggressive →](/news/gta-6-npcs-too-aggressive-rockstar-rob-nelson-explains/)
