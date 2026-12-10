@@ -1,14 +1,14 @@
 ---
-slot: 2026-12-10T12:37:00+05:30
-source: /news/gta-6-money-glitch-red-barn-unlimited-cash/
+slot: 2026-12-10T18:36:00+05:30
+source: /news/gta-6-first-person-mode-camera-options/
 ---
-GTA 6's old money glitch is dead. The new one doubles your bag 💰
+Played GTA 6 in first person? That door just closed 👀
 
-Hand Over Bag, take cover, Hand Over Bag again. A $19,380 bag became $38,760.
+Update 01.003.001 reportedly patched the garage glitch, the last known way in.
 
-⏱️ You get a couple of seconds
-💾 Keep a spare manual save
+🚫 The phone trick died a week earlier
+🎮 No official first-person mode yet
 
-Steps: gta6info (link in bio)
+More: gta6info (link in bio)
 
-#GTA6 #PS5
+#GTA6 #GTAVI
