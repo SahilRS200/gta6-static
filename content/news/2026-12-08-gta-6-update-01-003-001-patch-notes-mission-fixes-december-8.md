@@ -2,9 +2,10 @@
 title: GTA 6 Update 01.003.001 Patch Notes — Fully Catered, Power Play and Cartel Heist Fixes (612 MB on PS5)
 description: GTA 6 update 01.003.001 is out on PS5 (612 MB) and Xbox (1.77 GB): fixes for Fully Catered, Power Play and The Cartel Heist blockers, autosave, invisible players and LOD pop-in.
 date: 2026-12-08T18:37:00+05:30
-updated: 2026-12-09T16:37:00+05:30
+updated: 2026-12-10T10:37:00+05:30
 tags: [patch, bugs, ps5, xbox, softlock]
 sources:
+  - VICE — GTA 6 money glitch removed in update 1.003.001 | https://www.vice.com/en/article/gta-6-update-1-003-001-money-glitch/
   - ComicBook.com — GTA 6 fans say the new update still hasn't fixed the weather | https://comicbook.com/gaming/news/gta-6-update-december-8-weather-system-reaction/
   - RockstarINTEL — New GTA VI update released, full 1.0.3.1 patch notes revealed | https://rockstarintel.com/new-gta-vi-update-released-full-1-0-3-1-patch-notes-revealed/
   - Insider Gaming — New GTA 6 update today features several key mission and autosave fixes | https://insider-gaming.com/gta-6-update-today-features-rockstar-game/
@@ -39,7 +40,7 @@ The fix for "clipping through the map when using the phone" has a side effect, I
 ## What isn't in the notes
 
 - **Chapter 4, Raul's call** isn't named. If it never rings, the workaround still applies. [The fix →](/news/gta-6-chapter-4-softlock-raul-call-never-comes-lucia/)
-- **The stash-bag money glitch** isn't mentioned either, but Insider Gaming reports it **seems to have been quietly removed** by the latest update. That isn't confirmed, so don't count on it. [The glitch →](/news/gta-6-money-glitch-red-barn-unlimited-cash/)
+- **The stash-bag money glitch** isn't in the notes, but it **no longer works** after this update, VICE reports: the bag no longer grows when you drop and pick it up ([VICE](https://www.vice.com/en/article/gta-6-update-1-003-001-money-glitch/)). Players already found a harder handover trick. [The new glitch →](/news/gta-6-money-glitch-red-barn-unlimited-cash/)
 - **Weather stuck on sunny** isn't fixed: players on r/GTA6 say it's still clear skies for them after this update, ComicBook.com reports ([ComicBook.com](https://comicbook.com/gaming/news/gta-6-update-december-8-weather-system-reaction/)). [Workarounds →](/news/gta-6-weather-stuck-sunny-bug-after-patch/)
 - **No 60fps mode, no new content, no GTA 6 Online.**
 

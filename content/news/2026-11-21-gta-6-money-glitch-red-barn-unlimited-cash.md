@@ -1,11 +1,14 @@
 ---
-title: GTA 6 Money Glitch — New Stash Bag Duplication Trick Worth Millions, Plus the Red Barn Save-Reload Loop
-description: GTA 6 money glitch: crouch, drop a full stash bag and pick it up without moving; each pickup adds its value, about 12 times a bag. Plus the red barn save-reload loop.
+title: GTA 6 Money Glitch After Patch 1.003.001 — Stash Bag Drop Trick Fixed, New Hand Over Bag Trick Doubles Cash
+description: GTA 6 money glitch after update 1.003.001: the crouch-and-drop stash bag trick no longer works, but handing a bag to your partner twice from cover doubles its value.
 date: 2026-11-21T16:38:00+05:30
-updated: 2026-12-08T18:37:00+05:30
-tags: [money, glitch, tips, guide, progress]
+updated: 2026-12-10T10:37:00+05:30
+tags: [money, glitch, tips, guide, progress, patch]
 type: guide
 sources:
+  - VICE — GTA 6 money glitch removed in update 1.003.001 | https://www.vice.com/en/article/gta-6-update-1-003-001-money-glitch/
+  - VICE — GTA 6 money glitch after patch, how to duplicate money | https://www.vice.com/en/article/gta-6-money-glitch-after-patch/
+  - games.gg — GTA 6 new money glitch after patch 1.003.001 | https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-new-money-glitch-after-patch-1-003-001/
   - Insider Gaming — GTA 6 money glitch quietly patched by Rockstar, it seems | https://insider-gaming.com/gta-6-glitch-quietly-patched-rockstar-games-seems
   - VICE — New GTA 6 money glitch lets you duplicate millions in minutes | https://www.vice.com/en/article/new-gta-6-money-glitch-lets-you-duplicate-millions-in-minutes/
   - Game Rant — The best infinite money glitch in GTA 6 (stash bag duplication) | https://gamerant.com/gta-6-unlimited-money-glitch-stash-bag-duplication-grand-theft-auto-6/
@@ -17,7 +20,17 @@ sources:
   - ComicBook.com — GTA 6 players find another infinite money glitch | https://comicbook.com/gaming/news/gta-6-players-find-another-infinite-money-glitch-and-its-the-best-one-so-far/
   - Kotaku — There's an infinite money glitch in GTA 6, but many players are refusing to use it | https://kotaku.com/gta-6-infinite-money-glitch-how-to-rockstar-games-ps5-2000758907
 ---
-**Update, 8 December: the stash-bag trick may be gone.** Insider Gaming reports the duplication glitch **seems to have been quietly patched** in the latest update, 01.003.001, though Rockstar's notes don't mention it and it isn't confirmed ([Insider Gaming](https://insider-gaming.com/gta-6-glitch-quietly-patched-rockstar-games-seems)). If it stops working for you, that's why. [The patch →](/news/gta-6-update-01-003-001-patch-notes-mission-fixes-december-8/)
+**Update, 10 December: the drop trick is dead, a new handover trick works.** VICE now reports the crouch-and-drop stash bag glitch **no longer works after update 1.003.001** (8 December): you can still drop and pick up the bag, but the loot doesn't grow ([VICE](https://www.vice.com/en/article/gta-6-update-1-003-001-money-glitch/)). Players found a replacement within a day, which VICE and games.gg wrote up on 9 December ([VICE](https://www.vice.com/en/article/gta-6-money-glitch-after-patch/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-new-money-glitch-after-patch-1-003-001/)):
+
+1. **Fill a stash bag** (marked bills, drugs or jewellery) and stand Jason and Lucia **next to the same car** or a low wall.
+2. **Hold Right on the D-pad** for the partner menu and pick **Hand Over Bag**.
+3. **Take cover at once** (R1 on PS5, RB on Xbox) against the car.
+4. **As the bag starts coming off your shoulder, pick Hand Over Bag again.** No prompt means you were too slow.
+5. **Switch character and check the bag.** games.gg's $19,380 bag became **$38,760** after one go. If nothing changed, hand it back and try the second press earlier.
+
+The timing window is a couple of seconds, so it is harder than the old trick, and the next weekly patch may close it too. Keep a spare manual save.
+
+**Earlier, 8 December: the stash-bag trick may be gone.** Insider Gaming reports the duplication glitch **seems to have been quietly patched** in the latest update, 01.003.001, though Rockstar's notes don't mention it and it isn't confirmed ([Insider Gaming](https://insider-gaming.com/gta-6-glitch-quietly-patched-rockstar-games-seems)). If it stops working for you, that's why. [The patch →](/news/gta-6-update-01-003-001-patch-notes-mission-fixes-december-8/)
 
 **Update, 2 December: a save-reload trick now copies whole bags.** A newer twist stacks on the stash bag glitch: max out a bag, put it in your personal vehicle's storage, make a **manual save and reload it**, then call the vehicle again. ComicBook.com says the storage then holds **two bags**, the boosted one and a copy at its original value; boost the copy, store it and repeat. The bag in the video reached **$327,600**. It's from one YouTube video, says it still works after the latest update, and Rockstar could close it any time ([ComicBook.com](https://comicbook.com/gaming/news/gta-6-players-find-another-infinite-money-glitch-and-its-the-best-one-so-far/)). Keep a spare save slot you don't overwrite.
 
@@ -25,7 +38,7 @@ sources:
 
 **Update, 28 November:** a much faster glitch is spreading — **stash bag duplication**. You drop a full stash bag while crouched and pick it straight back up without moving, and the bag's value goes up each time. VICE turned it into one bag worth **$277,200** and says ten bags in a van come to **about $2.7 million** ([VICE](https://www.vice.com/en/article/new-gta-6-money-glitch-lets-you-duplicate-millions-in-minutes/)). Steps first, then the older red barn loop below. Both only touch your own single-player save.
 
-## New: the stash bag duplication glitch
+## The old stash bag drop glitch (patched 8 December)
 
 1. **Fill a stash bag** with valuables — drugs, jewellery or marked bills from a robbery, heist or raid. Higher-value bags pay more per cycle.
 2. **Crouch** and stay crouched.
@@ -37,7 +50,7 @@ sources:
 
 **If it doesn't work:** you almost certainly nudged the left stick between drop and pickup. Outlets disagree on whether each pickup doubles the bag or adds its starting value again, so expect results to vary.
 
-**The catch:** your BuckMe account tops out at **$2 million** even late in the story, so VICE says bigger payouts can sit as "pending" until you spend some cash. [How the bank limit works →](/news/gta-6-buckme-bank-limit-cant-deposit-money-family-savings/) Rockstar hasn't commented. Patch 01.003.000 didn't close it, but a later one may.
+**The catch:** your BuckMe account tops out at **$2 million** even late in the story, so VICE says bigger payouts can sit as "pending" until you spend some cash. [How the bank limit works →](/news/gta-6-buckme-bank-limit-cant-deposit-money-family-savings/) Rockstar hasn't commented. Patch 01.003.000 didn't close it; update 1.003.001 on 8 December did, VICE reports. Use the handover trick above instead.
 
 ## The older red barn glitch
 
