@@ -1,14 +1,14 @@
 ---
-slot: 2026-12-10T18:36:00+05:30
-source: /news/gta-6-first-person-mode-camera-options/
+slot: 2026-12-10T22:37:00+05:30
+source: /news/gta-6-wyman-classic-cars-all-5-cars-15-scraps-locations/
 ---
-Played GTA 6 in first person? That door just closed 👀
+Got GTA 6 Ultimate? 5 classic cars are waiting for you 🚗
 
-Update 01.003.001 reportedly patched the garage glitch, the last known way in.
+Scan 15 wrecks, pay Wyman $1,500 a car, he rebuilds them.
 
-🚫 The phone trick died a week earlier
-🎮 No official first-person mode yet
+📍 Starts in Chapter 2
+⚠️ Don't start it late: a bug can block payment
 
-More: gta6info (link in bio)
+All 5: gta6info (link in bio)
 
-#GTA6 #GTAVI
+#GTA6 #ViceCity #PS5
