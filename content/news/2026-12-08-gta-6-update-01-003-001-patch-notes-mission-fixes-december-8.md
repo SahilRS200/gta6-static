@@ -2,9 +2,10 @@
 title: GTA 6 Update 01.003.001 Patch Notes — Fully Catered, Power Play and Cartel Heist Fixes (612 MB on PS5)
 description: GTA 6 update 01.003.001 is out on PS5 (612 MB) and Xbox (1.77 GB): fixes for Fully Catered, Power Play and The Cartel Heist blockers, autosave, invisible players and LOD pop-in.
 date: 2026-12-08T18:37:00+05:30
-updated: 2026-12-10T10:37:00+05:30
+updated: 2026-12-10T16:37:00+05:30
 tags: [patch, bugs, ps5, xbox, softlock]
 sources:
+  - Power Up Gaming — Rockstar quietly patched multiple popular GTA 6 glitches | https://powerupgaming.co.uk/2026/12/09/rockstar-quietly-patched-multiple-gta-6-glitches/
   - VICE — GTA 6 money glitch removed in update 1.003.001 | https://www.vice.com/en/article/gta-6-update-1-003-001-money-glitch/
   - ComicBook.com — GTA 6 fans say the new update still hasn't fixed the weather | https://comicbook.com/gaming/news/gta-6-update-december-8-weather-system-reaction/
   - RockstarINTEL — New GTA VI update released, full 1.0.3.1 patch notes revealed | https://rockstarintel.com/new-gta-vi-update-released-full-1-0-3-1-patch-notes-revealed/
@@ -36,6 +37,8 @@ In our words, from Rockstar's notes as reported by [RockstarINTEL](https://rocks
 ## The phone wall-clip trick is gone
 
 The fix for "clipping through the map when using the phone" has a side effect, Insider Gaming points out: it closes the crouch-and-phone trick that let Jason or Lucia slip through walls. Insider Gaming says that means **glitching into Mandy's House** and the trick for **getting the fastest car for free** no longer work after this update ([Insider Gaming](https://insider-gaming.com/gta-6-update-fixes-notorious-wall-clipping-glitch/)). If you relied on either, they're done; the legit ways to get fast cars are in our [fastest cars guide](/news/gta-6-fastest-cars-where-to-find-ruiner-nitrous-early/).
+
+**First-person is reportedly gone too.** Power Up Gaming reports the update also closed the garage trick players used to lock the camera in first person, leaving no known way to play in first person for now ([Power Up Gaming](https://powerupgaming.co.uk/2026/12/09/rockstar-quietly-patched-multiple-gta-6-glitches/)). [First-person guide →](/news/gta-6-first-person-mode-camera-options/)
 
 ## What isn't in the notes
 

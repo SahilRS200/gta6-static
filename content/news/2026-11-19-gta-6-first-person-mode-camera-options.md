@@ -1,11 +1,12 @@
 ---
-title: GTA 6 First-Person Mode? Not Officially — but a New Garage Glitch Works After Update 01.003.000
-description: GTA 6 has no first-person mode. Update 01.003.000 killed the old phone glitch, but a new one works: swap into a second car in your garage with the phone open and drive out.
+title: GTA 6 First-Person Mode? Not Officially — and Update 01.003.001 Reportedly Killed the Garage Glitch Too
+description: GTA 6 has no first-person mode. Update 01.003.000 killed the phone glitch, and the 8 December update 01.003.001 reportedly closed the garage trick too. No working method now.
 date: 2026-11-19T09:38:00+05:30
-updated: 2026-12-02T00:37:00+05:30
+updated: 2026-12-10T16:37:00+05:30
 tags: [guide, tips, ps5, xbox, camera, bugs, patch]
 type: guide
 sources:
+  - Power Up Gaming — Rockstar quietly patched multiple popular GTA 6 glitches | https://powerupgaming.co.uk/2026/12/09/rockstar-quietly-patched-multiple-gta-6-glitches/
   - Kotaku — Worry not GTA 6 first-person fans, people have immediately found a new glitch | https://kotaku.com/grand-theft-auto-vi-gta6-first-person-exploit-mode-bug-patch-2001002056
   - VGTimes — GTA 6 players find a new first-person glitch after Rockstar's patch | https://vgtimes.com/gaming-news/176401-gta-6-players-find-a-new-first-person-glitch-after-rockstars-patch.html
   - Dexerto — GTA 6 players demand first-person mode after Rockstar patches out glitch to access it | https://www.dexerto.com/gaming/gta-6-players-demand-first-person-mode-after-rockstar-patches-out-glitch-to-access-it-3432167/
@@ -17,9 +18,15 @@ sources:
   - Insider Gaming — GTA 6 drops first-person mode at launch | https://insider-gaming.com/gta-6-drops-first-person-mode-at-launch/
   - TweakTown — Rockstar confirms GTA 6 will skip a dedicated first-person mode at launch | https://www.tweaktown.com/news/113322/rockstar-confirms-gta-6-will-skip-a-dedicated-first-person-mode-at-launch/index.html
 ---
-If you've just started GTA 6 and are hunting the menus for the first-person toggle GTA 5 had on PS4 and PS5: **there isn't one.** GTA 6 launched without a full first-person mode. Update 01.003.000 killed the first glitch players used, but **a new one already works** (below). **No story spoilers below.**
+If you've just started GTA 6 and are hunting the menus for the first-person toggle GTA 5 had on PS4 and PS5: **there isn't one.** GTA 6 launched without a full first-person mode. Update 01.003.000 killed the first glitch players used, and **update 01.003.001 (8 December) reportedly closed the garage glitch that replaced it**. **No story spoilers below.**
 
-## New, 1 December: the garage glitch
+## Update, 10 December: the garage glitch is reportedly patched
+
+- **Reported fixed:** Power Up Gaming reports that the 8 December update **reportedly patched the garage first-person trick**, "seemingly leaving players without a way to use first-person, at least for now" ([Power Up Gaming](https://powerupgaming.co.uk/2026/12/09/rockstar-quietly-patched-multiple-gta-6-glitches/)).
+- **Other phone tricks went with it:** the same update fixed "the in-game phone exploit being used to clip", which players used to get into garages early, Power Up Gaming says. The stash-bag money glitch was also closed ([new money method →](/news/gta-6-money-glitch-red-barn-unlimited-cash/)).
+- **No new method yet:** we haven't seen an outlet report a working first-person trick on 01.003.001. We'll update this guide if one turns up. [Everything in the patch →](/news/gta-6-update-01-003-001-patch-notes-mission-fixes-december-8/)
+
+## 1 December: the garage glitch (before 01.003.001)
 
 Within a day of the patch, players found another way to lock the camera in first person, as [Kotaku](https://kotaku.com/grand-theft-auto-vi-gta6-first-person-exploit-mode-bug-patch-2001002056) and [VGTimes](https://vgtimes.com/gaming-news/176401-gta-6-players-find-a-new-first-person-glitch-after-rockstars-patch.html) report, crediting steps shared by the GTA 6 Updates account on X:
 
@@ -33,7 +40,7 @@ Within a day of the patch, players found another way to lock the camera in first
 
 GTA 6 update **01.003.000**, out on 30 November, fixes "an issue that resulted in the player being stuck in a first-person view after using the in-game phone", which is the trick below ([Dexerto](https://www.dexerto.com/gaming/gta-6-players-demand-first-person-mode-after-rockstar-patches-out-glitch-to-access-it-3432167/), [GamingBible](https://www.gamingbible.com/news/gta-6-patch-notes-update-930087001-framerate-autosave-017690-20261130)).
 
-- **Updated your game?** The old phone-only steps below won't lock the camera any more; use the garage method above. The update is mandatory to play, so there's no way to keep the old version.
+- **Updated your game?** The old phone-only steps below won't lock the camera any more, and the garage method above is reportedly gone too since 01.003.001. The update is mandatory to play, so there's no way to keep the old version.
 - **Players aren't happy.** Dexerto reports Reddit threads calling it "no fun allowed" and asking Rockstar for a proper first-person toggle in the menu instead.
 - **Rockstar hasn't announced a first-person mode.** The patch note is its only word on it. [Everything in the patch →](/news/gta-6-update-01-003-000-patch-notes-weather-softlock-fix/)
 
