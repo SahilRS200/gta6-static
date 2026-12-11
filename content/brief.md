@@ -1,17 +1,17 @@
 ---
-updated: 2026-12-11T08:36:00+05:30
-headline: GTA 6 wins 4 Game Awards, including Best Performance for Lucia — Game of the Year still unconfirmed
-search: [Game Awards, Lucia, justice, tower egg]
+updated: 2026-12-11T10:37:00+05:30
+headline: GTA 6 is Game of the Year — 8 wins at The Game Awards, including Best Performance for Lucia
+search: [Game Awards, Lucia, justice, wyman]
 ---
 ## 🔥 Hot in India
 
-- **GTA 6 wins 4 Game Awards this morning.** Manni L. Perez won Best Performance as Lucia, and GTA 6 took Narrative, Score and Music, and Audio Design. It lost Art Direction to Zelda; the Game of the Year result isn't confirmed yet. [All results →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
-- **Justice's award-winning score is out today.** The 30-track Original Score lands on streaming on 11 December, hours after its Best Score and Music win. [The music →](/news/gta-6-soundtrack-album-34-songs-justice-score-december-11/)
-- **Wyman's classic cars, for ₹7,499 Ultimate owners.** Scan 15 scraps with WAiNK, pay $1,500 a car and he rebuilds five classics. [All locations →](/news/gta-6-wyman-classic-cars-all-5-cars-15-scraps-locations/)
+- **GTA 6 wins Game of the Year, and 8 awards in all.** The final award of this morning's show (IST) went to GTA 6, which also won Game Direction, Narrative, Action/Adventure and the fan-voted Players' Voice. It lost only Art Direction, to Zelda. [Every win →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
+- **Justice's award-winning score is due today.** The 30-track Original Score comes to streaming on 11 December, hours after its Best Score and Music win. [The music →](/news/gta-6-soundtrack-album-34-songs-justice-score-december-11/)
 
 ## ✅ Try this today
 
-- **The literal Easter egg.** Climb the Bluegrass Antenna Mast north of Hamlet, throw one egg at the road and a secret cutscene plays. A parachute waits up top. [Where and how →](/news/gta-6-easter-eggs-fast-furious-car-tower-egg-cutscene/)
+- **Wyman's classic cars, for ₹7,499 Ultimate owners.** Scan 15 scraps with WAiNK, pay $1,500 a car and he rebuilds five classics. [All locations →](/news/gta-6-wyman-classic-cars-all-5-cars-15-scraps-locations/)
+- **The literal Easter egg.** Climb the Bluegrass Antenna Mast north of Hamlet and throw one egg at the road for a secret cutscene. [Where and how →](/news/gta-6-easter-eggs-fast-furious-car-tower-egg-cutscene/)
 
 ## 🛠️ Fix of the day
 

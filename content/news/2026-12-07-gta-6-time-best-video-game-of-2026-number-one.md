@@ -42,7 +42,7 @@ sources:
 
 ## Next up: The Game Awards
 
-GTA 6 is up for **eight awards**, including Game of the Year, at The Game Awards. The show starts at **6:00 AM IST on 11 December**; fan voting, including Players' Voice, closed at 7:30 AM IST on 10 December. [Nominations, times and how to vote →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
+The Game Awards agreed: GTA 6 won **Game of the Year** and 8 awards in all on 11 December (IST). [Every GTA 6 win →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
 
 It adds to a long run of praise: GTA 6 sits at 99 on Metacritic. [The reviews →](/news/gta-6-reviews-metacritic-99/)
 
