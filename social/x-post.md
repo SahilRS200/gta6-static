@@ -1,15 +1,13 @@
 ---
-slot: 2026-12-11T12:36:00+05:30
-source: /news/gta-6-game-awards-2026-eight-nominations-goty-ist/
+slot: 2026-12-11T18:36:00+05:30
+source: /news/gta-6-leviathan-sea-monster-skeleton-bobcat-key-location/
 ---
-GTA 6 is officially Game of the Year 🏆
+GTA 6 hides a giant sea monster skeleton on the seabed 🦴
 
-8 wins at The Game Awards, including Best Performance for Lucia and the fan-voted Players' Voice.
+Dive west of Bobcat Key with scuba gear, in daylight. Bring a speargun: sharks.
 
-It lost just one category: Art Direction, to Zelda.
+It counts toward 100%.
 
-Did it deserve the sweep? 👇
+Full guide: gta6info (link in bio)
 
-Full results: gta6info (link in bio)
-
-#GTA6 #GOTY
+#GTA6 #ViceCity
