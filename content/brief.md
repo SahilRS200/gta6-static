@@ -1,12 +1,12 @@
 ---
-updated: 2026-12-11T10:37:00+05:30
-headline: GTA 6 is Game of the Year — 8 wins at The Game Awards, including Best Performance for Lucia
-search: [Game Awards, Lucia, justice, wyman]
+updated: 2026-12-11T12:36:00+05:30
+headline: Justice's GTA 6 score is out now — 51 tracks and 3 hours of music, with The Weeknd, hours after its Game Awards win
+search: [justice, Game Awards, wyman, weather]
 ---
 ## 🔥 Hot in India
 
-- **GTA 6 wins Game of the Year, and 8 awards in all.** The final award of this morning's show (IST) went to GTA 6, which also won Game Direction, Narrative, Action/Adventure and the fan-voted Players' Voice. It lost only Art Direction, to Zelda. [Every win →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
-- **Justice's award-winning score is due today.** The 30-track Original Score comes to streaming on 11 December, hours after its Best Score and Music win. [The music →](/news/gta-6-soundtrack-album-34-songs-justice-score-december-11/)
+- **Justice's GTA 6 score is streaming now.** The digital album runs about three hours over 51 tracks, including The Weeknd's "My Only Vice" and Djo's "The Night's Coming". [The music →](/news/gta-6-soundtrack-album-34-songs-justice-score-december-11/)
+- **GTA 6 is Game of the Year, with 8 awards.** It won GOTY, Game Direction, Narrative, Best Performance for Lucia and the fan-voted Players' Voice this morning (IST). It lost only Art Direction, to Zelda. [Every win →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
 
 ## ✅ Try this today
 

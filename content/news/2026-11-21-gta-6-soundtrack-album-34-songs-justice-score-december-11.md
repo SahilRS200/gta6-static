@@ -1,8 +1,8 @@
 ---
-title: GTA 6 Soundtrack Is the First Game Album to Hit No. 1 on the Billboard 200 — 165,000 Units in Week One
-description: Grand Theft Auto VI: The Album debuts at No. 1 on the Billboard 200 with 165,000 units, a first for a game soundtrack. The Deluxe Edition has 57 songs; Justice's score lands 11 December.
+title: GTA 6 Soundtrack Is the First Game Album to Hit No. 1 on the Billboard 200; Justice's 51-Track Score Out Now
+description: GTA 6's album was the first game soundtrack to top the Billboard 200 (165,000 units). Justice's score is out now: 51 tracks, about 3 hours, with The Weeknd and Djo.
 date: 2026-11-21T10:37:00+05:30
-updated: 2026-12-11T10:37:00+05:30
+updated: 2026-12-11T12:36:00+05:30
 tags: [radio, music, rockstar, records]
 sources:
   - Complex — Grand Theft Auto VI makes history as first video game soundtrack to top Billboard 200 | https://www.complex.com/music/a/markelibert/gta-6-album-billboard-200-number-one-debut
@@ -15,6 +15,9 @@ sources:
   - TheGamer — Every winner at The Game Awards 2026 | https://www.thegamer.com/every-winner-at-the-game-awards-2026/
   - Beebom — The Game Awards 2026 winners list | https://beebom.com/the-game-awards-2026-winners-list/
   - VGC — GTA 6 wins Game of the Year and 7 more awards | https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/
+  - Consequence — Justice release Grand Theft Auto VI Original Score album with The Weeknd and Djo | https://consequence.net/2026/12/justice-grand-theft-auto-6-score-release/
+  - Hypebeast — Justice's Grand Theft Auto VI: Original Score arrives in full | https://hypebeast.com/2026/12/justice-grand-theft-auto-vi-original-score-album-stream-djo-the-weekend-new-collaboration
+  - Rockstar Games — The Music of Grand Theft Auto VI | https://www.rockstargames.com/VI/music
   - Final Weapon — The Game Awards 2026 to feature a Music of Grand Theft Auto VI performance | https://finalweapon.net/2026/12/04/the-game-awards-2026-grand-theft-auto-vi-performance/
 ---
 **Loved a song on the radio while driving through Vice City? You can now play it outside the game.** *Grand Theft Auto VI: The Album* is out on streaming services with **34 original songs**, and an original score by the French duo Justice follows on **11 December 2026** ([Noisy Pixel](https://noisypixel.net/grand-theft-auto-vi-album-34-songs-justice-score-december-11/)).
@@ -22,7 +25,7 @@ sources:
 ## New: Best Score and Music at The Game Awards
 
 - **GTA 6 won Best Score and Music** at The Game Awards 2026 on the morning of 11 December (IST), one of its 8 wins of the night, along with Best Audio Design and Game of the Year ([TheGamer](https://www.thegamer.com/every-winner-at-the-game-awards-2026/), [Beebom](https://beebom.com/the-game-awards-2026-winners-list/), [VGC](https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/)). [All GTA 6 results →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
-- **Justice's 30-track score is due on streaming the same day,** 11 December ([Complex](https://www.complex.com/music/a/dimassanfiorenzo/grand-theft-auto-vi-album-tracklist-features)).
+- **Justice's score is out now (11 December).** The digital album runs about three hours across 51 tracks, with "My Only Vice" featuring The Weeknd, "The Night's Coming" featuring Djo and "Starting From Zero" with Michael McDonald ([Consequence](https://consequence.net/2026/12/justice-grand-theft-auto-6-score-release/), [Hypebeast](https://hypebeast.com/2026/12/justice-grand-theft-auto-vi-original-score-album-stream-djo-the-weekend-new-collaboration)).
 
 ## No. 1 on the Billboard 200, a first for a game
 
@@ -47,7 +50,7 @@ sources:
 
 ## The Justice score
 
-Justice's score for the game comes out separately on **11 December 2026** on streaming services, with **30 tracks** plus digital bonus material ([Complex](https://www.complex.com/music/a/dimassanfiorenzo/grand-theft-auto-vi-album-tracklist-features)). In India that's the same day as The Game Awards, where GTA 6 won Game of the Year and Best Score and Music; the show also had a one-night live "Music of Grand Theft Auto VI" performance ([Final Weapon](https://finalweapon.net/2026/12/04/the-game-awards-2026-grand-theft-auto-vi-performance/)). [What to know →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
+*Grand Theft Auto VI: Original Score* by Justice **came out on 11 December 2026** on streaming services, from Ed Banger Records and Because Music. Rockstar lists **30 tracks** plus digital bonus tracks ([Rockstar Games](https://www.rockstargames.com/VI/music)); the streaming tracklist runs to **51 tracks, about three hours** ([Consequence](https://consequence.net/2026/12/justice-grand-theft-auto-6-score-release/)). Guests include The Weeknd ("My Only Vice"), Djo ("The Night's Coming"), Boys Noize and Gesaffelstein, and the theme "Flower In A Hurricane" is on it too ([Consequence](https://consequence.net/2026/12/justice-grand-theft-auto-6-score-release/)). In India that's the same day as The Game Awards, where GTA 6 won Game of the Year and Best Score and Music; the show also had a one-night live "Music of Grand Theft Auto VI" performance ([Final Weapon](https://finalweapon.net/2026/12/04/the-game-awards-2026-grand-theft-auto-vi-performance/)). [What to know →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
 
 ## That Sidhu Moosewala clip
 
