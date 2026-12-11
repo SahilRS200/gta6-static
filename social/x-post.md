@@ -1,13 +1,13 @@
 ---
-slot: 2026-12-11T18:36:00+05:30
-source: /news/gta-6-leviathan-sea-monster-skeleton-bobcat-key-location/
+slot: 2026-12-11T22:36:00+05:30
+source: /news/gta-6-npcs-too-aggressive-rockstar-rob-nelson-explains/
 ---
-GTA 6 hides a giant sea monster skeleton on the seabed 🦴
+Bumped a car in GTA 6 and got rammed back? That's on purpose 😤
 
-Dive west of Bobcat Key with scuba gear, in daylight. Bring a speargun: sharks.
+Rockstar's Rob Nelson: angry locals are a joke about how fast people snap today.
 
-It counts toward 100%.
+Tip: holster your gun in crowds 🔫
 
-Full guide: gta6info (link in bio)
+Full story: gta6info (link in bio)
 
-#GTA6 #ViceCity
+#GTA6 #GTAVI
