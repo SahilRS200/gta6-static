@@ -1,12 +1,12 @@
 ---
-updated: 2026-12-11T12:36:00+05:30
-headline: Justice's GTA 6 score is out now — 51 tracks and 3 hours of music, with The Weeknd, hours after its Game Awards win
-search: [justice, Game Awards, wyman, weather]
+updated: 2026-12-11T14:36:00+05:30
+headline: GTA 6 is Game of the Year with 8 wins, and Rockstar's boss says players still want single-player games
+search: [Game Awards, justice, wyman, weather]
 ---
 ## 🔥 Hot in India
 
-- **Justice's GTA 6 score is streaming now.** The digital album runs about three hours over 51 tracks, including The Weeknd's "My Only Vice" and Djo's "The Night's Coming". [The music →](/news/gta-6-soundtrack-album-34-songs-justice-score-december-11/)
-- **GTA 6 is Game of the Year, with 8 awards.** It won GOTY, Game Direction, Narrative, Best Performance for Lucia and the fan-voted Players' Voice this morning (IST). It lost only Art Direction, to Zelda. [Every win →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
+- **GTA 6's Game of the Year speech.** Rockstar's Rob Nelson took the top prize this morning (IST) and said players still want "single-player experiences of all shapes and sizes". It was one of 8 GTA 6 wins. [Every win →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
+- **Justice's GTA 6 score is streaming now.** About three hours over 51 tracks, including The Weeknd's "My Only Vice". [The music →](/news/gta-6-soundtrack-album-34-songs-justice-score-december-11/)
 
 ## ✅ Try this today
 

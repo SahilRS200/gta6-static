@@ -1,8 +1,8 @@
 ---
 title: GTA 6 Wins Game of the Year at The Game Awards 2026 — 8 Awards, Including Best Performance for Lucia
-description: GTA 6 won Game of the Year at The Game Awards 2026 (11 Dec IST) and 8 awards in all, including Players' Voice and Best Performance for Lucia. It lost only Art Direction, to Zelda.
+description: GTA 6 won Game of the Year at The Game Awards 2026 (11 Dec IST) and 8 awards in all, including Best Performance for Lucia. Rob Nelson's speech backed single-player games.
 date: 2026-11-20T14:38:00+05:30
-updated: 2026-12-11T10:36:00+05:30
+updated: 2026-12-11T14:36:00+05:30
 tags: [game-awards, goty, reviews, rockstar, records, music]
 type: news
 sources:
@@ -24,6 +24,8 @@ sources:
   - Game Informer — Every winner at The Game Awards 2026 | https://gameinformer.com/the-game-awards-2026/2026/12/10/every-winner-at-the-game-awards-2026
   - Discussing Film — The Game Awards 2026 full winners list | https://discussingfilm.net/2026/12/10/the-game-awards-2026-winners-list/
   - GamesRadar+ — GTA 6 could beat Clair Obscur's record-breaking Game Awards haul | https://www.gamesradar.com/games/grand-theft-auto/gta-6-could-beat-clair-obscur-expedition-33s-record-breaking-game-awards-haul-but-i-wouldnt-bet-on-it/
+  - GamesRadar+ — GTA 6 boss says players still want single-player experiences of all shapes and sizes | https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-says-players-still-want-single-player-experiences-of-all-shapes-and-sizes-as-rockstar-steamrolls-the-game-awards-and-bags-goty/
+  - RockstarINTEL — GTA VI wins Game of the Year at The Game Awards | https://rockstarintel.com/gta-vi-wins-game-of-the-year-at-the-game-awards/
   - Kotaku — The Game Awards 2026 live updates | https://kotaku.com/the-game-awards-2026-live-updates-all-of-the-winners-big-game-reveals-and-surprises-2001007148
 ---
 ## Results: GTA 6 is Game of the Year, with 8 awards (10:36 AM IST, 11 December)
@@ -40,6 +42,10 @@ sources:
 - **Players' Voice**, the one award decided only by fans ([Game Rant](https://gamerant.com/game-awards-2026-winners-list/)).
 - **Lost: Best Art Direction** to *The Legend of Zelda: Ocarina of Time*, which Kotaku called an upset ([Kotaku](https://kotaku.com/the-game-awards-2026-live-updates-all-of-the-winners-big-game-reveals-and-surprises-2001007148), [Discussing Film](https://discussingfilm.net/2026/12/10/the-game-awards-2026-winners-list/)).
 - **Other winners:** IShowSpeed (Content Creator of the Year), *The Witcher 3* (Best Ongoing Game), *Phantom Blade Zero* (Best Action), *Pokémon Pokopia* (Best Family and Sim/Strategy) and *Mina the Hollower* (Best Independent Game) ([TheGamer](https://www.thegamer.com/every-winner-at-the-game-awards-2026/)).
+
+## What Rockstar said on stage
+
+**Rob Nelson**, the Rockstar studio head who accepted the final award of the night, thanked fans and argued that players still want **"single-player experiences of all shapes and sizes"**, the kind of story-led game GTA 6 is ([GamesRadar+](https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-says-players-still-want-single-player-experiences-of-all-shapes-and-sizes-as-rockstar-steamrolls-the-game-awards-and-bags-goty/), [RockstarINTEL](https://rockstarintel.com/gta-vi-wins-game-of-the-year-at-the-game-awards/)). It's his third time in the news this week: he also said GTA 6 [had no unlimited budget](/news/gta-6-rob-nelson-no-unlimited-budget-christopher-nolan/) and explained [why NPCs feel so aggressive](/news/gta-6-npcs-too-aggressive-rockstar-rob-nelson-explains/). GTA Online is still months away, [reportedly summer 2027 or later](/news/gta-6-online-summer-2027-or-later-kotaku-sources/).
 
 Not quite a record night: last year *Clair Obscur: Expedition 33* won 9, the most in the show's history ([GamesRadar+](https://www.gamesradar.com/games/grand-theft-auto/gta-6-could-beat-clair-obscur-expedition-33s-record-breaking-game-awards-haul-but-i-wouldnt-bet-on-it/)).
 
