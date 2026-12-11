@@ -27,4 +27,6 @@ Players have used it to recreate the game's poster look, dress Jason as Red Dead
 - **Want the RDR2 look?** Arthur Morgan's cowboy hat is a $35 buy at a Port Gellhorn yard sale. [Where to find it →](/news/gta-6-arthur-morgan-hat-rdr2-easter-egg-port-gellhorn-yard-sale/)
 - **Be careful with look-alike sites:** GTA Fits only shows outfits. Any site asking for your PSN or Xbox login, or selling "GTA 6 clothes" or money for real cash, is a scam.
 
+Related: [the women-only r/GirlsGTA subreddit trading Lucia outfits](/news/gta-6-r-girlsgta-women-only-subreddit-lucia-outfits-viral/).
+
 More for Indian players on the [India hub](/gta-6-india/).
