@@ -1,17 +1,17 @@
 ---
-updated: 2026-12-11T04:37:00+05:30
-headline: GTA 6 goes for Game of the Year at 6 AM IST today — 8 nominations, the most of any game
+updated: 2026-12-11T06:36:00+05:30
+headline: The Game Awards are live — GTA 6 has lost Art Direction to Zelda, with Game of the Year still to come
 search: [Game Awards, justice, tower egg, wyman]
 ---
 ## 🔥 Hot in India
 
-- **The Game Awards: GTA 6's big morning.** Eight nominations, Game of the Year included, plus a live Music of GTA VI set. Free on YouTube, Twitch and TikTok from 6 AM IST today. [Times and nominations →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
+- **The Game Awards are on now, and GTA 6 has no win yet.** Zelda took Best Art Direction; Game of the Year and seven more GTA 6 categories are still to come. Watch free on YouTube. [Live results →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
 - **Justice's GTA 6 score album is out today.** The 30-track Original Score lands on streaming services on 11 December, after The Album's Billboard No. 1. [The music →](/news/gta-6-soundtrack-album-34-songs-justice-score-december-11/)
 - **Wyman's classic cars, for ₹7,499 Ultimate owners.** Scan 15 scraps with WAiNK, pay $1,500 a car and he rebuilds five classics. [All locations →](/news/gta-6-wyman-classic-cars-all-5-cars-15-scraps-locations/)
 
 ## ✅ Try this today
 
-- **The literal Easter egg, now pinned down.** Climb the Bluegrass Antenna Mast north of Hamlet, throw one egg at the road and a secret cutscene plays. A parachute waits up top. [Where and how →](/news/gta-6-easter-eggs-fast-furious-car-tower-egg-cutscene/)
+- **The literal Easter egg.** Climb the Bluegrass Antenna Mast north of Hamlet, throw one egg at the road and a secret cutscene plays. A parachute waits up top. [Where and how →](/news/gta-6-easter-eggs-fast-furious-car-tower-egg-cutscene/)
 
 ## 🌍 Around the world
 
