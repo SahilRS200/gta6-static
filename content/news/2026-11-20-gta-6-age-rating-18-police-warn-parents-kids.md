@@ -21,4 +21,4 @@ Is GTA 6 okay for kids? **No: it's rated 18+**, and police in the UK are telling
 
 The warning came from the UK, but the advice travels. GTA 6 set a [streaming record](/news/gta-6-streaming-record-twitch-5-million-viewers/), and India's biggest creators streamed it for hours ([our story](/news/gta-6-india-gaming-cafes-booked-carryminati-mythpat-views/)). If younger kids at home watch those streams, the same 18+ content is on screen. As the police advise, check what's in the game before deciding.
 
-Related: [GTA 6 in India](/gta-6-india/) · [GTA 6 player reactions](/news/gta-6-player-reactions-critics-99-fans-split-30fps/)
+Related: [GTA 6 in India](/gta-6-india/) · [GTA 6 banned in Iraq](/news/gta-6-banned-in-iraq-sellers-fined-egypt-jordan/) · [GTA 6 player reactions](/news/gta-6-player-reactions-critics-99-fans-split-30fps/)
