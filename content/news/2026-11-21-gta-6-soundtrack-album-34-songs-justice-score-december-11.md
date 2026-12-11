@@ -2,7 +2,7 @@
 title: GTA 6 Soundtrack Is the First Game Album to Hit No. 1 on the Billboard 200 — 165,000 Units in Week One
 description: Grand Theft Auto VI: The Album debuts at No. 1 on the Billboard 200 with 165,000 units, a first for a game soundtrack. The Deluxe Edition has 57 songs; Justice's score lands 11 December.
 date: 2026-11-21T10:37:00+05:30
-updated: 2026-12-05T04:37:00+05:30
+updated: 2026-12-11T08:36:00+05:30
 tags: [radio, music, rockstar, records]
 sources:
   - Complex — Grand Theft Auto VI makes history as first video game soundtrack to top Billboard 200 | https://www.complex.com/music/a/markelibert/gta-6-album-billboard-200-number-one-debut
@@ -12,11 +12,18 @@ sources:
   - Noisy Pixel — The Album Deluxe Edition now streaming with 23 bonus tracks | https://noisypixel.net/grand-theft-auto-vi-album-deluxe-edition-23-bonus-tracks-streaming/
   - XboxAchievements — GTA VI: The Album Deluxe Edition out now with 23 bonus tracks | https://www.xboxachievements.com/news/gta-6-the-album-deluxe-edition-out-now-23-bonus-tracks/
   - GTA BOOM — Rockstar drops a GTA 6 Deluxe album with 23 new tracks | https://www.gtaboom.com/rockstar-just-dropped-a-gta-6-deluxe-album-with-23-new-tracks-e16c
+  - TheGamer — Every winner at The Game Awards 2026 | https://www.thegamer.com/every-winner-at-the-game-awards-2026/
+  - Beebom — The Game Awards 2026 winners list | https://beebom.com/the-game-awards-2026-winners-list/
   - Final Weapon — The Game Awards 2026 to feature a Music of Grand Theft Auto VI performance | https://finalweapon.net/2026/12/04/the-game-awards-2026-grand-theft-auto-vi-performance/
 ---
 **Loved a song on the radio while driving through Vice City? You can now play it outside the game.** *Grand Theft Auto VI: The Album* is out on streaming services with **34 original songs**, and an original score by the French duo Justice follows on **11 December 2026** ([Noisy Pixel](https://noisypixel.net/grand-theft-auto-vi-album-34-songs-justice-score-december-11/)).
 
-## New: No. 1 on the Billboard 200, a first for a game
+## New: Best Score and Music at The Game Awards
+
+- **GTA 6 won Best Score and Music** at The Game Awards 2026 on the morning of 11 December (IST), one of its four wins of the night, along with Best Audio Design ([TheGamer](https://www.thegamer.com/every-winner-at-the-game-awards-2026/), [Beebom](https://beebom.com/the-game-awards-2026-winners-list/)). [All GTA 6 results →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
+- **Justice's 30-track score is due on streaming the same day,** 11 December ([Complex](https://www.complex.com/music/a/dimassanfiorenzo/grand-theft-auto-vi-album-tracklist-features)).
+
+## No. 1 on the Billboard 200, a first for a game
 
 - **The first video game soundtrack ever to top the Billboard 200.** *Grand Theft Auto VI: The Album* debuts at No. 1 on the chart dated 5 December, with **165,000 equivalent album units** in the US in the week ending 26 November, per Luminate ([Billboard](https://www.billboard.com/music/chart-beat/gta-6-album-first-game-soundtrack-number-one-billboard-200-1236390682/), [Complex](https://www.complex.com/music/a/markelibert/gta-6-album-billboard-200-number-one-debut)).
 - **The old best was No. 26.** No game soundtrack had even reached the top 20 before; *BTS World* held the record at No. 26 ([Complex](https://www.complex.com/music/a/markelibert/gta-6-album-billboard-200-number-one-debut)).

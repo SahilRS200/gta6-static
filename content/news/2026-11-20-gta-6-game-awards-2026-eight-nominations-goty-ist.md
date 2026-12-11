@@ -1,8 +1,8 @@
 ---
-title: GTA 6 at The Game Awards 2026 — 8 Nominations and a Live 'Music of GTA VI' Show, 11 December from 6 AM IST
-description: GTA 6 has eight Game Awards 2026 nominations, including Game of the Year. The show is live from 6 AM IST on 11 December: it lost Art Direction to Zelda, with Game of the Year still to come.
+title: GTA 6 Wins 4 Game Awards 2026 — Lucia's Best Performance, Narrative, Score and Audio; GOTY Result Next
+description: GTA 6 won 4 Game Awards on 11 December (IST): Best Performance for Manni L. Perez as Lucia, Best Narrative, Score and Music, and Audio Design. It lost Art Direction to Zelda.
 date: 2026-11-20T14:38:00+05:30
-updated: 2026-12-11T06:36:00+05:30
+updated: 2026-12-11T08:36:00+05:30
 tags: [game-awards, reviews, rockstar, records, music]
 type: news
 sources:
@@ -19,18 +19,22 @@ sources:
   - Beebom — Justice to perform GTA 6 soundtrack live at The Game Awards 2026 | https://beebom.com/justice-to-perform-gta-6-soundtrack-live-at-the-game-awards-2026/
   - Beebom — The Game Awards 2026 winners list (updating live) | https://beebom.com/the-game-awards-2026-winners-list/
   - Game Rant — Game Awards 2026 full winners list | https://gamerant.com/game-awards-2026-winners-list/
+  - TheGamer — Every winner at The Game Awards 2026 | https://www.thegamer.com/every-winner-at-the-game-awards-2026/
   - Kotaku — The Game Awards 2026 live updates | https://kotaku.com/the-game-awards-2026-live-updates-all-of-the-winners-big-game-reveals-and-surprises-2001007148
 ---
-## Live now: first results (6:36 AM IST, 11 December)
+## Results: GTA 6 wins 4 awards (8:36 AM IST, 11 December)
 
-The show is on. Results so far, from the live winners lists:
+The live winners lists from TheGamer and Beebom now show **four wins for GTA 6** ([TheGamer](https://www.thegamer.com/every-winner-at-the-game-awards-2026/), [Beebom](https://beebom.com/the-game-awards-2026-winners-list/)):
 
-- **GTA 6 lost Best Art Direction** to *The Legend of Zelda: Ocarina of Time* ([Game Rant](https://gamerant.com/game-awards-2026-winners-list/), [Beebom](https://beebom.com/the-game-awards-2026-winners-list/)). That was the one category Beebom's predictions did not give GTA 6.
-- **No GTA 6 win yet.** Kotaku's live blog counted GTA 6 at zero wins early in the night ([Kotaku](https://kotaku.com/the-game-awards-2026-live-updates-all-of-the-winners-big-game-reveals-and-surprises-2001007148)).
-- **Still to come:** Game of the Year, Players' Voice, Game Direction, Narrative, Score and Music, Audio Design, Action/Adventure and Lucia's Best Performance nod. Game of the Year is traditionally the last award of the night.
-- **Other winners so far:** IShowSpeed (Content Creator of the Year), *The Witcher 3* (Best Ongoing Game), *Marvel's Wolverine* (Innovation in Accessibility) and *Star Wars Galactic Racer* (Best Sports/Racing) ([Game Rant](https://gamerant.com/game-awards-2026-winners-list/)).
+- **Best Performance: Manni L. Perez as Lucia.** GTA 6's first win of the night. Kotaku says her speech praised human artistry and criticised AI ([Kotaku](https://kotaku.com/the-game-awards-2026-live-updates-all-of-the-winners-big-game-reveals-and-surprises-2001007148)).
+- **Best Narrative.**
+- **Best Score and Music**, on the same day Justice's score album comes out. [The music →](/news/gta-6-soundtrack-album-34-songs-justice-score-december-11/)
+- **Best Audio Design.**
+- **Lost: Best Art Direction** to *The Legend of Zelda: Ocarina of Time*, which Kotaku called an upset ([Kotaku](https://kotaku.com/the-game-awards-2026-live-updates-all-of-the-winners-big-game-reveals-and-surprises-2001007148)).
+- **Not confirmed yet: Game of the Year, Game Direction and Action/Adventure.** At the time of writing, the live lists we checked had not marked a winner, and some pages disagree, so we are not reporting a GOTY result until it is clear. Game of the Year is traditionally the last award of the night.
+- **Other winners:** IShowSpeed (Content Creator of the Year), *The Witcher 3* (Best Ongoing Game), *Phantom Blade Zero* (Best Action), *Pokémon Pokopia* (Best Family and Sim/Strategy) and *Mina the Hollower* (Best Independent Game) ([TheGamer](https://www.thegamer.com/every-winner-at-the-game-awards-2026/)).
 
-We will update this post as the GTA 6 categories are announced.
+We will update this post when Game of the Year is confirmed.
 
 GTA 6 has been out for a day and it is already up for **eight awards at The Game Awards 2026**, including **Game of the Year**. The nominations were announced on 17 November, two days before launch ([VGC](https://www.videogameschronicle.com/news/gta-6-is-the-most-nominated-game-at-the-game-awards-2026/), [CBC](https://www.cbc.ca/news/entertainment/game-of-the-year-9.7425430)).
 
