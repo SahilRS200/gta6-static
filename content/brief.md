@@ -1,11 +1,11 @@
 ---
-updated: 2026-12-11T16:37:00+05:30
+updated: 2026-12-12T00:36:00+05:30
 headline: GTA 6 is Game of the Year with 8 wins, and Rockstar's boss says players still want single-player games
 search: [Game Awards, justice, iraq, wyman]
 ---
 ## 🔥 Hot in India
 
-- **GTA 6's Game of the Year speech.** Rockstar's Rob Nelson took the top prize this morning (IST) and said players still want "single-player experiences of all shapes and sizes". It was one of 8 GTA 6 wins. [Every win →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
+- **GTA 6's Game of the Year speech.** Rockstar's Rob Nelson took the top prize on 11 Dec (IST) and said players still want "single-player experiences of all shapes and sizes". It was one of 8 GTA 6 wins. [Every win →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
 - **Justice's GTA 6 score is streaming now.** About three hours over 51 tracks, including The Weeknd's "My Only Vice". [The music →](/news/gta-6-soundtrack-album-34-songs-justice-score-december-11/)
 
 ## 🌍 Around the world
