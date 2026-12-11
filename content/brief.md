@@ -1,12 +1,12 @@
 ---
-updated: 2026-12-12T02:36:00+05:30
-headline: Lucia effect — women-only r/GirlsGTA hits 453,000 members as a post about it passes 1.6M views
-search: [lucia, Game Awards, justice, iraq]
+updated: 2026-12-12T04:36:00+05:30
+headline: One 7/10 review knocks GTA 6 off 99 — it's now 98 on Metacritic's PS5 page, leaving Zelda alone on top
+search: [metacritic, lucia, Game Awards, iraq]
 ---
 ## 🔥 Hot in India
 
+- **GTA 6 slips to 98 on Metacritic (PS5).** The Jimquisition's 70 on 10 December broke the tie with Ocarina of Time; Xbox still shows 99. [The scores →](/news/gta-6-reviews-metacritic-99/)
 - **A women-only GTA subreddit is booming thanks to Lucia.** r/GirlsGTA now has over 453,000 members trading Lucia outfits and shopping spots. [What to know →](/news/gta-6-r-girlsgta-women-only-subreddit-lucia-outfits-viral/)
-- **Justice's GTA 6 score is streaming now.** About three hours over 51 tracks, including The Weeknd's "My Only Vice". [The music →](/news/gta-6-soundtrack-album-34-songs-justice-score-december-11/)
 
 ## ✅ Try this today
 
