@@ -24,6 +24,7 @@ GTA 6 hides a nod to **Pennywise**, the clown from Stephen King's *IT*, in a hot
 
 ## More secrets like this
 
+- [Silent Hill fog scare and safe code at the Marbelle Hotel](/news/gta-6-silent-hill-easter-egg-marbelle-hotel-safe-code-955214/)
 - [Michael and Jimmy De Santa's names on a Vice City movie poster](/news/gta-6-michael-jimmy-de-santa-easter-egg-righteous-slaughter-poster/)
 - [Dexter's apartment, kill kit and boat at Trinity Apartments](/news/gta-6-dexter-easter-egg-trinity-apartments-slice-of-life-boat/)
 - [Vice City portal and Tommy Vercetti's shirt](/news/gta-6-vice-city-portal-tommy-vercetti-shirt-easter-egg/)
