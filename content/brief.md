@@ -1,18 +1,17 @@
 ---
-updated: 2026-12-12T08:37:00+05:30
-headline: The Game Awards opened with GTA 6 final-chapter footage and no warning — mid-story? Skip the opening
-search: [spoilers, PS5 download, metacritic, lucia]
+updated: 2026-12-12T10:38:00+05:30
+headline: 350,000 PS4 owners bought a PS5 for GTA 6 in just 12 days, and it's at 60 million copies in 21
+search: [PS5 upgrade, spoilers, PS5 download, metacritic]
 ---
 ## 🔥 Hot in India
 
-- **The Game Awards replay can spoil GTA 6's ending.** The opening performance's montage used final-chapter footage with no warning. Skip the first minutes and mute "GTA 6 ending". [What to skip →](/news/gta-6-game-awards-opening-final-chapter-spoiler-warning/)
-- **No. 1 PS5 download of November, in just 12 days.** GTA 6 beat Call of Duty and EA FC 27 in US/Canada and Europe, and won PlayStation's Players' Choice vote. [The charts →](/news/gta-6-number-one-ps5-download-november-players-choice/)
-- **GTA 6 slips to 98 on Metacritic (PS5).** One 7/10 review broke the tie with Ocarina of Time; Xbox still shows 99. [The scores →](/news/gta-6-reviews-metacritic-99/)
+- **GTA 6 is finally killing off the PS4.** Over 350,000 owners upgraded to PS5 in 12 days, Ampere says. No PS4 version exists; the game is ₹5,999. [The numbers →](/news/gta-6-350000-ps4-owners-upgraded-ps5-12-days-ampere/)
+- **The Game Awards replay can spoil GTA 6's ending.** Its opening montage shows final-chapter footage. Skip it. [What to skip →](/news/gta-6-game-awards-opening-final-chapter-spoiler-warning/)
+- **No. 1 PS5 download of November, in 12 days.** [The charts →](/news/gta-6-number-one-ps5-download-november-players-choice/)
 
 ## ✅ Try this today
 
-- **Copy Lucia's best looks.** The free fan site GTA Fits lists every piece and the shop that sells it; r/GirlsGTA passed 453,000 members trading outfits. [Outfit guide →](/news/gta-6-outfits-gta-fits-fan-site-where-to-buy-clothes-daily-challenge/)
-- **Wyman's classic cars, for ₹7,499 Ultimate owners.** Scan 15 scraps with WAiNK and he rebuilds five classics. [All locations →](/news/gta-6-wyman-classic-cars-all-5-cars-15-scraps-locations/)
+- **Copy Lucia's best looks.** Free fan site GTA Fits lists every piece and where to buy it in-game. [Outfit guide →](/news/gta-6-outfits-gta-fits-fan-site-where-to-buy-clothes-daily-challenge/)
 
 ## 🛠️ Fix of the day
 
@@ -20,5 +19,5 @@ search: [spoilers, PS5 download, metacritic, lucia]
 
 ## 🌍 Around the world
 
-- **GTA 6 is Game of the Year with 8 wins.** Lucia's Manni L. Perez took Best Performance. [Every win →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
-- **GTA 6 is banned in Iraq.** Sellers face fines of about $20,000 a time; nothing changes in India. [What to know →](/news/gta-6-banned-in-iraq-sellers-fined-egypt-jordan/)
+- **60 million copies in 21 days, Alinea estimates.** GTA 5 needed 869 days. [Sales tracker →](/news/gta-6-45-million-copies-sold-4-days-alinea-estimate/)
+- **GTA 6 slips to 98 on Metacritic (PS5)**; Xbox still shows 99. [The scores →](/news/gta-6-reviews-metacritic-99/)

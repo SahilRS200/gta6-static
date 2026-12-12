@@ -30,3 +30,5 @@ The Series S saves you more than ₹30,000, but Digital Foundry found it runs GT
 - ₹5,999 works out to roughly $62.60, which the paper reports is among the lowest GTA 6 prices worldwide. That comparison is reported, not verified by Sony.
 
 Already have an Xbox One? You can [stream GTA 6 through Xbox Cloud Gaming](/news/gta-6-xbox-one-cloud-gaming-india-time/) if you own the game. Full game prices and where to buy: [GTA 6 price in India](/gta-6-price-in-india/). The PS5 has been out of stock on Amazon India and Vijay Sales: [what to do](/news/gta-6-india-ps5-demand-vijay-sales-amazon-searches/). More for Indian players on the [India hub](/gta-6-india/).
+
+Related: GTA 6 pushed over 350,000 PS4 owners to upgrade in its first 12 days, Ampere Analysis says. [The upgrade numbers →](/news/gta-6-350000-ps4-owners-upgraded-ps5-12-days-ampere/)

@@ -2,10 +2,11 @@
 title: GTA 6 Passes 60 Million Copies, Estimates Say — Nearly 1 Million More on Its Third Weekend, 78% on PS5
 description: GTA 6 has passed 60 million copies, Alinea and PS Store DB estimate, with nearly 1 million more sold on its third weekend (5-7 Dec), over 78% on PS5. None are official figures.
 date: 2026-11-24T09:37:00+05:30
-updated: 2026-12-09T10:37:00+05:30
+updated: 2026-12-12T10:37:00+05:30
 tags: [sales, records, ps5, xbox]
 type: news
 sources:
+  - Game Rant — New report puts GTA 6 at 60 million copies sold in 21 days | https://gamerant.com/gta-6-60-million-copies-sold-21-days/
   - 3DMGame — GTA 6 sold nearly 1 million copies in its third weekend, PS5 over 78% | https://en.3dmgame.com/news/13024
   - PC Guide — GTA 6 has reportedly surpassed 60 million copies sold, more than 75% of them for PS5 | https://www.pcguide.com/news/gta-6-has-reportedly-surpassed-60-million-copies-sold-more-than-75-of-them-for-playstation-5/
   - GamesRadar+ — GTA 6 surpasses $5 billion in revenue, analyst says | https://www.gamesradar.com/games/grand-theft-auto/gta-6-surpasses-usd5-billion-in-revenue-analyst-says-with-nearly-80-percent-of-rockstars-earnings-coming-from-ps5-alone-as-xbox-sales-steadily-decrease/
@@ -22,6 +23,11 @@ sources:
   - KitGuru — GTA VI launch weekend pulled players away from Call of Duty, Fortnite and more | https://www.kitguru.net/gaming/matthew-wilson/gta-vi-launch-weekend-pulled-players-away-from-call-of-duty-fortnite-and-more/
   - Gizmodo — GTA VI crashing on PS5 | https://gizmodo.com/gta-vi-crashing-ps5-2000845327
 ---
+## Update, 12 December: 60 million in 21 days
+
+- **Alinea Analytics now puts GTA 6 past 60 million copies in its first 21 days;** by the same count GTA 5 took 869 days to reach that mark ([Game Rant](https://gamerant.com/gta-6-60-million-copies-sold-21-days/)). Still an estimate, not an official figure.
+- **It is also moving consoles:** over 350,000 PS4 owners upgraded to PS5 in the first 12 days, Ampere Analysis says. [The upgrade numbers →](/news/gta-6-350000-ps4-owners-upgraded-ps5-12-days-ampere/)
+
 ## Update, 9 December: still selling about 1 million a weekend
 
 - **Nearly 1 million more copies on its third weekend** (5 to 7 December), Alinea Analytics' Rhys Elliott estimates, with **over 78% of them on PS5** ([3DMGame](https://en.3dmgame.com/news/13024)).
