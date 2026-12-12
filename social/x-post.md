@@ -1,14 +1,13 @@
 ---
-slot: 2026-12-12T18:37:00+05:30
-source: /news/gta-6-silent-hill-easter-egg-marbelle-hotel-safe-code-955214/
+slot: 2026-12-12T22:36:00+05:30
+source: /news/gta-6-free-download-apk-scam-warning/
 ---
-There's a Silent Hill scare hiding in Vice City 🌫️
+Saw a "GTA 6 PC download"? It's a trap ⚠️
 
-Sneak into the boarded-up Marbelle Hotel, climb till a door opens by itself, and the city drowns in fog.
+There's no PC version. Researchers found 36 GTA VI scam sites in 10 minutes, and new fakes steal passwords and Steam logins.
 
-Then crack the safe downstairs: 955214 💰
-Prize: a Crowex watch.
+Ran one? Change passwords from another device, check UPI 🔐
 
-Steps: gta6info (link in bio)
+gta6info (link in bio)
 
-#GTA6 #ViceCity
+#GTA6 #IndianGaming
