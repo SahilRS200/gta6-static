@@ -1,8 +1,8 @@
 ---
-title: GTA 6 PC Download, APKs and 'Free Codes' Are FAKE — Kaspersky Logs 27,416 GTA 6 Malware Hits
-description: A $200 'GTA 6 PC' scam kit is on the dark web and Kaspersky logged 27,416 GTA 6 malware hits. GTA 6 is only on PS5 and Xbox, so every PC download, keygen or APK is a scam.
+title: GTA 6 PC Download, APKs and 'Free Codes' Are FAKE — New Fake Installers Steal Passwords and Logins
+description: GTA 6 is only on PS5 and Xbox, so every PC download, emulator, cloud app or APK is a scam. New fakes steal browser passwords, cookies and Steam logins; 36 scam sites found in 10 minutes.
 date: 2026-11-17T19:45:00+05:30
-updated: 2026-11-21T11:38:00+05:30
+updated: 2026-12-12T20:37:00+05:30
 tags: [india, scam, pc, malware]
 sources:
   - Rockstar Games — Grand Theft Auto VI (platforms) | https://www.rockstargames.com/VI
@@ -12,7 +12,20 @@ sources:
   - Beebom — We all want GTA 6 on PC, but beware of this $200 malware trap | https://beebom.com/gta-6-pc-200-malware-scam/
   - PC Gamer — A GTA 6 PC scam kit is available for $200 on the dark web, says NordVPN | https://www.pcgamer.com/games/grand-theft-auto/a-gta-6-pc-scam-kit-using-a-fake-pc-port-as-bait-is-available-for-usd200-on-the-dark-web-says-nordvpn-so-watch-what-you-click/
   - Digital Trends — 27,000 reasons not to download "GTA VI for PC" | https://www.digitaltrends.com/gaming/27000-reasons-not-to-download-gta-vi-for-pc/
+  - Huntress — GTA VI malware: a fake emulator, a real gVim copy and an AutoIt loader | https://www.huntress.com/blog/gta-vi-malware-1
+  - IBTimes UK — Fake GTA VI streaming app spreads info-stealing malware (Bitdefender) | https://www.ibtimes.co.uk/fake-gta-vi-streaming-app-malware-windows-gamers-1834466
+  - BleepingComputer (Flare research) — Grand Theft Access: how GTA VI became a lure in a cybercrime ecosystem | https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/
 ---
+## Update, 12 December: new fake "PC" installers steal your logins
+
+Three weeks after launch there is still no PC version, and the fakes have got smarter:
+
+- **Fake "GTA 6 PC emulator" on GitHub.** Huntress found repositories, named like a Switch/PC emulator, that link to a `GTA6_PS5_X.rar` download. Its `Setup.exe` keeps asking for admin rights, then runs a hidden stealer that takes Chrome and Firefox passwords, session cookies, Steam and Roblox logins and screenshots ([Huntress](https://www.huntress.com/blog/gta-vi-malware-1)).
+- **Fake "GTA6Cloud" streaming app.** Bitdefender found a site promising to stream the console game to your PC. It talks you into pasting a command yourself, then steals saved passwords, cookies, crypto wallets and Discord and Steam accounts while the trailer plays ([IBTimes UK](https://www.ibtimes.co.uk/fake-gta-vi-streaming-app-malware-windows-gamers-1834466)).
+- **36 scam sites in 10 minutes.** Researchers at Flare found 36 malicious or suspicious GTA VI domains in one short search, from fake stores that take crypto only to a fake "$GTA6" token presale ([BleepingComputer](https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/)).
+
+**Already ran one?** Bitdefender's advice: treat the PC as compromised, take it offline and scan it, then change your passwords from another device (email first), sign out of every active session and check your bank and UPI activity. Stolen cookies can get into accounts without your password, so signing out everywhere matters.
+
 ## Update, 21 November: a $200 "GTA 6 PC" scam kit is on sale
 
 Scammers no longer need skills to run a fake GTA 6 PC download. **NordVPN's researchers found a ready-made "GTA 6 PC" scam kit selling on the dark web for $200** (paid in Bitcoin or Tether), PC Gamer reports ([PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/a-gta-6-pc-scam-kit-using-a-fake-pc-port-as-bait-is-available-for-usd200-on-the-dark-web-says-nordvpn-so-watch-what-you-click/)). What's inside, per Beebom ([Beebom](https://beebom.com/gta-6-pc-200-malware-scam/)):

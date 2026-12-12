@@ -1,17 +1,17 @@
 ---
-updated: 2026-12-12T18:37:00+05:30
-headline: No. 1 PS5 download of November in just 12 days, and GTA 6 won PlayStation's Players' Choice vote too
-search: [PS5 download, PS5 upgrade, silent hill, lighthouse]
+updated: 2026-12-12T20:37:00+05:30
+headline: 36 scam sites found in 10 minutes. Every "GTA 6 PC" download is fake, and the new ones steal your logins
+search: [PC download, PS5 download, silent hill, how long]
 ---
 ## 🔥 Hot in India
 
-- **GTA 6 topped November's PS5 download charts after 12 days on sale.** It beat Call of Duty and EA FC 27 in US/Canada and Europe. [The charts →](/news/gta-6-number-one-ps5-download-november-players-choice/)
-- **GTA 6 is killing off the PS4.** Over 350,000 owners upgraded to PS5 in 12 days, Ampere says. No PS4 version exists; the game is ₹5,999. [The numbers →](/news/gta-6-350000-ps4-owners-upgraded-ps5-12-days-ampere/)
+- **Fake "GTA 6 PC" downloads now steal passwords and logins.** New fake emulators and a "GTA6Cloud" app grab browser passwords, cookies and Steam accounts. GTA 6 is PS5 and Xbox only. [Stay safe →](/news/gta-6-free-download-apk-scam-warning/)
+- **GTA 6 was November's No. 1 PS5 download after just 12 days.** It beat Call of Duty and EA FC 27 in US/Canada and Europe. [The charts →](/news/gta-6-number-one-ps5-download-november-players-choice/)
 
 ## ✅ Try this today
 
 - **A Silent Hill scare is hiding in Vice City.** Climb the boarded-up Marbelle Hotel for a fog sequence, then open its safe with 955214. [Steps →](/news/gta-6-silent-hill-easter-egg-marbelle-hotel-safe-code-955214/)
-- **The radio's burning-lighthouse mystery has a new lead.** A player traced a sunken road and a shipwreck out past the swamps. Still unsolved; bring diving gear. [The clues →](/news/gta-6-hidden-radio-message-circoloco-burning-lighthouse-mystery/)
+- **Don't rush the story: even Rockstar's boss couldn't see it all in 100 hours.** Rob Nelson says he was "slightly frustrated". [How long it takes →](/news/gta-6-how-long-to-beat-story-hours/)
 
 ## 🛠️ Fix of the day
 
@@ -20,4 +20,4 @@ search: [PS5 download, PS5 upgrade, silent hill, lighthouse]
 ## 🌍 Around the world
 
 - **Mid-story? Skip the Game Awards replay's opening.** It shows final-chapter footage. [What to skip →](/news/gta-6-game-awards-opening-final-chapter-spoiler-warning/)
-- **60 million copies in 21 days, Alinea estimates.** GTA 5 needed 869 days. [Sales tracker →](/news/gta-6-45-million-copies-sold-4-days-alinea-estimate/)
+- **350,000+ PS4 owners upgraded to PS5 in 12 days**, Ampere says, and Alinea estimates 60 million copies sold. [The numbers →](/news/gta-6-350000-ps4-owners-upgraded-ps5-12-days-ampere/)

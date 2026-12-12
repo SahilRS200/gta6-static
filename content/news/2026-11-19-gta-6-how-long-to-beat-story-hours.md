@@ -2,12 +2,14 @@
 title: How Long Is GTA 6? About 50 Hours for the Story, 80 for Rockstar's Boss, ~200 for the Platinum
 description: How long to beat GTA 6: one reviewer finished the story in 50 hours 42 minutes, Rockstar's Rob Nelson took 80 with side goals, and 100% is reported at about 200 hours.
 date: 2026-11-19T05:37:00+05:30
+updated: 2026-12-12T20:37:00+05:30
 tags: [guide, tips, reviews, launch-day]
 type: guide
 sources:
   - Screen Rant — How long it takes to beat GTA 6's main story | https://screenrant.com/gta-6-main-story-length-completion/
   - Screen Rant — GTA 6 story length and platinum time | https://screenrant.com/gta-6-story-length-how-long-to-platinum/
   - Beebom — How long to beat GTA 6 | https://beebom.com/how-long-to-beat-gta-6/
+  - GamesRadar+ — Rob Nelson "slightly frustrated" he couldn't do everything even after 100 hours | https://www.gamesradar.com/games/grand-theft-auto/gta-6-left-rockstar-boss-rob-nelson-slightly-frustrated-during-playthroughs-because-even-after-100-hours-he-couldnt-do-everything-he-wanted/
 ---
 Started GTA 6 at **12:00 AM IST** and wondering how far you'll get before the weekend? Plan for a long one. The best figures so far put the **main story at roughly 50 hours**, against about 30 for GTA 5. No story spoilers below.
 
@@ -17,6 +19,8 @@ Started GTA 6 at **12:00 AM IST** and wondering how far you'll get before the we
 - **80 hours:** Rockstar co-studio head Rob Nelson's own latest playthrough, which he told the New York Times included "some optional goals", so read it as story plus extras, not a straight run ([Screen Rant](https://screenrant.com/gta-6-story-length-how-long-to-platinum/)).
 - **Around 200 hours for 100% and the Platinum trophy**, according to reports. That covers gold medals on story missions, all 170 wildlife species, collectibles and challenges ([Beebom](https://beebom.com/how-long-to-beat-gta-6/)). Going for it? Start with the [GTA 6 trophy list and the one possible missable](/news/gta-6-trophy-list-platinum-missable-trophy-guide/) and the [stunt jumps guide](/news/gta-6-stunt-jumps-locations-cunning-stunts-trophy/), since 100% asks for 300 stunts.
 - **About 90 missions across five chapters**, per Beebom; Screen Rant puts it at nearly 100. Rockstar has not published an official count or play time.
+
+*Added 12 December:* even the man in charge ran out of time. Rockstar's Rob Nelson told GamesRadar+ that during playthroughs of over 100 hours he was "slightly frustrated" he still couldn't do everything he wanted ([GamesRadar+](https://www.gamesradar.com/games/grand-theft-auto/gta-6-left-rockstar-boss-rob-nelson-slightly-frustrated-during-playthroughs-because-even-after-100-hours-he-couldnt-do-everything-he-wanted/)). Take your time.
 
 *Added 28 November:* trophy trackers show under 1% of players had finished the story a week in, and only about 6% of PS5 players had cleared Chapter 3: [how far everyone has got →](/news/gta-6-how-many-players-finished-story-trophy-data-under-1-percent/)
 
