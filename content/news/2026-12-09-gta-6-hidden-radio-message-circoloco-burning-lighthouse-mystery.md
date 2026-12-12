@@ -1,11 +1,13 @@
 ---
 title: GTA 6 Hidden Radio Message Points to a Burning Lighthouse, and No One Has Solved It Yet
-description: GTA 6 players found a distorted voice hidden in a CircoLoco Records Radio track. It mentions a town, a burning lighthouse and a city under grass. Unsolved; Rockstar is silent.
+description: A distorted voice in a GTA 6 CircoLoco Records Radio track mentions a burning lighthouse and a hidden city. A player has now traced a sunken road and shipwreck at sea. Still unsolved.
 date: 2026-12-09T16:37:00+05:30
+updated: 2026-12-12T18:37:00+05:30
 tags: [easter-eggs, radio, mystery]
 type: news
 sources:
   - Entertainment Weekly (via AOL) — GTA VI players discover a creepy hidden message on the radio | https://aol.com/articles/gta-vi-players-discover-creepy-180945000.html
+  - Notebookcheck — GTA 6 hidden city: player finds promising clue | https://www.notebookcheck.net/GTA-6-hidden-city-Player-finds-promising-clue-and-calls-on-others-to-join.1472707.0.html
 ---
 GTA 6 has a new mystery, and it's hiding in the music. A distorted voice buried in **"Rhythm of the Night" by Michael Bibi**, which plays on **CircoLoco Records Radio**, seems to speak straight to the player, Entertainment Weekly reports ([Entertainment Weekly via AOL](https://aol.com/articles/gta-vi-players-discover-creepy-180945000.html)). No story spoilers below.
 
@@ -15,6 +17,13 @@ GTA 6 has a new mystery, and it's hiding in the music. A distorted voice buried 
 - **What it says:** the garbled voice talks about **a mysterious town, a burning lighthouse and a city hidden beneath grass**, and mentions marshes. Some parts can't be made out, and the recording ends in **laughter**.
 - **What it means:** nobody knows yet. No player has publicly solved it, and it isn't clear whether it leads to a secret mission, an Easter egg or nothing at all.
 - **Rockstar:** Entertainment Weekly asked Rockstar for comment; the report doesn't include a reply.
+
+## Latest lead: a sunken road and a shipwreck
+
+A Reddit player, **u/Utnapishtom**, went looking for the place shown on a **postcard from Kalaga Tower** and followed a broken sign, more signs and sandbanks **past the swamps and out to sea**. At the edge of the map they found a **partly submerged road** and a **shipwreck** they had never noticed before, Notebookcheck reports ([Notebookcheck](https://www.notebookcheck.net/GTA-6-hidden-city-Player-finds-promising-clue-and-calls-on-others-to-join.1472707.0.html)).
+
+- **Why it fits:** the message talks about a road that "should not exist", broken signs, the edge of the map and a city hidden among palm trees. The player arrived after dark and saw distant lights that reminded them of the burning lighthouse.
+- **What's next:** the postcard says "Dive right in", so the player thinks the next clue is underwater at the wreck. It is **not solved**: the player had only just reached the spot and asked others to help search. Diving gear: [treasure diving guide →](/news/gta-6-treasure-diving-scuba-kenton-shipwrecks/)
 
 ## Is it linked to the marsh bunker?
 

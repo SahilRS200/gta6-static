@@ -1,13 +1,14 @@
 ---
-slot: 2026-12-12T12:37:00+05:30
-source: /news/gta-6-350000-ps4-owners-upgraded-ps5-12-days-ampere/
+slot: 2026-12-12T18:37:00+05:30
+source: /news/gta-6-silent-hill-easter-egg-marbelle-hotel-safe-code-955214/
 ---
-350,000+ PS4 owners bought a PS5 for GTA 6 in just 12 days 🎮
+There's a Silent Hill scare hiding in Vice City 🌫️
 
-That's 70% more upgrades than usual, Ampere says. 40% hadn't touched their PS4 in a year.
+Sneak into the boarded-up Marbelle Hotel, climb till a door opens by itself, and the city drowns in fog.
 
-No PS4 version. Still holding out?
+Then crack the safe downstairs: 955214 💰
+Prize: a Crowex watch.
 
-Full story: gta6info (link in bio)
+Steps: gta6info (link in bio)
 
-#GTA6 #PS5
+#GTA6 #ViceCity
