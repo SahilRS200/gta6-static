@@ -95,3 +95,5 @@ There are **six** nominees this year: GTA 6, *007 First Light*, *Control Resonan
 Critics already gave it a 99 on Metacritic: [what the reviews said](/news/gta-6-reviews-metacritic-99/). For what players think, see [player reactions](/news/gta-6-player-reactions-critics-99-fans-split-30fps/). Everything else coming up is on [What's next](/whats-next/).
 
 Related: GTA 6 also [leads BAFTA's 2027 Games Awards longlist with 12 entries](/news/gta-6-bafta-games-awards-2027-longlist-12-entries/).
+
+Not finished the story? The show's opening GTA 6 performance used final-chapter footage with no warning: [what to skip](/news/gta-6-game-awards-opening-final-chapter-spoiler-warning/).

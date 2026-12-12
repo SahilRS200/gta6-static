@@ -34,3 +34,5 @@ Then go to bed early, or don't: India unlocks at **12:00 AM IST tonight**.
 
 - [When GTA 6 unlocked in India →](/gta-6-release-time/india/)
 - [Everything Indian players need to know →](/gta-6-india/)
+
+Update, 12 Dec: The Game Awards 2026 opening used final-chapter GTA 6 footage with no warning. [What to skip →](/news/gta-6-game-awards-opening-final-chapter-spoiler-warning/)

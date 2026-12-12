@@ -1,13 +1,13 @@
 ---
-slot: 2026-12-11T22:36:00+05:30
-source: /news/gta-6-npcs-too-aggressive-rockstar-rob-nelson-explains/
+slot: 2026-12-12T08:37:00+05:30
+source: /news/gta-6-game-awards-opening-final-chapter-spoiler-warning/
 ---
-Bumped a car in GTA 6 and got rammed back? That's on purpose 😤
+Haven't finished GTA 6 yet? Don't watch the start of The Game Awards replay ⚠️
 
-Rockstar's Rob Nelson: angry locals are a joke about how fast people snap today.
+The opening performance ran final-chapter footage behind it. No spoiler warning.
 
-Tip: holster your gun in crowds 🔫
+Skip the first minutes and mute "GTA 6 ending" 🔇
 
-Full story: gta6info (link in bio)
+What to skip: gta6info (link in bio)
 
-#GTA6 #GTAVI
+#GTA6 #ViceCity
