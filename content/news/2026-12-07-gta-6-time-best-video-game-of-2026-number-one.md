@@ -50,6 +50,6 @@ Next up: GTA 6 [leads the 2027 BAFTA Games Awards longlist](/news/gta-6-bafta-ga
 
 Playing from India? Everything on prices, stock and streams is on our [India hub](/gta-6-india/).
 
-Also this week: GTA 6 [tops Google's Year in Search 2026 games list](/news/gta-6-google-year-in-search-2026-most-searched-game/) worldwide.
+Also this week: GTA 6 was [November's No. 1 PS5 download in US/Canada and Europe](/news/gta-6-number-one-ps5-download-november-players-choice/), and it [tops Google's Year in Search 2026 games list](/news/gta-6-google-year-in-search-2026-most-searched-game/) worldwide.
 
 And away from the critics: [a French retirement home has made GTA 6 its movie night →](/news/gta-6-french-retirement-home-residents-82-86-play-jason/)
