@@ -1,6 +1,6 @@
 ---
-updated: 2026-12-12T10:38:00+05:30
-headline: 350,000 PS4 owners bought a PS5 for GTA 6 in just 12 days, and it's at 60 million copies in 21
+updated: 2026-12-12T12:37:00+05:30
+headline: 350,000 PS4 owners bought a PS5 for GTA 6 in just 12 days, and it's at 60 million copies in 21 days
 search: [PS5 upgrade, spoilers, PS5 download, metacritic]
 ---
 ## 🔥 Hot in India

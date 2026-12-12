@@ -1,13 +1,13 @@
 ---
-slot: 2026-12-12T08:37:00+05:30
-source: /news/gta-6-game-awards-opening-final-chapter-spoiler-warning/
+slot: 2026-12-12T12:37:00+05:30
+source: /news/gta-6-350000-ps4-owners-upgraded-ps5-12-days-ampere/
 ---
-Haven't finished GTA 6 yet? Don't watch the start of The Game Awards replay ⚠️
+350,000+ PS4 owners bought a PS5 for GTA 6 in just 12 days 🎮
 
-The opening performance ran final-chapter footage behind it. No spoiler warning.
+That's 70% more upgrades than usual, Ampere says. 40% hadn't touched their PS4 in a year.
 
-Skip the first minutes and mute "GTA 6 ending" 🔇
+No PS4 version. Still holding out?
 
-What to skip: gta6info (link in bio)
+Full story: gta6info (link in bio)
 
-#GTA6 #ViceCity
+#GTA6 #PS5
