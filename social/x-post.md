@@ -1,13 +1,15 @@
 ---
-slot: 2026-12-12T22:36:00+05:30
-source: /news/gta-6-free-download-apk-scam-warning/
+slot: 2026-12-13T08:36:00+05:30
+source: /news/gta-6-number-one-ps5-download-november-players-choice/
 ---
-Saw a "GTA 6 PC download"? It's a trap ⚠️
+12 days. That's all GTA 6 needed to be November's No. 1 PS5 download 🏆
 
-There's no PC version. Researchers found 36 GTA VI scam sites in 10 minutes, and new fakes steal passwords and Steam logins.
+It beat Call of Duty and EA FC 27 in US/Canada and Europe.
 
-Ran one? Change passwords from another device, check UPI 🔐
+Also:
+🗳️ Won PlayStation's Players' Choice vote
+🎮 GTA V still made the top 10 too
 
-gta6info (link in bio)
+Full charts: gta6info (link in bio)
 
-#GTA6 #IndianGaming
+#GTA6 #PS5
