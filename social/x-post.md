@@ -1,15 +1,14 @@
 ---
-slot: 2026-12-13T08:36:00+05:30
-source: /news/gta-6-number-one-ps5-download-november-players-choice/
+slot: 2026-12-13T12:36:00+05:30
+source: /news/gta-6-how-long-to-beat-story-hours/
 ---
-12 days. That's all GTA 6 needed to be November's No. 1 PS5 download 🏆
+How long is GTA 6, really? ⏳
 
-It beat Call of Duty and EA FC 27 in US/Canada and Europe.
+Story: about 50 hours. Rockstar's own Rob Nelson played 100+ hours and still couldn't do everything.
 
-Also:
-🗳️ Won PlayStation's Players' Choice vote
-🎮 GTA V still made the top 10 too
+🏆 Platinum: ~200 hours, reportedly
+🔓 Cheats unlock only after the credits
 
-Full charts: gta6info (link in bio)
+Full guide: gta6info (link in bio)
 
-#GTA6 #PS5
+#GTA6 #GTAVI
