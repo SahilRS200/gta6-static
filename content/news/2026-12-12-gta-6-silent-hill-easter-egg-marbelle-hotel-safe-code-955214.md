@@ -34,4 +34,5 @@ One of GTA 6's best horror nods is hiding in plain sight in Vice City: an empty,
 - [All 8 paranormal quests: UFO, Bigfoot, Ghost Ship, Hell and more](/news/gta-6-paranormal-creepy-missions-all-8-ufo-bigfoot-ghost-ship-hell/)
 - [Pennywise clown in the Haymarket Hotel elevator](/news/gta-6-pennywise-clown-easter-egg-haymarket-hotel-elevator/)
 - [La Llorona's haunted car](/news/gta-6-la-llorona-ghost-woman-haunted-car-easter-egg-lummox-county/)
+- [A Ratface trading card sits on the desk in this room: the hidden Batman-parody set →](/news/gta-6-trading-cards-480-collectible-cards-sell-pawn-shop-panini/)
 - [Every guide →](/guides/)

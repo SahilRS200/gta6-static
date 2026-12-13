@@ -2,12 +2,14 @@
 title: GTA 6 Trading Cards — 480 Cards in 18 Sets, How to Find and Sell Them, and Panini's Real Ones Coming
 description: GTA 6 hides 480 trading cards in 18 sets. Sell them at a pawn shop for $20 to $1,000+ without losing progress, finish 3 sets for a trophy. Panini makes real cards in December.
 date: 2026-11-25T09:38:00+05:30
+updated: 2026-12-13T20:36:00+05:30
 tags: [money, progress, trophies, guide]
 type: guide
 sources:
   - Red Bull — GTA 6 Collectible Card guide: all 480 cards and 18 sets | https://www.redbull.com/int-en/gta-6-collectible-card-sets
   - Dexerto — Rockstar is turning GTA 6's in-game trading cards into real collectibles | https://www.dexerto.com/gta/rockstar-is-turning-gta-6s-in-game-trading-cards-into-real-collectibles-3431102/
   - Dexerto — All collectible card locations in GTA 6 (map) | https://www.dexerto.com/wikis/gta-6/collectible-card-locations/
+  - GTA BOOM — GTA 6 is hiding a 36-card Batman parody called The Legends of Ratface | https://www.gtaboom.com/gta-6-is-hiding-a-36-card-batman-parody-called-the-legends-of-ratface-634d
 ---
 Trading cards are GTA 6's biggest collectible: **480 cards in 18 sets**, from Vice City sports teams to comics and dancers ([Red Bull](https://www.redbull.com/int-en/gta-6-collectible-card-sets)). They're early money, a trophy and part of 100% completion. And now Rockstar and Panini are printing real ones. **No story spoilers.**
 
@@ -30,6 +32,14 @@ Trading cards are GTA 6's biggest collectible: **480 cards in 18 sets**, from Vi
 
 - **"Don't Touch My Deck"** unlocks for finishing **three sets.** Start with the smallest: Backyard Wrestling (12 cards) and Delights Dancers (18) ([Red Bull](https://www.redbull.com/int-en/gta-6-collectible-card-sets)).
 - **100% needs 15 of the 18 sets:** [the full checklist](/news/gta-6-100-percent-completion-checklist-requirements/) · [all trophies](/news/gta-6-trophy-list-platinum-missable-trophy-guide/)
+
+## The Legends of Ratface: a hidden Batman parody set
+
+One set players are still piecing together is **The Legends of Ratface**, a comic-book parody of Batman with a rat-themed vigilante, a bird-named sidekick and pun-named villains. It has **12 cards, each in Blue, Maroon and Purple, so 36 in all**, and it counts toward 100% and the three-set trophy ([GTA BOOM](https://www.gtaboom.com/gta-6-is-hiding-a-36-card-batman-parody-called-the-legends-of-ratface-634d)).
+
+- **Two confirmed spots:** a desk in the Marbelle Hotel's Silent Hill room ([how to get in →](/news/gta-6-silent-hill-easter-egg-marbelle-hotel-safe-code-955214/)) and the corkboard in the [self-aware NPC's garage in northern Belville](/news/gta-6-self-aware-npc-belville-garage-simulation-conspiracy-board/) ([GTA BOOM](https://www.gtaboom.com/gta-6-is-hiding-a-36-card-batman-parody-called-the-legends-of-ratface-634d)).
+- **Check safes:** others sit in safes you open with a code or by breaking them open ([GTA BOOM](https://www.gtaboom.com/gta-6-is-hiding-a-36-card-batman-parody-called-the-legends-of-ratface-634d)).
+- **A wink at an old myth:** the name nods to GTA IV's "Ratman", a fan legend about a creature in Liberty City's subway tunnels ([GTA BOOM](https://www.gtaboom.com/gta-6-is-hiding-a-36-card-batman-parody-called-the-legends-of-ratface-634d)).
 
 ## Real cards from Panini
 
