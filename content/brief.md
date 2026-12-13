@@ -1,11 +1,11 @@
 ---
-updated: 2026-12-12T20:37:00+05:30
-headline: 36 scam sites found in 10 minutes. Every "GTA 6 PC" download is fake, and the new ones steal your logins
+updated: 2026-12-13T06:37:00+05:30
+headline: 36 scam sites found in 10 minutes. No "GTA 6 PC" download is safe or legal, and new ones steal your logins
 search: [PC download, PS5 download, silent hill, how long]
 ---
 ## 🔥 Hot in India
 
-- **Fake "GTA 6 PC" downloads now steal passwords and logins.** New fake emulators and a "GTA6Cloud" app grab browser passwords, cookies and Steam accounts. GTA 6 is PS5 and Xbox only. [Stay safe →](/news/gta-6-free-download-apk-scam-warning/)
+- **Fake "GTA 6 PC" downloads now steal passwords and logins.** New fake emulators and a "GTA6Cloud" app grab browser passwords, cookies and Steam accounts. GTA 6 is officially PS5 and Xbox only. [Stay safe →](/news/gta-6-free-download-apk-scam-warning/)
 - **GTA 6 was November's No. 1 PS5 download after just 12 days.** It beat Call of Duty and EA FC 27 in US/Canada and Europe. [The charts →](/news/gta-6-number-one-ps5-download-november-players-choice/)
 
 ## ✅ Try this today

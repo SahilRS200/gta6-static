@@ -2,10 +2,11 @@
 title: GTA 6 PC Download, APKs and 'Free Codes' Are FAKE — New Fake Installers Steal Passwords and Logins
 description: GTA 6 is only on PS5 and Xbox, so every PC download, emulator, cloud app or APK is a scam. New fakes steal browser passwords, cookies and Steam logins; 36 scam sites found in 10 minutes.
 date: 2026-11-17T19:45:00+05:30
-updated: 2026-12-12T20:37:00+05:30
+updated: 2026-12-13T06:37:00+05:30
 tags: [india, scam, pc, malware]
 sources:
   - Rockstar Games — Grand Theft Auto VI (platforms) | https://www.rockstargames.com/VI
+  - Decrypt — GTA 6 PC ports built on the stolen Xbox build are nearly playable | https://decrypt.co/384250/were-entering-endgame-gta-6-pc-ports-are-nearly-playable
   - DSOGaming — No PS5 emulator runs GTA 6, and there's no unofficial PC port | https://www.dsogaming.com/news/you-cannot-play-gta-6-with-a-ps5-emulator-and-there-isnt-an-unofficial-pc-port/
   - VGTimes — GTA 6 PC port claim exposed as fake | https://vgtimes.com/gaming-news/175107-gta-6-pc-port-claim-falls-apart-after-video-is-exposed-as-fake.html
   - Kaspersky (Zawya) — Kaspersky detects over 27,000 attacks on gamers awaiting GTA VI | https://www.zawya.com/en/press-release/companies-news/kaspersky-detects-over-27000-attacks-on-gamers-awaiting-gta-vi-release-2397235
@@ -44,7 +45,9 @@ Kaspersky's advice matches ours: buy only from the official console stores or kn
 
 ## Update, 19 November: the "GTA 6 on PC" videos are fake too
 
-Now that the game is out, a new wave of "GTA 6 running on PC" clips is going round. **No PS5 emulator can run GTA 6, and there is no unofficial PC port**, DSOGaming reports; it warns readers off PC torrent links ([DSOGaming](https://www.dsogaming.com/news/you-cannot-play-gta-6-with-a-ps5-emulator-and-there-isnt-an-unofficial-pc-port/)). One viral "port" claim from a days-old X account fell apart when users showed its footage was GTA 5 ([VGTimes](https://vgtimes.com/gaming-news/175107-gta-6-pc-port-claim-falls-apart-after-video-is-exposed-as-fake.html)). The PC clips that are real use **PS5 Remote Play**: the console runs the game and the PC only shows a video stream. That needs your own PS5 and your own copy. More on that in our [60fps frame-generation explainer](/news/gta-6-60fps-ps5-smoovplay-frame-generation-explained/).
+Now that the game is out, a new wave of "GTA 6 running on PC" clips is going round. **No PS5 emulator can run GTA 6, and there was no unofficial PC port at the time**, DSOGaming reported; it warns readers off PC torrent links ([DSOGaming](https://www.dsogaming.com/news/you-cannot-play-gta-6-with-a-ps5-emulator-and-there-isnt-an-unofficial-pc-port/)). One viral "port" claim from a days-old X account fell apart when users showed its footage was GTA 5 ([VGTimes](https://vgtimes.com/gaming-news/175107-gta-6-pc-port-claim-falls-apart-after-video-is-exposed-as-fake.html)). The PC clips that are real use **PS5 Remote Play**: the console runs the game and the PC only shows a video stream. That needs your own PS5 and your own copy. More on that in our [60fps frame-generation explainer](/news/gta-6-60fps-ps5-smoovplay-frame-generation-explained/).
+
+**Since then:** illegal fan ports built on a **stolen Xbox build** of GTA 6 have appeared. They are unfinished, only partly playable on high-end PCs, and Take-Two has had thousands of them removed from GitHub, calling the "bring your own files" excuse "intentionally misleading" ([Decrypt](https://decrypt.co/384250/were-entering-endgame-gta-6-pc-ports-are-nearly-playable)). They are not a legal way to play, and "GTA 6 PC download" sites use them as bait for the same malware. Details in our [Xbox build leak explainer](/news/gta-6-xbox-build-leak-cyberleek-209gb-november-23/).
 
 Search "GTA 6 download" in India right now and you'll find APKs, "PC early access" links and Telegram channels promising the game for free. **All of it is fake.**
 
