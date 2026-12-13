@@ -2,7 +2,7 @@
 title: GTA 6 How to Change Clothes and Hair — Use the Safehouse, Save Outfits to Your Car, Visit a Barber
 description: In GTA 6 you change clothes at your safehouse and save outfits to your car's trunk. Hair changes at barbers, and scanning hidden magazines with Waink unlocks extra hairstyles and tattoos.
 date: 2026-11-20T20:38:00+05:30
-updated: 2026-11-24T23:37:00+05:30
+updated: 2026-12-13T22:36:00+05:30
 tags: [guide, tips, first-hours, clothes, waink]
 type: guide
 sources:
@@ -37,6 +37,7 @@ Police in GTA 6 remember what you were wearing, and VGC calls a change of outfit
 - **Where:** in ordinary rooms, offices and quiet spots on the map, so check indoors as you explore.
 - **What you get:** per the community guides Notebookcheck cites, magazine scans count toward a **"Discovered Styles"** collection: 13 styles for Jason, 15 for Lucia (hair and makeup) and 17 tattoos. The new look then appears at a salon or tattoo parlour.
 - **Not official yet:** Rockstar hasn't published a list, so treat the counts as players' tallies.
+- **Where they are:** *Added 13 December.* [All 28 hair, makeup and beard magazine locations, by neighbourhood →](/news/gta-6-magazine-styles-all-28-locations-lucia-jason-hairstyles/)
 
 Waink does more than this: it scans cars to steal ([how to steal cars →](/news/gta-6-how-to-steal-cars-waink-app-hotwire-key-cloner/)) and a poster unlocks a secret radio station ([The Vault →](/news/gta-6-secret-radio-station-the-vault-waink-poster/)).
 
