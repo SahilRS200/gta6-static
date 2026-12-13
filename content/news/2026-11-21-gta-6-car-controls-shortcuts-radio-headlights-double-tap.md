@@ -1,13 +1,22 @@
 ---
-title: GTA 6 Car Controls the Game Doesn't Tell You — Double-Tap for Radio, Headlights and a Running Exit
-description: GTA 6 hides handy car shortcuts: double-tap D-pad left for the radio, Circle/B for headlights, Triangle/Y to hop out with the engine on, and click the right stick for road rage.
+title: GTA 6 Car Controls the Game Doesn't Tell You — Driverless Cars, Radio, Headlights and a Running Exit
+description: GTA 6 hides handy car shortcuts: hold L2+R2 and double-tap Triangle to send a car off driverless, double-tap D-pad left for the radio, Circle/B for headlights.
 date: 2026-11-21T21:36:00+05:30
+updated: 2026-12-13T16:36:00+05:30
 tags: [controls, vehicles, tips, guide]
 type: guide
 sources:
   - Kotaku — Here are some super useful control shortcuts GTA 6 doesn't tell you about | https://kotaku.com/here-are-some-super-useful-control-shortcuts-gta-6-doesnt-tell-you-about-2000759100
+  - Notebookcheck — GTA 6 button combo lets cars drive on their own | https://www.notebookcheck.net/Many-players-missed-it-GTA-6-button-combo-lets-cars-drive-on-their-own.1473861.0.html
 ---
 GTA 6 hides a few driving shortcuts behind double-taps, and some of them aren't in the in-game help menu at all. Kotaku's Zack Zwiezen, who has put more than 150 hours into the game, rounded them up after spotting several in Reddit posts ([Kotaku](https://kotaku.com/here-are-some-super-useful-control-shortcuts-gta-6-doesnt-tell-you-about-2000759100)). Buttons below are PS5 / Xbox. No story spoilers.
+
+## New: send a car off with nobody driving
+
+- **Hold L2 + R2 (Xbox: LT + RT), then double-tap Triangle (Xbox: Y).** You step out and the car keeps accelerating on its own, a trick many players missed or took for a bug, Notebookcheck reports from a clip shared on Reddit ([Notebookcheck](https://www.notebookcheck.net/Many-players-missed-it-GTA-6-button-combo-lets-cars-drive-on-their-own.1473861.0.html)).
+- **It can't steer.** The car goes straight until it hits something, so line it up first.
+- **Works with motorboats too**, players report.
+- **Why bother:** a runaway car can pull police or guards away while you slip off, and it's an easy way to sink a car in a lake or the sea without getting wet. More ways to shake the cops: [wanted level explained →](/news/gta-6-wanted-level-heat-system-explained/)
 
 ## The five shortcuts
 

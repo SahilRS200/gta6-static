@@ -60,3 +60,5 @@ Carrying a rifle in the open draws attention: see our [weapons guide](/news/gta-
 Cops keep shooting your tyres out? The [Devil's Rope Gauntlet is bulletproof, and here's where to steal it →](/news/gta-6-bulletproof-cars-devils-rope-gauntlet-location/)
 
 Locals pulling guns over a bump? [Rockstar explains why GTA 6 NPCs are so aggressive →](/news/gta-6-npcs-too-aggressive-rockstar-rob-nelson-explains/)
+
+Related: [Send a car off with nobody driving to distract the cops (L2 + R2, then double-tap Triangle) →](/news/gta-6-car-controls-shortcuts-radio-headlights-double-tap/)
