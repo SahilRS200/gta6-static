@@ -2,6 +2,7 @@
 title: GTA 6 Cheats Are Locked Until You Finish the Story — All 61 Unlock After the Credits, Then Need Challenges
 description: GTA 6 cheats don't work on day one. All 61 unlock only after you finish the main story, most also need a challenge, and using one disables trophies and saving.
 date: 2026-11-19T04:37:00+05:30
+updated: 2026-12-13T18:37:00+05:30
 tags: [cheats, guide, tips, ps5, xbox]
 type: guide
 sources:
@@ -21,6 +22,8 @@ If you've been punching old GTA cheat codes into your phone since **12:00 AM IST
 ## What this means for you
 
 There is no shortcut to money or weapons in your first week, so the early-cash tips matter more: dive shipwrecks, repair at petrol pumps and keep a spare outfit in the trunk ([12 spoiler-free tips →](/news/gta-6-tips-hidden-features-spoiler-free/)). And skip any "GTA 6 money cheat" video or app promising otherwise; it's clickbait at best and a scam at worst ([our scam warning](/news/gta-6-free-download-apk-scam-warning/)).
+
+No god mode cheat either, but players found a glitch that comes close: [the drone-race trick that makes cops ignore you →](/news/gta-6-god-mode-glitch-drone-race-cops-ignore-you/)
 
 How long until you can use them? The story alone runs about 50 hours ([how long GTA 6 is →](/news/gta-6-how-long-to-beat-story-hours/)).
 

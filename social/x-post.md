@@ -1,14 +1,15 @@
 ---
-slot: 2026-12-13T12:36:00+05:30
-source: /news/gta-6-how-long-to-beat-story-hours/
+slot: 2026-12-13T18:37:00+05:30
+source: /news/gta-6-god-mode-glitch-drone-race-cops-ignore-you/
 ---
-How long is GTA 6, really? ⏳
+GTA 6 has no god mode cheat. Players found one anyway 👀
 
-Story: about 50 hours. Rockstar's own Rob Nelson played 100+ hours and still couldn't do everything.
+A drone-race glitch makes cops ignore you, even mid bank robbery.
 
-🏆 Platinum: ~200 hours, reportedly
-🔓 Cheats unlock only after the credits
+🚁 Start the race as the operator swings
+⛽ Gas station Repair turns it off
+💾 Save first
 
 Full guide: gta6info (link in bio)
 
-#GTA6 #GTAVI
+#GTA6 #PS5
