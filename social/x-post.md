@@ -1,14 +1,13 @@
 ---
-slot: 2026-12-14T18:38:00+05:30
-source: /news/gta-6-trading-cards-480-collectible-cards-sell-pawn-shop-panini/
+slot: 2026-12-14T22:36:00+05:30
+source: /news/gta-6-talking-parrot-hidden-cash-three-sheets-liquor/
 ---
-Selling your GTA 6 cards for $20? Some are worth $1,000+ 🃏
+A parrot in GTA 6 tells you where cash is hidden 🦜
 
-480 cards in 18 sets. Sold cards still count toward 100%, so pawn every duplicate.
+Talk to the caged parrot behind Three Sheets Liquor in Key Lento. He points to a vent by the generator: about $1,200 inside.
 
-🏆 Finish 3 sets for a trophy
-📦 Real Panini cards reportedly drop 18 Dec
+💰 About $2,500 in all with the safe
 
 Full guide: gta6info (link in bio)
 
-#GTA6 #GTAVI
+#GTA6 #ViceCity
