@@ -18,7 +18,7 @@ Players have cracked GTA 6's first real puzzle hunt: symbols on statues across L
 ## How to open the room
 
 1. **Finish Chapter 2** first.
-2. **Photograph two emails with your in-game phone:** Marcus Fielding's at Poppers Convenience, and Zanda Burg's at the underwater BURG research facility. Just reading them isn't enough, players report.
+2. **Photograph two emails with your in-game phone:** Marcus Fielding's at Poppers Convenience, and Zanda Burg's at the underwater BURG research facility ([where the 5 BURG labs are](/news/gta-6-burg-underwater-labs-all-5-locations-safe-code-80085-meteorites/)). Just reading them isn't enough, players report.
 3. **Go to Evergreen Cabin** on the western side of Lake Tallaloko and enter **7304** on the locked door ([RockstarINTEL](https://rockstarintel.com/gta-vi-players-discover-a-hidden-mystery-across-leonida-how-to-access-hidden-locations/)).
 
 ## What's inside
