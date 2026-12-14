@@ -1,14 +1,15 @@
 ---
-title: GTA 6 Trading Cards — 480 Cards in 18 Sets, How to Find and Sell Them, and Panini's Real Ones Coming
-description: GTA 6 hides 480 trading cards in 18 sets. Sell them at a pawn shop for $20 to $1,000+ without losing progress, finish 3 sets for a trophy. Panini makes real cards in December.
+title: GTA 6 Trading Cards — All 480 in 18 Sets, Where to Sell Them, and Real Panini Cards Reported for 18 Dec
+description: GTA 6 hides 480 trading cards in 18 sets. Sell them at a pawn shop for $20 to $1,000+ without losing progress, finish 3 sets for a trophy. Panini's real cards reportedly arrive 18 Dec.
 date: 2026-11-25T09:38:00+05:30
-updated: 2026-12-13T20:36:00+05:30
+updated: 2026-12-14T18:37:00+05:30
 tags: [money, progress, trophies, guide]
 type: guide
 sources:
   - Red Bull — GTA 6 Collectible Card guide: all 480 cards and 18 sets | https://www.redbull.com/int-en/gta-6-collectible-card-sets
   - Dexerto — Rockstar is turning GTA 6's in-game trading cards into real collectibles | https://www.dexerto.com/gta/rockstar-is-turning-gta-6s-in-game-trading-cards-into-real-collectibles-3431102/
   - Dexerto — All collectible card locations in GTA 6 (map) | https://www.dexerto.com/wikis/gta-6/collectible-card-locations/
+  - Screen Rant — GTA 6 official post-launch release lands December 18 (Panini hobby box) | https://screenrant.com/gta-6-panini-trading-cards-december-18-release-psa/
   - GTA BOOM — GTA 6 is hiding a 36-card Batman parody called The Legends of Ratface | https://www.gtaboom.com/gta-6-is-hiding-a-36-card-batman-parody-called-the-legends-of-ratface-634d
 ---
 Trading cards are GTA 6's biggest collectible: **480 cards in 18 sets**, from Vice City sports teams to comics and dancers ([Red Bull](https://www.redbull.com/int-en/gta-6-collectible-card-sets)). They're early money, a trophy and part of 100% completion. And now Rockstar and Panini are printing real ones. **No story spoilers.**
@@ -44,6 +45,8 @@ One set players are still piecing together is **The Legends of Ratface**, a comi
 ## Real cards from Panini
 
 Rockstar and **Panini America** are making the first official GTA trading cards, the **GTA VI: Sports Trading Card Collection**, due in **December 2026**. Hobby boxes hold four packs of four cards, with numbered rarities: Bronze Legend cards limited to 49, Silver Legend to 25, and one-of-one Gold cards ([Dexerto](https://www.dexerto.com/gta/rockstar-is-turning-gta-6s-in-game-trading-cards-into-real-collectibles-3431102/)). **No price, stores or countries have been announced**, so there's no word yet on India. Buy only from official retailers once they're listed.
+
+**Update, 14 December: a reported release date of 18 December.** Screen Rant, citing trade site ICv2, says the Panini America GTA VI hobby box is due on **18 December 2026**. Panini's own product page still says only "Coming Soon", so treat the date as reported until Panini or Rockstar confirms it. Screen Rant lists, on average, 2 Rookie, 1 Retro, 1 Illustrated and 4 Special Silver cards per box, with numbered cards and team-colour parallels, though its card count doesn't match Dexerto's earlier four-packs-of-four description ([Screen Rant](https://screenrant.com/gta-6-panini-trading-cards-december-18-release-psa/)). Still no India price or Indian seller; Panini America's listing names no countries.
 
 More ways to earn early: [GTA 6 money guide →](/news/gta-6-how-to-make-money-fast-early-game/)
 
