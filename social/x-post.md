@@ -1,15 +1,14 @@
 ---
-slot: 2026-12-13T22:36:00+05:30
-source: /news/gta-6-magazine-styles-all-28-locations-lucia-jason-hairstyles/
+slot: 2026-12-14T08:36:00+05:30
+source: /news/gta-6-xbox-ban-auto-upload-clips-turn-off/
 ---
-GTA 6 hides 28 secret looks in magazines 💇
+One GTA 6 achievement is getting Xbox players banned ⚠️
 
-Lucia has 15 (hair and makeup), Jason has 13 (hair and beards).
+The rude-named Chapter 2 one. Players report chat bans and 2-day suspensions.
 
-📱 Scan each magazine with Waink
-💈 Then buy the look at a salon
-📍 Ocean Beach alone hides 3
+✅ Remove it from your activity feed
+🎮 PS5 is unaffected
 
-Full list: gta6info (link in bio)
+Fix: gta6info (link in bio)
 
-#GTA6 #ViceCity
+#GTA6 #Xbox
