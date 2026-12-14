@@ -1,12 +1,14 @@
 ---
-title: GTA 6 Xbox Ban? Suspensions Reported Over Auto-Uploaded Clips and a Chapter 2 Achievement — What to Turn Off
-description: GTA 6 Xbox players report bans over auto-uploaded clips and, since 13 Dec, a rude-named Chapter 2 achievement. Fix: turn off auto-upload and remove the achievement from your feed.
+title: GTA 6 Xbox Ban? Microsoft Reverses Chapter 2 Achievement Bans; Auto-Uploaded Clips Still a Risk
+description: Microsoft says GTA 6 Chapter 2 achievement bans on Xbox were a mistake and is lifting them. Clip bans are still possible: set Capture & share to Don't upload.
 date: 2026-11-21T14:37:00+05:30
-updated: 2026-12-14T06:36:00+05:30
+updated: 2026-12-14T12:36:00+05:30
 tags: [xbox, ban, settings, photo-mode, bugs, achievements]
 type: fix
 status: workaround
 sources:
+  - Windows Central — Xbox is banning users over a GTA 6 achievement (update: Microsoft responds, bans being fixed) | https://www.windowscentral.com/gaming/xbox/xbox-is-banning-users-for-no-reason-this-time-for-a-gta-6-achievement-update
+  - XDA — GTA 6 has an achievement so profane that Xbox's auto-mod accidentally banned players for it | https://www.xda-developers.com/gta-6-achievement-ban/
   - Pure Xbox — GTA 6 players warned to turn off auto-uploads or risk getting banned on Xbox | https://www.purexbox.com/news/2026/11/gta-6-players-warned-to-turn-off-auto-uploads-or-risk-getting-banned-on-xbox
   - VGTimes — GTA 6 players on Xbox are getting banned over beach screenshots | https://vgtimes.com/gaming-news/175310-gta-6-players-warned-to-disable-xbox-auto-uploads-after-suspension-reports.html
   - KeenGamer — Xbox players are getting suspended over a GTA 6 achievement | https://www.keengamer.com/articles/news/xbox-players-are-getting-suspended-over-a-gta-6-achievement/
@@ -15,13 +17,19 @@ sources:
 ---
 **Playing GTA 6 on Xbox Series X/S? Turn off automatic capture uploads before your next session.** Players are reporting **two-day Xbox suspensions** after their GTA 6 clips and screenshots were uploaded to Xbox's servers on their own and flagged under its content rules, Pure Xbox reports ([Pure Xbox](https://www.purexbox.com/news/2026/11/gta-6-players-warned-to-turn-off-auto-uploads-or-risk-getting-banned-on-xbox)). PS5 players aren't affected by this.
 
-## Update, 14 Dec: now a Chapter 2 achievement is getting players banned
+## Update, 14 Dec (afternoon): Microsoft says the achievement bans were a mistake
+
+- **Microsoft admits it.** Microsoft told Windows Central that some Xbox accounts were **incorrectly suspended** by its systems after achievements containing profanity were shared automatically. It says it has **issued a fix** and has **started removing** those suspensions ([Windows Central](https://www.windowscentral.com/gaming/xbox/xbox-is-banning-users-for-no-reason-this-time-for-a-gta-6-achievement-update), [XDA](https://www.xda-developers.com/gta-6-achievement-ban/)).
+- **What to do now:** nothing, except wait. Microsoft hasn't said you need to appeal. Check your enforcement history over the next day to confirm the suspension is gone ([XDA](https://www.xda-developers.com/gta-6-achievement-ban/)).
+- **Clip bans are a separate problem.** Microsoft's statement covers achievements only, so keep auto-upload off (steps below).
+
+## Earlier, 14 Dec: a Chapter 2 achievement got players banned
 
 - **What's new:** Since 13 December, Xbox players on Reddit say they got **communication bans** after unlocking the achievement for finishing **Chapter 2**, whose name contains profanity. One player said four friends were hit; another reported a **two-day suspension** that couldn't be appealed ([KeenGamer](https://www.keengamer.com/articles/news/xbox-players-are-getting-suspended-over-a-gta-6-achievement/)).
 - **What you lose:** messaging, voice chat and media sharing. Story progress isn't affected ([Sportskeeda](https://tech.sportskeeda.com/gaming-news/news-gta-6-players-reportedly-receiving-xbox-communication-bans-in-game-achievement)).
 - **Suspected cause (unconfirmed):** the achievement pops up in your Xbox **activity feed**, other users report its name, and moderation flags it. About **59%** of Xbox players had unlocked it at the time ([KeenGamer](https://www.keengamer.com/articles/news/xbox-players-are-getting-suspended-over-a-gta-6-achievement/)).
 - **What to do:** remove the achievement post from your activity feed (you keep the achievement and your progress), limit who can see your activity in Xbox privacy settings, and check your enforcement history: a suspension that lists "Activity Feed" is likely this one ([KeenGamer](https://www.keengamer.com/articles/news/xbox-players-are-getting-suspended-over-a-gta-6-achievement/)).
-- **PS5 is fine.** It's a bronze trophy there, with no similar reports. Microsoft and Rockstar haven't commented ([Sportskeeda](https://tech.sportskeeda.com/gaming-news/news-gta-6-players-reportedly-receiving-xbox-communication-bans-in-game-achievement)).
+- **PS5 is fine.** It's a bronze trophy there, with no similar reports. Rockstar hasn't commented ([Sportskeeda](https://tech.sportskeeda.com/gaming-news/news-gta-6-players-reportedly-receiving-xbox-communication-bans-in-game-achievement)).
 
 ## What players are reporting
 

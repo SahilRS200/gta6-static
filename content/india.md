@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-14T06:37:00+05:30
+updated: 2026-12-14T12:37:00+05:30
 headline: Two weeks into GTA 6, the PS5 is out of stock on Amazon India and Vijay Sales, PCQuest reports.
 price: ₹5,999 Standard · ₹7,499 Ultimate on PlayStation Store India
 ---
@@ -21,7 +21,7 @@ price: ₹5,999 Standard · ₹7,499 Ultimate on PlayStation Store India
 - **PS5 switching off mid-game?** Some owners report shutdowns in long GTA 6 sessions; it's unconfirmed and Sony hasn't commented. Clean the vents, take breaks in a warm room, save by hand. [What helps →](/news/gta-6-crashing-freezing-ps5-overheating-xbox-fix/)
 - **39 million players on PS5 in four days:** Sony calls GTA 6 the biggest launch in PlayStation history, and says 70% of new PS5s played it first. Take-Two puts day-one sales at $3.79 billion, and analysts estimate 44.9 million (Alinea) to 47.8 million (Sensor Tower) copies by 22 November. [Sony's numbers →](/news/gta-6-39-million-ps5-players-biggest-playstation-launch/) · [The estimate →](/news/gta-6-45-million-copies-sold-4-days-alinea-estimate/)
 - **The full bill:** a PS5 Slim Digital plus the Standard Edition comes to about ₹70,989; an Xbox Series S setup is about ₹38,000–46,000, but it's the weakest version. [Cheapest way to play →](/news/gta-6-cheapest-console-india-xbox-series-s-vs-ps5-cost/)
-- **On Xbox Series X/S? Avoid a ban.** Players report suspensions over auto-uploaded GTA 6 clips and, since 13 December, over the rude-named Chapter 2 achievement in their activity feed. Set Capture & share to Don't upload and remove that achievement from your feed. [The fix →](/news/gta-6-xbox-ban-auto-upload-clips-turn-off/)
+- **On Xbox Series X/S? Avoid a ban.** Microsoft says the 13–14 December suspensions over the rude-named Chapter 2 achievement were a mistake and is lifting them. Auto-uploaded clips can still get you banned, so set Capture & share to Don't upload. [The fix →](/news/gta-6-xbox-ban-auto-upload-clips-turn-off/)
 - **No Xbox, but a Samsung smart TV?** Since 8 December, owners of the Xbox version can stream GTA 6 on Samsung TVs (2021 models on) through the Xbox app, with a Bluetooth controller and about 20 Mbps; Xbox hasn't listed countries, so check the app on your TV first. Xbox One owners can stream too; cloud hours are capped. [Samsung TV →](/news/gta-6-samsung-smart-tv-xbox-cloud-gaming-no-console/) · [Xbox One →](/news/gta-6-xbox-one-cloud-gaming-india-time/)
 
 ## 📺 Indian creators and streams

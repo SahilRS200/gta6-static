@@ -1,14 +1,14 @@
 ---
-slot: 2026-12-14T08:36:00+05:30
-source: /news/gta-6-xbox-ban-auto-upload-clips-turn-off/
+slot: 2026-12-14T12:37:00+05:30
+source: /news/gta-6-burg-underwater-labs-all-5-locations-safe-code-80085-meteorites/
 ---
-One GTA 6 achievement is getting Xbox players banned ⚠️
+GTA 6 hides 5 secret labs on the sea floor 🌊
 
-The rude-named Chapter 2 one. Players report chat bans and 2-day suspensions.
+Find the yellow buoys. Lab 1 (west of Mile Zero Air Station) has a safe: code 80085.
 
-✅ Remove it from your activity feed
-🎮 PS5 is unaffected
+☄️ Every lab holds a meteorite he buys
+💰 Sell a full set for more
 
-Fix: gta6info (link in bio)
+All 5 spots: gta6info (link in bio)
 
-#GTA6 #Xbox
+#GTA6 #ViceCity
