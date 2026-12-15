@@ -27,4 +27,4 @@ Getting busted in GTA 6 usually costs you cash and time. In **Capri**, letting t
 - **No cash reward and no trophy** are listed for this one, just the shotgun ([GTABase](https://www.gtabase.com/gta-6/strangers/by-invitation-only)).
 - **Save first.** Make a manual save before you get yourself arrested; GTA 6 has [no mission replay menu](/news/gta-6-replay-missions-no-replay-menu-save-slots/).
 
-Related: [Chapter 3 checklist →](/news/gta-6-chapter-3-checklist-before-cartel-heist-chapter-4/) · [Strangers and Freaks you can miss →](/news/gta-6-strangers-and-freaks-missable-side-missions-trophy/) · [Wanted level explained →](/news/gta-6-wanted-level-heat-system-explained/) · [More GTA 6 guides](/guides/)
+Related: [Chapter 3 checklist →](/news/gta-6-chapter-3-checklist-before-cartel-heist-chapter-4/) · [Strangers and Freaks you can miss →](/news/gta-6-strangers-and-freaks-missable-side-missions-trophy/) · [Backyard wrestling in Hamlet →](/news/gta-6-backyard-wrestling-gentrifier-hamlet-luchador-mask/) · [Wanted level explained →](/news/gta-6-wanted-level-heat-system-explained/) · [More GTA 6 guides](/guides/)
