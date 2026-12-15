@@ -42,4 +42,6 @@ What the Snap Gun is good for: [quiet house break-ins →](/news/gta-6-how-to-ro
 - **Save before each store**, in a manual slot. [How saving works →](/news/gta-6-how-to-save-manual-save-crash-lost-progress/)
 - **Bank the cash** once Yasmani pays out. [Raise your BuckMe limit →](/news/gta-6-buckme-bank-limit-cant-deposit-money-family-savings/)
 
+Want the guards gone without a fight? Try the [manure spreader trick](/news/gta-6-manure-spreader-tractor-rob-jewelry-store-trick/).
+
 More ways to get paid: [rob a store](/news/gta-6-how-to-rob-a-store-safe-code-cameras-escape/) · [rob ATMs with a winch](/news/gta-6-how-to-rob-atms-winch-dye-pack-jammer/) · [Guides hub](/guides/)

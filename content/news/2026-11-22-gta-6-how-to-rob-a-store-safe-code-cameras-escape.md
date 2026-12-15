@@ -46,6 +46,8 @@ A clip that went viral on X on 27 November shows a quieter way to do a **jewelle
 
 Nobody is killed and the police are never called, so there's **no wanted level**, and it keeps the robber's [Criminal Profile](/news/gta-6-criminal-profile-honor-system-irredeemable-explained/) clean ([Beebom](https://beebom.com/gta-6-beer-bottle-trick-make-store-robberies-easy/)).
 
+Another no-gun option players found in December: spray the store with a tractor's manure spreader and watch everyone run. [The manure spreader trick →](/news/gta-6-manure-spreader-tractor-rob-jewelry-store-trick/)
+
 ## Getting away
 
 - **Expect 1–2 stars.** Police don't show on the minimap, and they remember your outfit and car — see our [wanted level guide](/news/gta-6-wanted-level-heat-system-explained/).
