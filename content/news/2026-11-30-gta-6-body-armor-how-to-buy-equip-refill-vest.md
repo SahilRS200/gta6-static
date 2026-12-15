@@ -33,4 +33,5 @@ Getting shredded in every shootout? You probably bought a vest and never put it 
 ## Free vests (a gamble)
 
 - **Police vehicles can carry one.** The storage crate in a police pickup's bed (like the Bravado Bison) may hold weapons, ammo or gear, and after a Chapter 2 mission gives you a Slim Jim you can open a cruiser's boot. A vest isn't guaranteed, and forcing the boot can set off the alarm ([The Click](https://www.theclick.gg/?p=119126)). Want your own cop truck? [Here's the Sheriff Bison trick](/news/gta-6-police-truck-sheriff-bison-how-to-own/).
+- **A secret warehouse in Bluegrass stocks black body armour** alongside a dozen free guns, and Game Rant found it restocks daily. [Where it is and how to open it →](/news/gta-6-secret-warehouse-bluegrass-free-weapons-body-armor/)
 - **Losing the cops is still the better plan** when the stars pile up: [GTA 6 wanted level explained](/news/gta-6-wanted-level-heat-system-explained/).
