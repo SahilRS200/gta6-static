@@ -1,13 +1,15 @@
 ---
-slot: 2026-12-14T22:36:00+05:30
-source: /news/gta-6-talking-parrot-hidden-cash-three-sheets-liquor/
+slot: 2026-12-15T08:36:00+05:30
+source: /news/gta-6-arthur-morgan-hat-rdr2-easter-egg-port-gellhorn-yard-sale/
 ---
-A parrot in GTA 6 tells you where cash is hidden 🦜
+Arthur Morgan's hat is in GTA 6. For just $35 🤠
 
-Talk to the caged parrot behind Three Sheets Liquor in Key Lento. He points to a vent by the generator: about $1,200 inside.
+Yard sale in Port Gellhorn: blue house, US flag, on a guitar case by the couch.
 
-💰 About $2,500 in all with the safe
+🏷️ Listed as "Genuine Cowboy Hat"
+🔓 Appears from Chapter 2
+👕 Jason and Lucia can both wear it
 
 Full guide: gta6info (link in bio)
 
-#GTA6 #ViceCity
+#GTA6 #RDR2
