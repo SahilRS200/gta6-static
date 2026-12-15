@@ -37,7 +37,7 @@ Ten are in every copy; the eleventh is an Ultimate Edition bonus. Both sources a
 - Freedom Tattoo, Port Gellhorn — Stick & Poke
 
 **Ultimate Edition only**
-- Electric Fang Tattoo, Stockyard (Vice City) — open from Chapter 1, with over 50 designs by the art collective FAILE; more designs arrive in Chapter 4 with the "Vice City Style" bonus ([when each Ultimate bonus unlocks →](/news/gta-6-ultimate-edition-bonuses-unlock-chapters/)).
+- Electric Fang Tattoo, Stockyard (Vice City) — open from Chapter 1, with over 50 designs by the art collective FAILE; more designs arrive in Chapter 4 with the "Vice City Style" bonus ([when each Ultimate bonus unlocks →](/news/gta-6-ultimate-edition-bonuses-unlock-chapters/)). Its arcade machine also unlocks a secret back tattoo and a T-shirt ([how →](/news/gta-6-electric-fang-tattoo-arcade-secret-butterfly-tattoo/)).
 
 ## What it costs
 
