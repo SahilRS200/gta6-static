@@ -1,14 +1,14 @@
 ---
-slot: 2026-12-15T18:38:00+05:30
-source: /news/gta-6-manure-spreader-tractor-rob-jewelry-store-trick/
+slot: 2026-12-15T22:36:00+05:30
+source: /news/gta-6-secret-warehouse-bluegrass-free-weapons-body-armor/
 ---
-GTA 6 players are robbing jewellery stores with... manure 💩
+Free guns behind a blue door in GTA 6? 🔫
 
-Park a manure spreader at the door, hit Manure Spray, and guards run out.
+A hidden Bluegrass warehouse holds 11 free guns plus body armour, restocked daily.
 
-🚜 Tractor: near Starlet Motel, Chapter 2+
-🏦 Bank guards stay put
+🔄 Switch Jason/Lucia at the door to open it
+⚠️ May not work in Chapter 4
 
 Full guide: gta6info (link in bio)
 
-#GTA6 #GTAVI
+#GTA6 #PS5
