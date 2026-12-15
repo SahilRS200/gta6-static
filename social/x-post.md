@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-15T08:36:00+05:30
-source: /news/gta-6-arthur-morgan-hat-rdr2-easter-egg-port-gellhorn-yard-sale/
+slot: 2026-12-15T12:36:00+05:30
+source: /news/gta-6-free-legendary-weapons-chapter-1-assassin-pistol-smuggler-shotgun/
 ---
-Arthur Morgan's hat is in GTA 6. For just $35 🤠
+Skip Ammu-Nation. 3 legendary guns are free in GTA 6's Chapter 1 🔫
 
-Yard sale in Port Gellhorn: blue house, US flag, on a guitar case by the couch.
+🤫 Silenced Assassin Nipper .38
+💥 Smuggler Gorse 425 shotgun
+🎯 Kingfishers W-22 rifle, suppressed
 
-🏷️ Listed as "Genuine Cowboy Hat"
-🔓 Appears from Chapter 2
-👕 Jason and Lucia can both wear it
+First two: Permit Keys. Rifle: Wetman Bay.
 
 Full guide: gta6info (link in bio)
 
-#GTA6 #RDR2
+#GTA6 #PS5
