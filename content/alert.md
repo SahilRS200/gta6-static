@@ -1,6 +1,6 @@
 ---
-updated: 2026-12-14T20:37:00+05:30
-text: On Xbox? Microsoft is lifting the wrongful GTA 6 achievement bans, but auto-uploaded clips can still get you suspended, so turn auto-upload off.
+updated: 2026-12-17T00:37:00+05:30
+text: On Xbox? Some players were restricted again over GTA 6's Chapter 2 achievement, so turn off activity feed sharing and clip auto-upload.
 link: /news/gta-6-xbox-ban-auto-upload-clips-turn-off/
 label: How to stay safe
 ---

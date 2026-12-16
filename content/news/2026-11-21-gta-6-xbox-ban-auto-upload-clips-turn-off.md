@@ -1,12 +1,13 @@
 ---
 title: GTA 6 Xbox Ban? Microsoft Reverses Chapter 2 Achievement Bans; Auto-Uploaded Clips Still a Risk
-description: Microsoft says GTA 6 Chapter 2 achievement bans on Xbox were a mistake and is lifting them. Clip bans are still possible: set Capture & share to Don't upload.
+description: Microsoft is lifting wrongful GTA 6 Chapter 2 achievement bans on Xbox, but new restrictions were reported on 15 Dec. Turn off activity feed sharing and set uploads to Don't upload.
 date: 2026-11-21T14:37:00+05:30
-updated: 2026-12-14T12:36:00+05:30
+updated: 2026-12-17T00:36:00+05:30
 tags: [xbox, ban, settings, photo-mode, bugs, achievements]
 type: fix
 status: workaround
 sources:
+  - ComicBook — Unbanned GTA 6 players on Xbox locked out again despite Microsoft working on the problem | https://comicbook.com/gaming/news/unbanned-gta-6-players-on-xbox-locked-out-again-despite-microsoft-working-on-the-problem-how-to-prevent-a-ban/
   - Windows Central — Xbox is banning users over a GTA 6 achievement (update: Microsoft responds, bans being fixed) | https://www.windowscentral.com/gaming/xbox/xbox-is-banning-users-for-no-reason-this-time-for-a-gta-6-achievement-update
   - XDA — GTA 6 has an achievement so profane that Xbox's auto-mod accidentally banned players for it | https://www.xda-developers.com/gta-6-achievement-ban/
   - Pure Xbox — GTA 6 players warned to turn off auto-uploads or risk getting banned on Xbox | https://www.purexbox.com/news/2026/11/gta-6-players-warned-to-turn-off-auto-uploads-or-risk-getting-banned-on-xbox
@@ -16,6 +17,12 @@ sources:
   - VGC — Xbox confirms it's banning Baldur's Gate 3 players who auto-upload sex clips (2024) | https://www.videogameschronicle.com/news/xbox-confirms-its-banning-baldurs-gate-3-players-who-auto-upload-sex-clips
 ---
 **Playing GTA 6 on Xbox Series X/S? Turn off automatic capture uploads before your next session.** Players are reporting **two-day Xbox suspensions** after their GTA 6 clips and screenshots were uploaded to Xbox's servers on their own and flagged under its content rules, Pure Xbox reports ([Pure Xbox](https://www.purexbox.com/news/2026/11/gta-6-players-warned-to-turn-off-auto-uploads-or-risk-getting-banned-on-xbox)). PS5 players aren't affected by this.
+
+## Update, 17 December: some players restricted again
+
+- **The fix isn't complete yet.** Microsoft began lifting the wrongful suspensions on 14 December, but The Verge's Tom Warren reported a **new restriction tied to the same achievement on 15 December**, ComicBook reports ([ComicBook](https://comicbook.com/gaming/news/unbanned-gta-6-players-on-xbox-locked-out-again-despite-microsoft-working-on-the-problem-how-to-prevent-a-ban/)).
+- **Stop it at the source:** press the Xbox button, go to **Profile & system > Settings > Preferences > Activity feed** and turn off automatic sharing of achievements, then limit who can see your activity in privacy settings ([ComicBook](https://comicbook.com/gaming/news/unbanned-gta-6-players-on-xbox-locked-out-again-despite-microsoft-working-on-the-problem-how-to-prevent-a-ban/)).
+- **Keep clip auto-upload off too** (steps below). Microsoft hasn't commented on the new reports.
 
 ## Update, 14 Dec (afternoon): Microsoft says the achievement bans were a mistake
 
