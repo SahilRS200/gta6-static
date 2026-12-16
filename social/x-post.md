@@ -1,14 +1,14 @@
 ---
-slot: 2026-12-15T22:36:00+05:30
-source: /news/gta-6-secret-warehouse-bluegrass-free-weapons-body-armor/
+slot: 2026-12-16T08:37:00+05:30
+source: /news/gta-6-backyard-wrestling-gentrifier-hamlet-luchador-mask/
 ---
-Free guns behind a blue door in GTA 6? 🔫
+GTA 6 has a secret backyard wrestling match 🤼
 
-A hidden Bluegrass warehouse holds 11 free guns plus body armour, restocked daily.
+Hamlet, SW of Vice City. Beat The Gentrifier, take his luchador mask.
 
-🔄 Switch Jason/Lucia at the door to open it
-⚠️ May not work in Chapter 4
+🥫 Throw junk at his trailer to start, don't shoot
+⚠️ Dodge his top-rope dive or you lose
 
 Full guide: gta6info (link in bio)
 
-#GTA6 #PS5
+#GTA6 #ViceCity

@@ -2,10 +2,11 @@
 title: GTA 6 PC Port Takedowns Hit 13,892 GitHub Repos — and Take-Two's Own Notices Hint at a PC Version
 description: Take-Two's 22 DMCA notices have now removed 13,892 'GTA 6 PC port' repos from GitHub, and its notices speak of a PC version before its own release. No PC version is announced; PC downloads are fake.
 date: 2026-12-02T12:37:00+05:30
-updated: 2026-12-04T22:38:00+05:30
+updated: 2026-12-16T08:37:00+05:30
 tags: [pc, scam, india, leaks, malware]
 type: news
 sources:
+  - VGTimes — Take-Two seeks to disable 12 GitHub repositories tied to GTA 6 PC port | https://vgtimes.com/gaming-news/177966-take-two-seeks-to-disable-12-github-repositories-tied-to-gta-6-pc-port.html
   - PC Games Hardware — GTA 6 auf PC: Take-Two lässt nun auch Xbox-Projekte sperren (13,892 repositories, 22 notices) | https://www.pcgameshardware.de/GTA-6-Spiel-55239/News/PC-14000-Repositorys-gesperrt-Xbox-Projekte-1561854/
   - PC Games — Take-Two will beim PC-Release von GTA 6 Erster sein (more than 10,000 repositories blocked) | https://www.pcgames.de/GTA-6-Spiel-55239/News/Take-Two-GitHub-Loeschungen-PC-Ports-1561713/
   - Notebookcheck — Take-Two's own takedown notices all but confirm GTA VI is coming to PC | https://notebookcheck.net/Take-Two-s-own-takedown-notices-all-but-confirm-GTA-VI-is-coming-to-PC.1467195.0.html
@@ -15,6 +16,12 @@ sources:
   - Rockstar Games — Grand Theft Auto VI (platforms) | https://www.rockstargames.com/VI
 ---
 Seen a "GTA 6 PC port" on GitHub, Telegram or YouTube? Take-Two has just pulled most of them down. Its **11 DMCA notices, dated 1 December**, led to roughly **7,800 GitHub repositories** being removed, XDA Developers reports ([XDA](https://www.xda-developers.com/rockstars-biggest-gta-6-dmca-takedown-yet-wipes-7800-pc-ports-off-github/)). GTA 6 is still only on **PS5 and Xbox Series X/S** ([Rockstar](https://www.rockstargames.com/VI)).
+
+## Update, 16 December: another notice, aimed at LARP and Foxhound
+
+- **Take-Two filed a new DMCA notice, published by GitHub on 15 December,** asking it to disable **12 more repositories and all their forks**, VGTimes reports ([VGTimes](https://vgtimes.com/gaming-news/177966-take-two-seeks-to-disable-12-github-repositories-tied-to-gta-6-pc-port.html)).
+- **The biggest targets are two ports that survived earlier waves:** LARP, with more than **1,600 forks**, and Foxhound, with more than 500 ([VGTimes](https://vgtimes.com/gaming-news/177966-take-two-seeks-to-disable-12-github-repositories-tied-to-gta-6-pc-port.html)).
+- **"Bring your own files" doesn't get them off the hook,** Take-Two argues: the projects still rebuild leaked PS5 and Xbox builds into an unauthorised PC version ([VGTimes](https://vgtimes.com/gaming-news/177966-take-two-seeks-to-disable-12-github-repositories-tied-to-gta-6-pc-port.html)). Still no official PC version or date ([Rockstar](https://www.rockstargames.com/VI)).
 
 ## Update, 4 December (night): a third wave, 13,892 repos in all
 
