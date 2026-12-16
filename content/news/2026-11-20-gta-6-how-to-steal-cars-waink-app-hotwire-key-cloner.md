@@ -46,7 +46,7 @@ If the police recognise your car, switch cars or get a respray. In a chase, an u
 
 **Updated 28 November:** a stolen car isn't yours until you register it. A registered car joins your collection for good: it won't vanish if it's wrecked or impounded, and Scooter Bros can bring it back for a fee ([Beebom](https://beebom.com/gta-6-register-car/)).
 
-- **When it unlocks:** not in Chapter 1. Registration opens in **Chapter 2**, after the introductory mission with **Moses** in Port Gellhorn, which also unlocks the Waink app, Scooter Bros and the Slim Jim. **Your first registration with Moses is free.**
+- **When it unlocks:** not in Chapter 1. Registration opens in **Chapter 2**, after the introductory mission with **Moses** in Port Gellhorn, which also unlocks the Waink app, Scooter Bros and the Slim Jim. **Your first registration with Moses is free.** (Glitch: one player used that free registration on an armoured car. [Tank glitch →](/news/gta-6-tank-glitch-register-ridgway-armored-car-moses/))
 - **Cars with no tracker:** scan with Waink, steal it, drive to Moses' garage at **Watkins Auto Parts** in Port Gellhorn, respray it if you like, choose **Register**, check the fee and confirm.
 - **Cars with a standard tracker:** Pay 'n' Spray can register them from **Chapter 3**. **Advanced-tracker** cars come later, in Chapter 4.
 - **No space left?** There's no "unregister" button. Sell a car from the **Stored Vehicles** tab at Pay 'n' Spray or Moses to free a slot ([Beebom](https://beebom.com/gta-6-register-car/)). More garages: [property guide](/news/gta-6-buy-property-garages-prices-real-estate-app/).

@@ -2,9 +2,11 @@
 title: GTA 6 Free Tank — How to Find the Secret President's Bunkers, All the Codes, and Two Legendary Guns
 description: GTA 6 free tank guide: talk to Jose Bermudez at Friends of Freedom in Vice City, open the Sharktooth Island bunker with 010317, safe 2975, then the Big Pine bunker with 085355.
 date: 2026-11-26T05:38:00+05:30
+updated: 2026-12-17T02:36:00+05:30
 tags: [guide, easter-eggs, weapons, vehicles, side-missions]
 type: guide
 sources:
+  - Dexerto — GTA 6 glitch lets players register a tank | https://www.dexerto.com/gta/gta-6-glitch-lets-players-register-a-tank-and-they-can-even-customize-it-3437273/
   - Beebom — How to get a free tank in GTA 6 (secret bunker location) | https://beebom.com/gta-6-free-tank-secret-bunker-location/
   - Khel Now — GTA 6 secret bunker location, how to unlock a free tank | https://khelnow.com/gaming/gta-6-secret-bunker-free-tank-guide-202611
 ---
@@ -28,6 +30,8 @@ Yes, GTA 6 hides a **tank you can drive away for free**, plus two **Legendary we
 
 ## Can you keep the tank?
 
-Sort of. Beebom says it's fast, has a mounted turret, and **comes back to the bunker if you lose it**, because the door stays open. But you **can't register it** as your own vehicle, so you can't store it in a garage. Expect a heavy police response if you take it into Vice City. [How heat works →](/news/gta-6-wanted-level-heat-system-explained/)
+Sort of. Beebom says it's fast, has a mounted turret, and **comes back to the bunker if you lose it**, because the door stays open. But you **can't register it** as your own vehicle, so you can't store it in a garage. Expect a heavy police response if you take it into Vice City.
+
+**Update, 17 December:** a player has registered a different military vehicle, the turreted **Hauners Ridgway** armoured car, with a garage-shutter glitch during Moses' Chapter 2 mission ([Dexerto](https://www.dexerto.com/gta/gta-6-glitch-lets-players-register-a-tank-and-they-can-even-customize-it-3437273/)). [How the tank glitch works →](/news/gta-6-tank-glitch-register-ridgway-armored-car-moses/) [How heat works →](/news/gta-6-wanted-level-heat-system-explained/)
 
 Related: [Steal a fighter jet from Mile Zero Air Station →](/news/gta-6-fighter-jet-military-base-mile-zero-how-to-steal/) · [Freddie Gibbs' Doomsday Compound bunker →](/news/gta-6-freddie-gibbs-doomsday-compound-bunker-break-in/) · [Ghost ship and Cursed Knife →](/news/gta-6-ghost-ship-cursed-knife-st-lucia-lighthouse/) · [Weapons guide →](/news/gta-6-weapons-guide-ammu-nation-buy-store-recover-guns/)
