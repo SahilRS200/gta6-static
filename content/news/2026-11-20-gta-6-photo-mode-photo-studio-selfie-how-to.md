@@ -51,3 +51,5 @@ The phone camera unlocks a little later, once you take control of Jason.
 On Xbox, turn off automatic capture uploads first: players report [2-day suspensions over auto-uploaded GTA 6 clips](/news/gta-6-xbox-ban-auto-upload-clips-turn-off/).
 
 Related: [first-hours settings and tips](/news/gta-6-first-hours-tips-settings/) · [first-person mode and camera options](/news/gta-6-first-person-mode-camera-options/) · [all guides](/guides/)
+
+Also: GTA 6 hides a DSLR camera you can take from a civilian; it zooms but can't shoot photos. [How to get it →](/news/gta-6-hidden-dslr-camera-how-to-get-zoom/)

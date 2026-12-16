@@ -1,16 +1,15 @@
 ---
-slot: 2026-12-16T12:37:00+05:30
-source: /news/gta-6-wanted-level-heat-system-explained/
+slot: 2026-12-16T18:37:00+05:30
+source: /news/gta-6-hidden-dslr-camera-how-to-get-zoom/
 ---
-5 stars and nowhere to run in GTA 6? Try the water 🌊
+GTA 6 never tells you this: you can steal a DSLR camera 📷
 
-Drive into the water, ditch the car, swim under to the far shore.
+Knock one out of a civilian's hands, pick it up, and it's yours for good.
 
-Then:
-👕 Change clothes
-🕶️ Put on glasses
-⚠️ Five stars only, six won't let go
+🔍 Zooms on far-off spots
+❌ Can't take photos
+📱 Selfies still need your phone
 
-How to lose the cops: gta6info (link in bio)
+How: gta6info (link in bio)
 
-#GTA6 #PS5
+#GTA6 #GTAVI

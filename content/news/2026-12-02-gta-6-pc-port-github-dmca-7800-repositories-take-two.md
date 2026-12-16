@@ -53,3 +53,5 @@ Seen a "GTA 6 PC port" on GitHub, Telegram or YouTube? Take-Two has just pulled 
 - **There is no official GTA 6 on PC.** Rockstar hasn't announced a PC date. [What we know about PC →](/news/gta-6-pc-release-date-gta-5-steam-players-rise/)
 - **Don't download "PC ports" or "leaked builds".** They are unofficial, built from leaked files, and the same "GTA 6 PC" bait is used to spread malware. [How to spot the scams →](/news/gta-6-free-download-apk-scam-warning/) · [Why the leaked Xbox build isn't safe →](/news/gta-6-xbox-build-leak-cyberleek-209gb-november-23/)
 - **Want to play now in India?** It's ₹5,999 on PS5 and Xbox. [Price and where to buy →](/gta-6-price-in-india/) · [Everything for Indian players →](/gta-6-india/)
+
+Related: [Save Garage, the GTA 6 save editor that could risk a PSN ban →](/news/gta-6-save-garage-save-editor-ps5-ban-risk/)
