@@ -1,15 +1,13 @@
 ---
-slot: 2026-12-16T18:37:00+05:30
-source: /news/gta-6-hidden-dslr-camera-how-to-get-zoom/
+slot: 2026-12-16T22:37:00+05:30
+source: /news/gta-6-van-storage-glitch-10-slot-trunk-any-car/
 ---
-GTA 6 never tells you this: you can steal a DSLR camera 📷
+A supercar with a van's trunk? GTA 6 allows it 🚗
 
-Knock one out of a civilian's hands, pick it up, and it's yours for good.
+A switch glitch moves a van's 10 storage slots onto almost any car. Game Rant made about $95,000 in under 10 minutes with it.
 
-🔍 Zooms on far-off spots
-❌ Can't take photos
-📱 Selfies still need your phone
+💾 Save first, a patch may kill it
 
-How: gta6info (link in bio)
+Steps: gta6info (link in bio)
 
-#GTA6 #GTAVI
+#GTA6 #ViceCity
