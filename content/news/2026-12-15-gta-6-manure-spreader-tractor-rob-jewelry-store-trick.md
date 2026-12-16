@@ -35,4 +35,4 @@ You need the spreader trailer, not just a tractor: a plain tractor won't give yo
 
 Save in a manual slot before you try it. [How saving works →](/news/gta-6-how-to-save-manual-save-crash-lost-progress/)
 
-More ways to get paid: [Yasmani's Jewelry Jobs and safe codes](/news/gta-6-yasmani-jewelry-jobs-safe-codes-snap-gun/) · [rob ATMs with a winch](/news/gta-6-how-to-rob-atms-winch-dye-pack-jammer/) · [Guides hub](/guides/)
+More ways to get paid: [give a fast car a 10-slot trunk (van glitch)](/news/gta-6-van-storage-glitch-10-slot-trunk-any-car/) · [Yasmani's Jewelry Jobs and safe codes](/news/gta-6-yasmani-jewelry-jobs-safe-codes-snap-gun/) · [rob ATMs with a winch](/news/gta-6-how-to-rob-atms-winch-dye-pack-jammer/) · [Guides hub](/guides/)

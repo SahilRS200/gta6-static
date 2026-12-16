@@ -1,14 +1,15 @@
 ---
 title: GTA 6 Relationship Meter Explained — Jason and Lucia's 4 Levels, How to Raise It and What Neglect Costs
-description: GTA 6 rates Jason and Lucia's relationship in 4 levels. Missions, texts and hanging out raise it, neglect lowers it, and after the story it locks with a padlock so it can't drop.
+description: GTA 6 rates Jason and Lucia's relationship in 4 levels. Missions, texts, tattoos and a loan-store glitch raise it, neglect lowers it, and after the story it locks so it can't drop.
 date: 2026-11-20T10:38:00+05:30
-updated: 2026-12-03T22:38:00+05:30
+updated: 2026-12-16T20:36:00+05:30
 tags: [relationship, tips, beginner, guide]
 type: guide
 sources:
   - TheGamer — GTA 6 locks Jason and Lucia's relationship after you beat the story | https://www.thegamer.com/gta-6-jason-lucia-relationship-status-lock-postgame-mechanic/
   - VGC — GTA 6 Jason and Lucia relationship levels explained | https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/
   - GTA Boom — How the GTA 6 romance works, from Rockstar's Edge interview | https://www.gtaboom.com/edge-interview-breaks-down-how-the-gta-6-romance-works-f036
+  - Screen Rant — GTA 6 trick maxes out Jason and Lucia's relationship in minutes | https://screenrant.com/gta-6-max-jason-lucia-relationship-easy/
   - Newsweek — GTA 6 players react to the relationship focus | https://www.newsweek.com/gta-6-players-complain-as-prostitution-dropped-from-series-12739759
 ---
 GTA 6 doesn't just track your wanted level and your cash: it also tracks how well **Jason and Lucia** are getting on. Here's how the relationship meter works, spoiler-free, and the easy habits that keep it high.
@@ -35,10 +36,14 @@ VGC's one-line rule: **do as much together as possible.**
 - **Crime counts too:** a clean robbery or a successful escape from the cops lifts it ([VGC](https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/)). Rockstar co-studio head Rob Nelson told Edge that beach walks, gym sessions and drives together all build closeness ([GTA Boom](https://www.gtaboom.com/edge-interview-breaks-down-how-the-gta-6-romance-works-f036)).
 - **Carve your initials:** take both of them, plus a knife, to the Old Goliath tree in north-west Ambrosia and carve "J+L" into the trunk for a noticeable bump. [Where and how →](/news/gta-6-old-goliath-tree-carve-initials-relationship-boost/)
 
+- **The fast (glitchy) way: the La Perle loan store.** Screen Rant (16 December) found that robbing the loan store in La Perle without hurting anyone gives a relationship boost, and repeating the exit keeps giving one: go in through the back door, shoot out the camera, rob the safe, leave the way you came, run a short way off, then run back in through the back door and out again, over and over. Each repeat adds a heart, it says. It's a glitch, so Rockstar may patch it ([Screen Rant](https://screenrant.com/gta-6-max-jason-lucia-relationship-easy/)). [How to rob a store →](/news/gta-6-how-to-rob-a-store-safe-code-cameras-escape/)
+- **Get tattoos for each other** at the Black Spot parlour in Vice Beach; Screen Rant calls it a big boost.
+
 Quick extras from our [19 hidden features](/news/gta-6-tips-hidden-features-spoiler-free/): buying clothes for your partner and taking a shower also help.
 
 ## What neglect costs
 
+- **Some habits cost points:** Screen Rant says late nights out, bank robberies and stealing premium cars on Starfish Island can lower it ([Screen Rant](https://screenrant.com/gta-6-max-jason-lucia-relationship-easy/)).
 - **Ignore the other character for too long and the meter drops.** The game warns you, but it never forces you to fix it ([VGC](https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/)).
 - **A strong relationship keeps things open:** VGC says it keeps some dialogue and mission options available and that it matters later in the story. At the bottom level the two grow distant.
 - **Switching characters isn't neglect on its own,** but long stretches apart are. Here's [how to switch between Jason and Lucia](/news/gta-6-how-to-switch-between-jason-and-lucia/).
