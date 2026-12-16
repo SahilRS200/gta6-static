@@ -1,14 +1,16 @@
 ---
-slot: 2026-12-16T08:37:00+05:30
-source: /news/gta-6-backyard-wrestling-gentrifier-hamlet-luchador-mask/
+slot: 2026-12-16T12:37:00+05:30
+source: /news/gta-6-wanted-level-heat-system-explained/
 ---
-GTA 6 has a secret backyard wrestling match 🤼
+5 stars and nowhere to run in GTA 6? Try the water 🌊
 
-Hamlet, SW of Vice City. Beat The Gentrifier, take his luchador mask.
+Drive into the water, ditch the car, swim under to the far shore.
 
-🥫 Throw junk at his trailer to start, don't shoot
-⚠️ Dodge his top-rope dive or you lose
+Then:
+👕 Change clothes
+🕶️ Put on glasses
+⚠️ Five stars only, six won't let go
 
-Full guide: gta6info (link in bio)
+How to lose the cops: gta6info (link in bio)
 
-#GTA6 #ViceCity
+#GTA6 #PS5

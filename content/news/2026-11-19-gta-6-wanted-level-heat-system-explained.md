@@ -2,7 +2,7 @@
 title: GTA 6 Wanted Level Explained — 6 Stars, What the Red Icons Mean, and How to Lose the Cops
 description: GTA 6 has six wanted stars, and police remember your outfit, car and partner. What the stars and red icons mean, how to shake the heat, and the portal and bunker that wipe six stars.
 date: 2026-11-19T11:37:00+05:30
-updated: 2026-12-13T18:37:00+05:30
+updated: 2026-12-16T12:37:00+05:30
 tags: [guide, gameplay, tips, police]
 type: guide
 sources:
@@ -12,6 +12,7 @@ sources:
   - VGTimes — GTA 6's six-star wanted level takes extreme violence to trigger | https://vgtimes.com/gaming-news/175224-gta-6s-six-star-wanted-level-takes-extreme-violence-to-trigger.html
   - Beebom — GTA 6 players escape the six-star wanted level | https://beebom.com/gta-6-players-escape-six-star-wanted-level/
   - Dexerto — Japanese VTuber actually escapes GTA 6's impossible 6-star Wanted level | https://www.dexerto.com/gta/japanese-vtuber-actually-escapes-gta-6s-impossible-6-star-wanted-level-3431071/
+  - PlayStation LifeStyle — GTA 6 player escapes a five-star wanted level with an underwater trick | https://playstationlifestyle.net/2026/12/15/gta-6-player-escapes-five-star-wanted-level-underwater-trick
 ---
 Getting chased already? GTA 6's police work differently from GTA V. In the old game, cops forgot you the moment the stars faded. In GTA 6 they **remember what they saw**: your clothes, your car, and whether Jason and Lucia were together. Here's how it works, without story spoilers.
 
@@ -50,6 +51,7 @@ Icons under the stars show what police know: **a weapon**, **your physical descr
 4. **Split up.** Separating Jason and Lucia clears the duo icon.
 5. **Don't escalate.** More violence during the chase raises your stars ([Dexerto](https://www.dexerto.com/wikis/gta-6/wanted-system-explained/)).
 6. **Repaint.** A Pay 'n' Spray respray helps the cops ease off ([GameSpot](https://www.gamespot.com/reviews/grand-theft-auto-6-review/)). Planning a job? See [how to rob a store and get away](/news/gta-6-how-to-rob-a-store-safe-code-cameras-escape/).
+7. **Swim for it (new, 15 December).** A clip shared on X on 14 December shows a player shaking a **five-star** chase by driving into the water, leaving the car and swimming underwater to the far shore, coming up only for air. Back on land, a change of clothes and a pair of glasses finished the job and the game showed "Escape Successful". It's a five-star trick only: at six stars police and the military keep coming. How long you can stay under depends on your lung capacity, and watch for sharks ([PlayStation LifeStyle](https://playstationlifestyle.net/2026/12/15/gta-6-player-escapes-five-star-wanted-level-underwater-trick)).
 
 Players have also found a bug that stops the cops noticing you at all. It's fiddly and will probably be patched: [the drone-race god mode glitch →](/news/gta-6-god-mode-glitch-drone-race-cops-ignore-you/)
 
