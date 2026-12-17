@@ -1,8 +1,8 @@
 ---
-title: GTA 6 Money Glitch After Patch 1.003.001 — Stash Bag Drop Trick Fixed, New Hand Over Bag Trick Doubles Cash
-description: GTA 6 money glitch after update 1.003.001: the crouch-and-drop stash bag trick no longer works, but handing a bag to your partner twice from cover doubles its value.
+title: GTA 6 Money Glitch After Patch 1.003.001 — Swamp Drug Bricks Respawn for $3,600 a Trip, Handover Trick Doubles Bags
+description: GTA 6 money glitch after update 1.003.001: drug bricks in a wrecked car at Cottonmouth Lake respawn, about $3,600 a trip, and handing a stash bag over twice doubles it.
 date: 2026-11-21T16:38:00+05:30
-updated: 2026-12-10T10:37:00+05:30
+updated: 2026-12-17T06:36:00+05:30
 tags: [money, glitch, tips, guide, progress, patch]
 type: guide
 sources:
@@ -18,8 +18,21 @@ sources:
   - Notebookcheck — New GTA 6 update leaves infinite money glitch untouched | https://www.notebookcheck.net/New-GTA-6-update-leaves-infinite-money-glitch-untouched.1457986.0.html
   - VGTimes — GTA 6 money-duplication glitch still works after latest update | https://vgtimes.com/gaming-news/176286-gta-6-money-duplication-glitch-still-works-after-latest-update.html
   - ComicBook.com — GTA 6 players find another infinite money glitch | https://comicbook.com/gaming/news/gta-6-players-find-another-infinite-money-glitch-and-its-the-best-one-so-far/
+  - ComicBook.com — GTA 6 players found a new infinite spawn money glitch | https://comicbook.com/gaming/news/gta-6-players-found-a-new-infinite-spawn-money-glitch-where-to-go-how-to-do-it/
+  - Game Rant — GTA 6 players have found yet another infinite money glitch | https://gamerant.com/gta-6-infinite-money-glitch/
   - Kotaku — There's an infinite money glitch in GTA 6, but many players are refusing to use it | https://kotaku.com/gta-6-infinite-money-glitch-how-to-rockstar-games-ps5-2000758907
 ---
+**Update, 17 December: a swamp car that keeps refilling.** The newest trick needs no timing at all. In the swamp by **Cottonmouth Lake, near Key Lento**, a rusty wrecked car sits in the water with **three drug bricks** in its trunk, and they **respawn every time you walk away and come back**. ComicBook.com puts each brick at about **$1,200, so roughly $3,600 a trip** ([ComicBook.com](https://comicbook.com/gaming/news/gta-6-players-found-a-new-infinite-spawn-money-glitch-where-to-go-how-to-do-it/), 14 December). Game Rant says it **still works after the 8 December update** and calls it almost the same as an earlier Hamlet glitch that was reportedly patched quickly ([Game Rant](https://gamerant.com/gta-6-infinite-money-glitch/), 15 December).
+
+1. **Bring a registered van**, the vehicle with the most storage. Steal one and register it, or call your own through the Scooter Bros app. [How to register a car →](/news/gta-6-how-to-steal-cars-waink-app-hotwire-key-cloner/)
+2. **Park about 200 feet from the wreck** and walk the rest.
+3. **Kill the alligators first.** ComicBook.com warns they can kill you in one hit and make you drop the loot; use Focus to spot them.
+4. **Open the wreck's trunk, carry the bricks to the van and stash them.**
+5. **Walk back: the bricks are there again.** Repeat until the van is full. A motorbike speeds up the trips, Game Rant says.
+6. **Fence it.** Bring your partner (Jason or Lucia) and have them sell while you keep collecting. Your bank still tops out at $2 million. [The bank limit →](/news/gta-6-buckme-bank-limit-cant-deposit-money-family-savings/)
+
+Similar loops have been patched within days, so make a manual save first and don't count on it after the next patch. Want a bigger trunk for it? [The van storage glitch →](/news/gta-6-van-storage-glitch-10-slot-trunk-any-car/)
+
 **Update, 10 December: the drop trick is dead, a new handover trick works.** VICE now reports the crouch-and-drop stash bag glitch **no longer works after update 1.003.001** (8 December): you can still drop and pick up the bag, but the loot doesn't grow ([VICE](https://www.vice.com/en/article/gta-6-update-1-003-001-money-glitch/)). Players found a replacement within a day, which VICE and games.gg wrote up on 9 December ([VICE](https://www.vice.com/en/article/gta-6-money-glitch-after-patch/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-new-money-glitch-after-patch-1-003-001/)):
 
 1. **Fill a stash bag** (marked bills, drugs or jewellery) and stand Jason and Lucia **next to the same car** or a low wall.

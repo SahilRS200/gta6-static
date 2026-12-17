@@ -25,4 +25,4 @@ Most fast cars in GTA 6 have a tiny trunk, so a big robbery haul means a slow va
 - **Why bother:** with the bigger trunk, Game Rant robbed several small jewelry stores back to back and made **about $95,000 in under ten minutes**. [How to rob a store →](/news/gta-6-how-to-rob-a-store-safe-code-cameras-escape/)
 - **It's an exploit, so Rockstar may patch it.** Do it on a save you don't mind, and make a manual save first. [How to save →](/news/gta-6-how-to-save-manual-save-crash-lost-progress/)
 
-Related: [Fastest cars and where to find them](/news/gta-6-fastest-cars-where-to-find-ruiner-nitrous-early/) · [The manure-spreader robbery trick](/news/gta-6-manure-spreader-tractor-rob-jewelry-store-trick/) · [GTA 6 in India](/gta-6-india/)
+Related: [Swamp money glitch that fills a van fast](/news/gta-6-money-glitch-red-barn-unlimited-cash/) · [Fastest cars and where to find them](/news/gta-6-fastest-cars-where-to-find-ruiner-nitrous-early/) · [The manure-spreader robbery trick](/news/gta-6-manure-spreader-tractor-rob-jewelry-store-trick/) · [GTA 6 in India](/gta-6-india/)
