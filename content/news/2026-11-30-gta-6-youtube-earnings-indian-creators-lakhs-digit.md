@@ -19,7 +19,7 @@ How much does an Indian YouTuber make from GTA 6? Digit asked mid-sized Indian g
 
 - **Ads pay little per view.** Creators quoted **₹10–100 per 1,000 views** for gaming videos, and much less for Shorts.
 - **Live streams pay best.** Super Chats and channel memberships on top of ads make streams more profitable than uploads alone, creators told Digit.
-- **The top end is far bigger.** India's biggest names, CarryMinati and Mythpat, pulled crore-scale views on launch day: see our [launch-stream rankings](/news/gta-6-india-gaming-cafes-booked-carryminati-mythpat-views/).
+- **The top end is far bigger.** India's biggest names, CarryMinati and Mythpat, pulled crore-scale views on launch day: see our [launch-stream rankings](/news/gta-6-india-gaming-cafes-booked-carryminati-mythpat-views/). Kapwing estimates Techno Gamerz has made about $249,900 from GTA 6 so far, 5th in the world: see [the top 20 GTA 6 creator earnings](/news/gta-6-creator-earnings-techno-gamerz-5th-carryminati-kapwing/).
 
 ## Starting your own GTA 6 channel?
 

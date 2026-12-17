@@ -1,13 +1,14 @@
 ---
-slot: 2026-12-16T22:37:00+05:30
-source: /news/gta-6-van-storage-glitch-10-slot-trunk-any-car/
+slot: 2026-12-17T08:37:00+05:30
+source: /news/gta-6-creator-earnings-techno-gamerz-5th-carryminati-kapwing/
 ---
-A supercar with a van's trunk? GTA 6 allows it 🚗
+5th in the world. India's Techno Gamerz has made about $249,900 from GTA 6 💰
 
-A switch glitch moves a van's 10 storage slots onto almost any car. Game Rant made about $95,000 in under 10 minutes with it.
+All from YouTube, Kapwing estimates.
 
-💾 Save first, a patch may kill it
+🇮🇳 CarryMinati is 13th at $78,617
+🥇 MrBeast leads at $414,375
 
-Steps: gta6info (link in bio)
+Full list: gta6info (link in bio)
 
-#GTA6 #ViceCity
+#GTA6 #IndianGaming

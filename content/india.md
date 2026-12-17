@@ -1,6 +1,6 @@
 ---
-updated: 2026-12-14T12:37:00+05:30
-headline: Two weeks into GTA 6, the PS5 is out of stock on Amazon India and Vijay Sales, PCQuest reports.
+updated: 2026-12-17T08:37:00+05:30
+headline: India's Techno Gamerz is the 5th-highest-earning GTA 6 creator in the world, about $249,900, Kapwing estimates.
 price: ₹5,999 Standard · ₹7,499 Ultimate on PlayStation Store India
 ---
 ## 🛒 Buy it
@@ -28,6 +28,7 @@ price: ₹5,999 Standard · ₹7,499 Ultimate on PlayStation Store India
 
 - **India has 2 of the world's 3 most-viewed GTA 6 launch streams on YouTube:** CarryMinati about 1.7 crore views, Mythpat about 1.57 crore, behind only IShowSpeed, Streams Charts says. [The ranking →](/news/gta-6-india-gaming-cafes-booked-carryminati-mythpat-views/)
 - **India's Mythpat has GTA 6's biggest single-channel live peak on GatorStreams' list:** 863,442 people watching at once on YouTube on 21 November, Cut.Pro reports. [The numbers →](/news/gta-6-streaming-record-twitch-5-million-viewers/)
+- **India's Techno Gamerz is GTA 6's 5th-biggest earner worldwide,** about $249,900 from YouTube, with CarryMinati 13th at $78,617, Kapwing estimates (Beebom). Not confirmed by the creators. [The top 20 →](/news/gta-6-creator-earnings-techno-gamerz-5th-carryminati-kapwing/)
 - **What GTA 6 pays Indian YouTubers:** creators told Digit they expect ₹50,000 to ₹1.5 lakh in month one, with sponsored streams at ₹70,000–80,000; ads pay only ₹10–100 per 1,000 views. [The numbers →](/news/gta-6-youtube-earnings-indian-creators-lakhs-digit/)
 - **Streaming on YouTube?** An Indian streamer's GTA 6 stream was stopped over a bikini, even with scenes blurred. Avoid nudity live, age-restrict uploads and dispute wrong music claims. [Stream without strikes →](/news/gta-6-youtube-strikes-copyright-claims-streamers-nudity-mute-music/)
 
