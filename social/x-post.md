@@ -1,14 +1,13 @@
 ---
-slot: 2026-12-17T12:38:00+05:30
-source: /news/gta-6-advanced-tips-guard-dogs-pet-snacks-gold-guns/
+slot: 2026-12-17T18:37:00+05:30
+source: /news/gta-6-ai-few-months-epic-games-coo-daniel-vogel-backlash/
 ---
-Stop shooting the guard dogs in GTA 6 🐕
+GTA 6 took Rockstar over a decade. Epic Games' COO says AI could build a game like it in "a few months" 🤖
 
-Buy Pet Snacks at a convenience store, hold L2, press Triangle. Dog calms down, no alarm.
+Players and devs are furious.
 
-🔫 Drop a gold gun to save it to your locker
-🚗 Crouch in your car to hide from cops
+Agree or disagree? 👇
 
-24 tips: gta6info (link in bio)
+The full row: gta6info (link in bio)
 
-#GTA6 #PS5
+#GTA6 #GTAVI
