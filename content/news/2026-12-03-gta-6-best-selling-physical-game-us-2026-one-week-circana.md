@@ -21,7 +21,7 @@ GTA 6's boxed edition has no disc, only a download code. It sold anyway. **After
 - **Biggest US boxed launch since 2023.** Circana says it is the biggest US physical launch, in both units and dollars, since *The Legend of Zelda: Tears of the Kingdom* in May 2023.
 - **One week of data.** The figure covers Circana's retail tracking for the week ending **21 November 2026**, so only the first three days after the 19 November launch. Circana didn't give a unit count.
 - **It took the crown from Zelda.** Before GTA 6, the year's best-selling US physical game was the *Ocarina of Time* remake, which launched on 5 November ([VGC](https://www.videogameschronicle.com/news/zelda-ocarina-of-time-remake-is-the-best-selling-physical-game-in-the-us-in-2026-so-far-passing-1-million-in-its-first-week/)).
-- **Full November results come on 17 December**, covering physical and digital sales ([Piscatella on Bluesky](https://bsky.app/profile/matpiscatella.bsky.social/post/3n3ozyams4c2i), [How To Video Game](https://howtovideogame.com/gaming-news-december-2-2026/)).
+- **Full November results came out on 17 December**, covering physical and digital sales: GTA 6 is the biggest US launch ever in dollar sales. [The full November report →](/news/gta-6-biggest-us-launch-history-circana-november-record/)
 
 ## No. 1 in Japan (two weeks running) and the UK
 
