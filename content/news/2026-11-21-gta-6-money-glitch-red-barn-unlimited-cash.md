@@ -1,5 +1,5 @@
 ---
-title: GTA 6 Money Glitch After Patch 1.003.001 — Swamp Drug Bricks Respawn for $3,600 a Trip, Handover Trick Doubles Bags
+title: GTA 6 Money Glitch After Patch 1.003.001: Swamp Drug Bricks, $3,600 a Trip
 description: GTA 6 money glitch after update 1.003.001: drug bricks in a wrecked car at Cottonmouth Lake respawn, about $3,600 a trip, and handing a stash bag over twice doubles it.
 date: 2026-11-21T16:38:00+05:30
 updated: 2026-12-17T06:36:00+05:30
