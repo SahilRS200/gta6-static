@@ -1,14 +1,14 @@
 ---
-slot: 2026-12-17T08:37:00+05:30
-source: /news/gta-6-creator-earnings-techno-gamerz-5th-carryminati-kapwing/
+slot: 2026-12-17T12:38:00+05:30
+source: /news/gta-6-advanced-tips-guard-dogs-pet-snacks-gold-guns/
 ---
-5th in the world. India's Techno Gamerz has made about $249,900 from GTA 6 💰
+Stop shooting the guard dogs in GTA 6 🐕
 
-All from YouTube, Kapwing estimates.
+Buy Pet Snacks at a convenience store, hold L2, press Triangle. Dog calms down, no alarm.
 
-🇮🇳 CarryMinati is 13th at $78,617
-🥇 MrBeast leads at $414,375
+🔫 Drop a gold gun to save it to your locker
+🚗 Crouch in your car to hide from cops
 
-Full list: gta6info (link in bio)
+24 tips: gta6info (link in bio)
 
-#GTA6 #IndianGaming
+#GTA6 #PS5
