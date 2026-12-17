@@ -25,4 +25,4 @@ Nobody official has said. Rockstar and Take-Two have never published a budget; o
 
 It's a small window into why GTA 6 took so long, and why some things didn't make it: Rockstar has also said tennis, cinemas and crawling were cut for time and quality. See [every feature Rockstar cut →](/news/gta-6-cut-features-tennis-cinemas-crawling-crafting-rockstar/)
 
-Related: [Rockstar nearly had a third protagonist →](/news/gta-6-third-protagonist-scrapped-rockstar-rob-nelson/) · [GTA 6 radio music reportedly cost $16 million →](/news/gta-6-radio-music-licensing-cost-16-million-ankler/) · [GTA 6 in India](/gta-6-india/)
+Related: [Epic COO says AI could make a GTA 6 in a few months →](/news/gta-6-ai-few-months-epic-games-coo-daniel-vogel-backlash/) · [Rockstar nearly had a third protagonist →](/news/gta-6-third-protagonist-scrapped-rockstar-rob-nelson/) · [GTA 6 radio music reportedly cost $16 million →](/news/gta-6-radio-music-licensing-cost-16-million-ankler/) · [GTA 6 in India](/gta-6-india/)

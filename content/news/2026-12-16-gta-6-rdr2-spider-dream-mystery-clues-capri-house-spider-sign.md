@@ -21,7 +21,7 @@ Red Dead Redemption 2's **Spider Dream Mystery**, a trail of spider carvings, we
 
 - **As sightseeing, yes.** Both spots are free to visit and need no mission.
 - **Don't expect a payout.** Whether Rockstar is laying real clues or teasing its easter egg hunters is still open ([Dexerto](https://www.dexerto.com/gta/red-dead-redemption-2s-biggest-mystery-continues-in-gta-6-as-new-clues-discovered-3434473/)).
-- **Want a mystery that pays?** [Crack the Evergreen Cabin code for $60,000 →](/news/gta-6-evergreen-cabin-code-7304-leonidan-supremacy-mystery/) or chase [the burning lighthouse radio message →](/news/gta-6-hidden-radio-message-circoloco-burning-lighthouse-mystery/)
+- **Want a mystery that pays?** [Crack the Evergreen Cabin code for $60,000 →](/news/gta-6-evergreen-cabin-code-7304-leonidan-supremacy-mystery/) or chase [the burning lighthouse radio message →](/news/gta-6-hidden-radio-message-circoloco-burning-lighthouse-mystery/) and [the Gliding Man fire towers →](/news/gta-6-gliding-man-mystery-fire-towers-shed-code-moreau-radio/)
 
 ## More Red Dead callbacks
 
