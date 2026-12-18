@@ -32,3 +32,5 @@ He also said the PS3 and Xbox 360 era limited how people and the police could re
 - **Your reputation matters too.** [How the criminal profile works →](/news/gta-6-criminal-profile-honor-system-irredeemable-explained/)
 
 Want to start the fight yourself? [How to slap NPCs →](/news/gta-6-how-to-slap-npcs-provoke-lucia-leg-choke/) · [Everything for Indian players →](/gta-6-india/)
+
+Punched back and got the stars yourself? [Why GTA 6 police ignore the NPC who started the fight →](/news/gta-6-police-arrest-you-for-self-defense-npc-starts-fight/)

@@ -66,3 +66,5 @@ Cops keep shooting your tyres out? The [Devil's Rope Gauntlet is bulletproof, an
 Locals pulling guns over a bump? [Rockstar explains why GTA 6 NPCs are so aggressive →](/news/gta-6-npcs-too-aggressive-rockstar-rob-nelson-explains/)
 
 Related: [Send a car off with nobody driving to distract the cops (L2 + R2, then double-tap Triangle) →](/news/gta-6-car-controls-shortcuts-radio-headlights-double-tap/)
+
+Got wanted stars for hitting back at an NPC who attacked you? [What players are reporting, and what to do →](/news/gta-6-police-arrest-you-for-self-defense-npc-starts-fight/)
