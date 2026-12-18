@@ -1,12 +1,12 @@
 ---
-updated: 2026-12-18T18:36:00+05:30
+updated: 2026-12-18T20:37:00+05:30
 headline: GTA 6 beaten in 21 hours 38 minutes: a new speedrun world record, 3 hours faster than the last best
-search: [techno gamerz, speedrun, mud club, xbox ban]
+search: [techno gamerz, speedrun, update, xbox ban]
 ---
 ## 🌍 Around the world
 
 - **New GTA 6 speedrun world record: 21h 38m.** EBen finished the game on PS5 on 16 December, about 3 hours faster than the previous verified best. Most players need 50+ hours. [The record →](/news/gta-6-speedrun-world-record-21-hours-38-minutes-any-percent/)
-- **No Christmas in Leonida.** Rockstar's snow event (17 Dec–6 Jan) is for GTA Online; viral GTA 6 snow clips are modded. [What's real →](/news/gta-6-snow-hidden-weather-game-files-modders-not-official/)
+- **No GTA 6 patch in 10 days.** After weekly fixes, the last update was 01.003.001 on 8 December and Rockstar has no date for the next. [What's still broken →](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/)
 
 ## 🔥 Hot in India
 

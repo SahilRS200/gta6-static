@@ -49,4 +49,4 @@ The fix for "clipping through the map when using the phone" has a side effect, I
 
 ## Before you update
 
-Make a manual save in a slot you won't overwrite. On PS5, highlight GTA VI and press **Options → Check for Update**; on Xbox, open **My games & apps → Manage → Updates**. Every patch so far is on [What's next](/whats-next/), open problems are on our [fixes page](/fixes/), and the [India hub](/gta-6-india/) has what matters for players here.
+Make a manual save in a slot you won't overwrite. On PS5, highlight GTA VI and press **Options → Check for Update**; on Xbox, open **My games & apps → Manage → Updates**. No newer patch yet: [why update 1.004 isn't out](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/). Every patch so far is on [What's next](/whats-next/), open problems are on our [fixes page](/fixes/), and the [India hub](/gta-6-india/) has what matters for players here.
