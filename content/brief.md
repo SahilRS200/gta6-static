@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-18T22:37:00+05:30
+updated: 2026-12-19T00:36:00+05:30
 headline: New GTA 6 money glitch works after the patch: a ladder doubles your stash bag, $450,000 in 2 minutes
 search: [money glitch, techno gamerz, update, speedrun]
 ---
@@ -14,7 +14,7 @@ search: [money glitch, techno gamerz, update, speedrun]
 
 ## 🛠️ Fix of the day
 
-- **No GTA 6 patch in 10 days.** The last update was 01.003.001 on 8 December; Rockstar has no date for the next. [What's still broken →](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/)
+- **No GTA 6 patch since 8 December.** The last update is still 01.003.001, 11 days ago; Rockstar has no date for the next. [What's still broken →](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/)
 - **On Xbox?** Turn off activity feed sharing and clip auto-upload so the Chapter 2 achievement can't get you restricted. [How →](/news/gta-6-xbox-ban-auto-upload-clips-turn-off/)
 
 ## 🌍 Around the world
