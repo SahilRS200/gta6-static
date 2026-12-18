@@ -1,21 +1,21 @@
 ---
-updated: 2026-12-18T04:37:00+05:30
-headline: GTA 6 is the biggest video game launch in US history, driving a record $7.14B November, Circana says
-search: [techno gamerz, circana, stranger things, gliding man]
+updated: 2026-12-18T08:38:00+05:30
+headline: No Christmas in Leonida: the snow is in GTA Online's holiday event (17 Dec–6 Jan), and GTA 6 has none
+search: [techno gamerz, christmas, vignette, circana]
 ---
 ## 🌍 Around the world
 
-- **Biggest US launch ever, says Circana.** GTA 6 beat every game in US history on launch dollar sales and was November's top seller on PS5 and Xbox. US spending hit a record $7.14 billion. [The numbers →](/news/gta-6-biggest-us-launch-history-circana-november-record/)
-- **Epic Games' COO says AI could build a GTA 6-scale game in months.** Players and developers called it disrespectful to Rockstar's decade of work. [The row →](/news/gta-6-ai-few-months-epic-games-coo-daniel-vogel-backlash/)
-
-## ✅ Try this today
-
-- **Find the Stranger Things cave in Manifest Canyon.** A hidden camp northeast of Port Gellhorn has an abandoned bike, tally marks and a purple Chrissie card. [How to get in →](/news/gta-6-stranger-things-cave-manifest-canyon-max-bike-chrissie-card/)
-- **Chase the Gliding Man after dark.** Four fire towers around Mount Kalaga hold ranger logbooks; Moreau's radio wakes up at night. [All 4 towers →](/news/gta-6-gliding-man-mystery-fire-towers-shed-code-moreau-radio/)
+- **The snow went to GTA Online, not GTA 6.** Rockstar's holiday event (17 Dec–6 Jan) covers old Los Santos; nothing is announced for Leonida, and viral snow clips are modded. [What's real →](/news/gta-6-snow-hidden-weather-game-files-modders-not-official/)
+- **Biggest US launch ever, says Circana.** GTA 6 topped every game in US history on launch dollar sales, and US November spending hit a record $7.14 billion. [The numbers →](/news/gta-6-biggest-us-launch-history-circana-november-record/)
 
 ## 🔥 Hot in India
 
 - **GTA 6's top-earning creators list has two Indians.** Techno Gamerz is 5th worldwide at about $249,900 and CarryMinati 13th, Kapwing estimates. [The top 20 →](/news/gta-6-creator-earnings-techno-gamerz-5th-carryminati-kapwing/)
+
+## ✅ Try this today
+
+- **Hate the dark screen edges?** There's no off switch, but Kotaku found going indoors removes the vignette and night softens it; speed and bright sun make it worse. [Settings that help →](/news/gta-6-hdr-washed-out-best-tv-settings-ps5-xbox/)
+- **Find the Stranger Things cave in Manifest Canyon.** An abandoned bike, tally marks and a purple Chrissie card hide northeast of Port Gellhorn. [How to get in →](/news/gta-6-stranger-things-cave-manifest-canyon-max-bike-chrissie-card/)
 
 ## 🛠️ Fix of the day
 

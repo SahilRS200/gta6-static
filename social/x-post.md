@@ -1,14 +1,15 @@
 ---
-slot: 2026-12-17T22:37:00+05:30
-source: /news/gta-6-biggest-us-launch-history-circana-november-record/
+slot: 2026-12-18T08:38:00+05:30
+source: /news/gta-6-snow-hidden-weather-game-files-modders-not-official/
 ---
-Biggest video game launch in US history: that's GTA 6, says Circana 🏆
+Waiting for snow in Leonida this Christmas? Don't ❄️
 
-US game spending hit a record $7.14B in November, up 31%.
+Rockstar's holiday event (17 Dec to 6 Jan) is for GTA Online. GTA 6 has nothing announced.
 
-Also:
-🎮 No. 1 on PS5 and Xbox for the month
+Viral snowy Vice City clips? Modded.
 
-Numbers: gta6info (link in bio)
+Real festive spot: the Christmas House in Key Lento 🎄
 
-#GTA6 #ViceCity
+gta6info (link in bio)
+
+#GTA6 #GTAOnline

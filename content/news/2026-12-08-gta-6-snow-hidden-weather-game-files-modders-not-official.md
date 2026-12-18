@@ -2,13 +2,21 @@
 title: GTA 6 Snow Is Hidden in the Game Files — Modders Switched It On, but Rockstar Hasn't Added It
 description: Clips of snow falling on Leonida are real modded footage: snow weather sits unused in GTA 6's files and modders turned it on. You can't get it in the normal game, and Rockstar is silent.
 date: 2026-12-08T16:36:00+05:30
+updated: 2026-12-18T08:38:00+05:30
 tags: [snow, weather, christmas, mods, gta-online]
 type: news
 sources:
   - Insider Gaming — GTA 6 snow weather showcased in clips online | https://insider-gaming.com/gta-6-snow-weather-showcased-online-clips/
   - ComicBook — GTA 6 snow weather first look | https://comicbook.com/gaming/news/gta-6-online-snow-weather/
+  - PCQuest — GTA Online holiday update, 17 December to 6 January | https://www.pcquest.com/gaming/gta-online-weekly-update-launches-for-december-17-to-january-6-2026-last-snow-event-before-gta-6-online-12917742
+  - GameBrief — Is there a GTA 6 Christmas event? | https://www.gamebrief.net/gta-6/gta-6-christmas-event-update-is-there-one
 ---
 If your feed is full of **snow on Vice City streets**, here's what you're looking at. The clips are real, but they are **modded**: snow weather is sitting unused inside GTA 6's files, and modders switched it on. In the normal game on PS5 or Xbox you will not see it, and Rockstar has said nothing about it. No story spoilers here.
+
+## Update, 18 December: the snow went to GTA Online, not GTA 6
+
+- **GTA Online's holiday event is live from 17 December to 6 January.** That's the GTA 5-era GTA Online in Los Santos, and Rockstar's announcement promises snowfall plus Snowball Deathmatch, free Snowball and Firework Launchers in the Gun Van, and a free Maibatsu MonstroCiti ([PCQuest](https://www.pcquest.com/gaming/gta-online-weekly-update-launches-for-december-17-to-january-6-2026-last-snow-event-before-gta-6-online-12917742), [GameBrief](https://www.gamebrief.net/gta-6/gta-6-christmas-event-update-is-there-one)).
+- **GTA 6 still has no Christmas event or snow.** GameBrief checked Rockstar's GTA VI Newswire and support pages on 15 December and found nothing announced for Leonida ([GameBrief](https://www.gamebrief.net/gta-6/gta-6-christmas-event-update-is-there-one)). Any "Leonida snow update" you see shared is unconfirmed.
 
 ## What the clips show
 
