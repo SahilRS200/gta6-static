@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-18T08:38:00+05:30
-source: /news/gta-6-snow-hidden-weather-game-files-modders-not-official/
+slot: 2026-12-18T12:37:00+05:30
+source: /news/gta-6-thrillbilly-mud-club-dirt-bike-races-unlock-payouts/
 ---
-Waiting for snow in Leonida this Christmas? Don't ❄️
+Want easy GTA 6 cash? Go dirt bike racing 🏁
 
-Rockstar's holiday event (17 Dec to 6 Jan) is for GTA Online. GTA 6 has nothing announced.
+The Thrillbilly Mud Club opens after Coffee Break in Chapter 2. A win pays $2,500.
 
-Viral snowy Vice City clips? Modded.
+Also:
+🥇 6 of the 13 gold race trials are here
+💡 Rent the Sanchez, it's faster
 
-Real festive spot: the Christmas House in Key Lento 🎄
+Guide: gta6info (link in bio)
 
-gta6info (link in bio)
-
-#GTA6 #GTAOnline
+#GTA6 #PS5
