@@ -25,7 +25,7 @@ Rubber banding works for you too. If you flip or get stuck, don't restart straig
 
 - **Boone Speedway elimination races:** the last cars get knocked out as the race goes on, so you have to push forward early instead of hanging back.
 - **Some story races** have scripted moments that no tactic changes ([VGTimes](https://vgtimes.com/gaming-news/176579-gta-6-players-say-slow-driving-makes-races-easier-to-win.html)).
-- **Thrillbillies (the dirt bike race):** you only need to beat **one** of Billy's crew, and losing doesn't fail the mission, it just pays less. Rent the faster Sanchez and steer clear of other riders: one collision can end your race, while AI pile-ups ahead of you can move you up ([VGC](https://www.videogameschronicle.com/guide/gta-6-thrillbillies-walkthrough/)).
+- **Thrillbillies (the dirt bike race):** you only need to beat **one** of Billy's crew, and losing doesn't fail the mission, it just pays less. Rent the faster Sanchez and steer clear of other riders: one collision can end your race, while AI pile-ups ahead of you can move you up ([VGC](https://www.videogameschronicle.com/guide/gta-6-thrillbillies-walkthrough/)). After it, the club's 8 races stay open: see [the Thrillbilly Mud Club guide](/news/gta-6-thrillbilly-mud-club-dirt-bike-races-unlock-payouts/).
 
 ## Is it worth it?
 
