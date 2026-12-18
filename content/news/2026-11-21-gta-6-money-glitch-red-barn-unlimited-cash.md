@@ -1,11 +1,13 @@
 ---
-title: GTA 6 Money Glitch After Patch 1.003.001: Swamp Drug Bricks, $3,600 a Trip
-description: GTA 6 money glitch after update 1.003.001: drug bricks in a wrecked car at Cottonmouth Lake respawn, about $3,600 a trip, and handing a stash bag over twice doubles it.
+title: GTA 6 Money Glitch After Patch 1.003.001: Ladder Stash Bag Trick, $450,000 in 2 Minutes
+description: GTA 6 money glitch after update 1.003.001: drop a stash bag by a ladder, pick it up and climb, and it roughly doubles, up to about $300,000. Plus the swamp brick loop.
 date: 2026-11-21T16:38:00+05:30
-updated: 2026-12-17T06:36:00+05:30
-tags: [money, glitch, tips, guide, progress, patch]
+updated: 2026-12-18T22:36:00+05:30
+tags: [money, glitch, tips, guide, progress, patch, ladder]
 type: guide
 sources:
+  - VICE — New GTA 6 money glitch is the easiest one yet (ladder) | https://vice.com/en/article/gta-6-new-money-glitch-ladder
+  - Khel Now — New GTA 6 ladder bag duplication money glitch | https://khelnow.com/gaming/gta-6-ladder-bag-duplication-money-glitch-202612
   - VICE — GTA 6 money glitch removed in update 1.003.001 | https://www.vice.com/en/article/gta-6-update-1-003-001-money-glitch/
   - VICE — GTA 6 money glitch after patch, how to duplicate money | https://www.vice.com/en/article/gta-6-money-glitch-after-patch/
   - games.gg — GTA 6 new money glitch after patch 1.003.001 | https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-new-money-glitch-after-patch-1-003-001/
@@ -22,6 +24,17 @@ sources:
   - Game Rant — GTA 6 players have found yet another infinite money glitch | https://gamerant.com/gta-6-infinite-money-glitch/
   - Kotaku — There's an infinite money glitch in GTA 6, but many players are refusing to use it | https://kotaku.com/gta-6-infinite-money-glitch-how-to-rockstar-games-ps5-2000758907
 ---
+**Update, 18 December: the ladder trick, the easiest one yet.** VICE tested a new stash bag duplication that works **after the December patch** and needs only one character: it made **over $450,000 in two minutes** ([VICE](https://vice.com/en/article/gta-6-new-money-glitch-ladder), 18 December). Khel Now reports the same trick works with either Jason or Lucia ([Khel Now](https://khelnow.com/gaming/gta-6-ladder-bag-duplication-money-glitch-202612)).
+
+1. **Fill a stash bag.** VICE robbed the **Southside Trap House** illegal operation in Vice-Dale County; any bag of drugs, marked bills or jewellery works.
+2. **Find a ladder.** VICE used the tall tower behind **Crosstown Cutz and Urban Legendz** in northern Vice City, close to a fence.
+3. **Stand beside the ladder, facing left of it,** so there is room to pick the bag back up.
+4. **Drop the bag** from the Items page of the weapon wheel, then turn so your back is to the ladder.
+5. **Pick the bag up** (Triangle or Y), and **as it goes over your shoulder, turn to the ladder and climb.**
+6. **Check the bag:** it should have roughly doubled. Repeat.
+
+**The cap:** VICE says one bag tops out around **$300,000**; push past it and the value drops back to about $180,000, so stop there and fill another bag. Sell to Tyrone or Yasmani. Your bank still holds only $2 million. Rockstar killed the last drop trick within days, so make a manual save first.
+
 **Update, 17 December: a swamp car that keeps refilling.** The newest trick needs no timing at all. In the swamp by **Cottonmouth Lake, near Key Lento**, a rusty wrecked car sits in the water with **three drug bricks** in its trunk, and they **respawn every time you walk away and come back**. ComicBook.com puts each brick at about **$1,200, so roughly $3,600 a trip** ([ComicBook.com](https://comicbook.com/gaming/news/gta-6-players-found-a-new-infinite-spawn-money-glitch-where-to-go-how-to-do-it/), 14 December). Game Rant says it **still works after the 8 December update** and calls it almost the same as an earlier Hamlet glitch that was reportedly patched quickly ([Game Rant](https://gamerant.com/gta-6-infinite-money-glitch/), 15 December).
 
 1. **Bring a registered van**, the vehicle with the most storage. Steal one and register it, or call your own through the Scooter Bros app. [How to register a car →](/news/gta-6-how-to-steal-cars-waink-app-hotwire-key-cloner/)

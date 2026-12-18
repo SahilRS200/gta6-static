@@ -1,13 +1,14 @@
 ---
-slot: 2026-12-18T18:36:00+05:30
-source: /news/gta-6-speedrun-world-record-21-hours-38-minutes-any-percent/
+slot: 2026-12-18T22:37:00+05:30
+source: /news/gta-6-money-glitch-red-barn-unlimited-cash/
 ---
-One player just beat GTA 6 in 21h 38m ⏱️
+$450,000 in two minutes. With a ladder. 🪜
 
-That's the new Any% world record, set on PS5 on 16 Dec, about 3 hours faster than the last best.
+New GTA 6 money glitch, working after the December patch: drop a stash bag by a ladder, pick it up, climb. It roughly doubles.
 
-One reviewer needed about 50 hours for the story. How far in are you?
+💰 Stop near $300,000 a bag or it resets
+💾 Save first
 
-Full story: gta6info (link in bio)
+Steps: gta6info (link in bio)
 
-#GTA6 #Speedrun
+#GTA6 #PS5
