@@ -1,15 +1,13 @@
 ---
-slot: 2026-12-18T12:37:00+05:30
-source: /news/gta-6-thrillbilly-mud-club-dirt-bike-races-unlock-payouts/
+slot: 2026-12-18T18:36:00+05:30
+source: /news/gta-6-speedrun-world-record-21-hours-38-minutes-any-percent/
 ---
-Want easy GTA 6 cash? Go dirt bike racing 🏁
+One player just beat GTA 6 in 21h 38m ⏱️
 
-The Thrillbilly Mud Club opens after Coffee Break in Chapter 2. A win pays $2,500.
+That's the new Any% world record, set on PS5 on 16 Dec, about 3 hours faster than the last best.
 
-Also:
-🥇 6 of the 13 gold race trials are here
-💡 Rent the Sanchez, it's faster
+One reviewer needed about 50 hours for the story. How far in are you?
 
-Guide: gta6info (link in bio)
+Full story: gta6info (link in bio)
 
-#GTA6 #PS5
+#GTA6 #Speedrun

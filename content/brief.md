@@ -1,11 +1,12 @@
 ---
-updated: 2026-12-18T10:37:00+05:30
-headline: No Christmas in Leonida: the snow is in GTA Online's holiday event (17 Dec–6 Jan), and GTA 6 has none
-search: [techno gamerz, christmas, mud club, vignette]
+updated: 2026-12-18T18:36:00+05:30
+headline: GTA 6 beaten in 21 hours 38 minutes: a new speedrun world record, 3 hours faster than the last best
+search: [techno gamerz, speedrun, mud club, xbox ban]
 ---
 ## 🌍 Around the world
 
-- **The snow went to GTA Online, not GTA 6.** Rockstar's holiday event (17 Dec–6 Jan) covers old Los Santos; nothing is announced for Leonida, and viral snow clips are modded. [What's real →](/news/gta-6-snow-hidden-weather-game-files-modders-not-official/)
+- **New GTA 6 speedrun world record: 21h 38m.** EBen finished the game on PS5 on 16 December, about 3 hours faster than the previous verified best. Most players need 50+ hours. [The record →](/news/gta-6-speedrun-world-record-21-hours-38-minutes-any-percent/)
+- **No Christmas in Leonida.** Rockstar's snow event (17 Dec–6 Jan) is for GTA Online; viral GTA 6 snow clips are modded. [What's real →](/news/gta-6-snow-hidden-weather-game-files-modders-not-official/)
 
 ## 🔥 Hot in India
 
@@ -13,9 +14,8 @@ search: [techno gamerz, christmas, mud club, vignette]
 
 ## ✅ Try this today
 
-- **Race the Thrillbilly Mud Club for easy cash.** It opens after Coffee Break in Chapter 2: 8 dirt and oval races, $2,500 for a win, and 6 of the 13 gold-medal trials. [How to unlock →](/news/gta-6-thrillbilly-mud-club-dirt-bike-races-unlock-payouts/)
-- **Hate the dark screen edges?** There's no off switch, but Kotaku found going indoors removes the vignette and night softens it; speed and bright sun make it worse. [Settings that help →](/news/gta-6-hdr-washed-out-best-tv-settings-ps5-xbox/)
+- **Race the Thrillbilly Mud Club for easy cash.** It opens after Coffee Break in Chapter 2: a win pays $2,500, and 6 races count toward gold medals. [How to unlock →](/news/gta-6-thrillbilly-mud-club-dirt-bike-races-unlock-payouts/)
 
 ## 🛠️ Fix of the day
 
-- **Xbox players are being restricted again over the Chapter 2 achievement.** Turn off activity feed sharing and clip auto-upload. [How →](/news/gta-6-xbox-ban-auto-upload-clips-turn-off/)
+- **Xbox players are still being restricted over the Chapter 2 achievement.** Turn off activity feed sharing and clip auto-upload. [How →](/news/gta-6-xbox-ban-auto-upload-clips-turn-off/)

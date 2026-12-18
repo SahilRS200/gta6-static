@@ -37,6 +37,8 @@ On the Ultimate Edition? Its extras unlock as the story goes on, some only in Ch
 
 Even Max Verstappen says he put about 40 hours in during his Las Vegas Grand Prix week: [what he said](/news/gta-6-max-verstappen-40-hours-las-vegas-grand-prix-win/).
 
+At the other extreme, a speedrunner has finished the story in 21 hours 38 minutes: [the world record run](/news/gta-6-speedrun-world-record-21-hours-38-minutes-any-percent/).
+
 There is no menu to replay finished missions, so [save before the ones you want to play again](/news/gta-6-replay-missions-no-replay-menu-save-slots/).
 
 These are early figures from reviewers and press reports; we'll update this post if Rockstar shares official numbers. More for Indian players: [everything you need to know →](/gta-6-india/)
