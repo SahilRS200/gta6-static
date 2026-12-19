@@ -97,3 +97,5 @@ Critics already gave it a 99 on Metacritic: [what the reviews said](/news/gta-6-
 Related: GTA 6 also [leads BAFTA's 2027 Games Awards longlist with 12 entries](/news/gta-6-bafta-games-awards-2027-longlist-12-entries/).
 
 Not finished the story? The show's opening GTA 6 performance used final-chapter footage with no warning: [what to skip](/news/gta-6-game-awards-opening-final-chapter-spoiler-warning/).
+
+Update (19 December): PlayStation players also voted GTA 6 [Best PS5 Game of 2026, with 9 Platinum trophies in the PS Blog awards](/news/gta-6-playstation-blog-game-of-the-year-2026-nine-platinum-best-ps5-game/).

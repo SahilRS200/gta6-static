@@ -30,3 +30,5 @@ PlayStation's monthly **Players' Choice** poll, where fans vote for the best new
 Sony's US/Canada and Europe charts don't cover India, and we haven't seen a November Asia chart yet. For what the game costs here (₹5,999 Standard, ₹7,499 Ultimate) and where to buy, see our [India hub](/gta-6-india/).
 
 Related: [GTA 6 wins Game of the Year with 8 awards](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/) · [TIME names GTA 6 the best game of 2026](/news/gta-6-time-best-video-game-of-2026-number-one/)
+
+Update (19 December): PlayStation players have since voted GTA 6 [Best PS5 Game of 2026, with 9 Platinum trophies](/news/gta-6-playstation-blog-game-of-the-year-2026-nine-platinum-best-ps5-game/).
