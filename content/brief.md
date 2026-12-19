@@ -1,13 +1,13 @@
 ---
-updated: 2026-12-19T18:38:00+05:30
-headline: Official 12-inch GTA 6 figures are coming, as Sideshow teams up with Rockstar on sixth-scale collectibles
-search: [sideshow, dualsense, twitch, ultimate edition]
+updated: 2026-12-19T22:37:00+05:30
+headline: A hidden serial killer stalks a GTA 6 suburb after midnight, and beating her can win you a free dirt bike
+search: [killer karen, sideshow, dualsense, ultimate edition]
 ---
 ## 🔥 Hot in India
 
-- **Official Sideshow GTA 6 figures,** about 12 inches tall, made with Rockstar. No price, characters or India shipping yet; similar Sideshow figures cost $230. [What we know →](/news/gta-6-sideshow-official-sixth-scale-figures-rockstar/)
-- **Buying a DualSense Edge? Check for model CFI-ZCP2.** Sony quietly revised it; many shops don't say which version they sell. [Battery tips →](/news/gta-6-dualsense-battery-drain-ps5-controller-fix/)
-- **Techno Gamerz is GTA 6's 5th-highest-earning creator,** about $249,900 by Kapwing's estimate. [The top 20 →](/news/gta-6-creator-earnings-techno-gamerz-5th-carryminati-kapwing/)
+- **Hunt Killer Karen tonight.** Drive to Lake Bonner after midnight, read the notes on 4 bodies, then beat her for a Sanchez dirt bike. Bring the Cut-Off Tool. [Full guide →](/news/gta-6-killer-karen-serial-killer-lake-bonner-hoa-four-victims/)
+- **Official Sideshow GTA 6 figures,** about 12 inches tall, made with Rockstar. No price, characters or India shipping yet. [What we know →](/news/gta-6-sideshow-official-sixth-scale-figures-rockstar/)
+- **Buying a DualSense Edge? Check for model CFI-ZCP2.** Sony quietly revised it. [Battery tips →](/news/gta-6-dualsense-battery-drain-ps5-controller-fix/)
 
 ## ✅ Try this today
 

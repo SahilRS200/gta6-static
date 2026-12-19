@@ -1,16 +1,14 @@
 ---
-slot: 2026-12-19T18:38:00+05:30
-source: /news/gta-6-cal-laptop-easter-egg-dirt-on-brian-folder-binoculars/
+slot: 2026-12-19T22:37:00+05:30
+source: /news/gta-6-killer-karen-serial-killer-lake-bonner-hoa-four-victims/
 ---
-Cal has a folder on his laptop called "Dirt on Brian" 👀
+GTA 6 has a hidden serial killer, and she's an HOA Karen 🔪
 
-Get behind him with binoculars and zoom in.
+Lake Bonner, after midnight: 4 bodies, 4 notes on the rules they broke.
 
-Also on there:
-🦍 Skunkape research
-🌍 The Hollow Earth
-🐙 Sea monsters
+🔧 Bring the Cut-Off Tool
+🏍️ Check her garage for a dirt bike
 
-How to spot it: gta6info (link in bio)
+Full route: gta6info (link in bio)
 
-#GTA6 #GTA6Secrets
+#GTA6 #GTAVI

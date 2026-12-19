@@ -21,6 +21,8 @@ GTA 6 keeps its weirdest content off the map. VGC has rounded up **8 paranormal 
 7. **The brainwashing mission, Project Rumba (IAA bunker).** The second part of the President's Bunker story; it gives a permanent Focus boost and the Brainwasher 1922 pistol. **Save by hand before you sit in the chair** ([VGC](https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/), [Beebom](https://beebom.com/gta-6-project-rumba-brainwashing-side-mission/)). [All 8 stat boosts →](/news/gta-6-permanent-stat-boosts-health-stamina-focus-missions/)
 8. **Evergreen Cabin (Lake Tallaloko).** A secret weapon, the Tallaloko Knife, plus cash and jewellery worth over $60,000 ([VGC](https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/)). [Cabin code 7304 →](/news/gta-6-evergreen-cabin-code-7304-leonidan-supremacy-mystery/)
 
+Not on VGC's list but just as dark: a hidden HOA serial killer in Lake Bonner. [How to find Killer Karen →](/news/gta-6-killer-karen-serial-killer-lake-bonner-hoa-four-victims/)
+
 ## Tips
 
 - **Do the stat-boost ones first:** the UFO, Hell and Project Rumba make the rest of the game easier.
