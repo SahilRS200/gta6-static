@@ -20,4 +20,4 @@ The full November numbers are in. **GTA 6 is the biggest video game launch in US
 
 ## What it means for you in India
 
-Nothing changes in your game. Circana tracks the US only, so there is no India figure here. For India prices and where to buy, see the [GTA 6 India hub](/gta-6-india/). Take-Two's own worldwide day-one figure, $3.79 billion, is in our [day-one sales post](/news/gta-6-official-sales-3-79-billion-day-one-record/).
+Nothing changes in your game. Circana tracks the US only, so there is no India figure here. For India prices and where to buy, see the [GTA 6 India hub](/gta-6-india/). In the UK, official ONS figures show GTA 6 and console buying [lifted November retail sales by 0.3%](/news/gta-6-uk-retail-sales-rise-november-ons-games-consoles/). Take-Two's own worldwide day-one figure, $3.79 billion, is in our [day-one sales post](/news/gta-6-official-sales-3-79-billion-day-one-record/).

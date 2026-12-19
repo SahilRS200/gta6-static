@@ -1,14 +1,15 @@
 ---
-slot: 2026-12-18T22:37:00+05:30
-source: /news/gta-6-money-glitch-red-barn-unlimited-cash/
+slot: 2026-12-19T08:38:00+05:30
+source: /news/gta-6-playstation-blog-game-of-the-year-2026-nine-platinum-best-ps5-game/
 ---
-$450,000 in two minutes. With a ladder. 🪜
+PlayStation players voted. GTA 6 took 9 Platinums 🏆
 
-New GTA 6 money glitch, working after the December patch: drop a stash bag by a ladder, pick it up, climb. It roughly doubles.
+Best PS5 Game of 2026, picked by fans, not a jury.
 
-💰 Stop near $300,000 a bag or it resets
-💾 Save first
+🎭 Lucia beat Jason for Best New Character
+🎧 Best Soundtrack and Best Use of DualSense
+🎮 Rockstar: Studio of the Year
 
-Steps: gta6info (link in bio)
+All wins: gta6info (link in bio)
 
-#GTA6 #PS5
+#GTA6 #ViceCity
