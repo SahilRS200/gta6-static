@@ -1,11 +1,12 @@
 ---
-title: GTA 6 Sales Reach 61.4 Million Copies and $5.4 Billion, Estimates Say — 11 Million Players Past 100 Hours
-description: GTA 6 has sold about 61.4 million copies and made $5.4 billion by 14 Dec, Alinea Analytics estimates, 76% on PS5, with 11 million players past 100 hours. Not official figures.
+title: GTA 6 Sales Reach 61.8 Million Copies, 3x 2026's Next Best-Seller, and $5.4 Billion, Estimates Say
+description: GTA 6 has sold about 61.8 million copies, over three times 2026's next best-selling new game, and made $5.4 billion, Alinea Analytics estimates (18 Dec). Not official figures.
 date: 2026-11-24T09:37:00+05:30
-updated: 2026-12-17T00:36:00+05:30
+updated: 2026-12-19T10:37:00+05:30
 tags: [sales, records, ps5, xbox]
 type: news
 sources:
+  - Alinea Analytics — Insights from our PC & Console Year in Review (18 Dec 2026) | https://alineaanalytics.substack.com/p/insights-from-our-pc-and-console
   - Vice — How much money has GTA 6 made so far? December 2026 sales update | https://vice.com/en/article/gta-6-sales-so-far-december-2026
   - Game Rant — New report puts GTA 6 at 60 million copies sold in 21 days | https://gamerant.com/gta-6-60-million-copies-sold-21-days/
   - 3DMGame — GTA 6 sold nearly 1 million copies in its third weekend, PS5 over 78% | https://en.3dmgame.com/news/13024
@@ -24,10 +25,18 @@ sources:
   - KitGuru — GTA VI launch weekend pulled players away from Call of Duty, Fortnite and more | https://www.kitguru.net/gaming/matthew-wilson/gta-vi-launch-weekend-pulled-players-away-from-call-of-duty-fortnite-and-more/
   - Gizmodo — GTA VI crashing on PS5 | https://gizmodo.com/gta-vi-crashing-ps5-2000845327
 ---
+## Update, 19 December: 61.8 million, three times the next game
+
+- **About 61.8 million copies, the best-selling new game of 2026 by far,** Alinea Analytics says in its year-in-review report of 18 December. That is more than three times the number 2 game, Meccha Chameleon, at about 20 million ([Alinea Analytics](https://alineaanalytics.substack.com/p/insights-from-our-pc-and-console)).
+- **Over $5.4 billion in revenue, 76.5% of it on PS5,** by the same estimate ([Alinea Analytics](https://alineaanalytics.substack.com/p/insights-from-our-pc-and-console)).
+- **Nearly as big as Fortnite on PlayStation:** GTA 6 hit a peak of about 43.7 million monthly players on PlayStation, second only to Fortnite's 47 million ([Alinea Analytics](https://alineaanalytics.substack.com/p/insights-from-our-pc-and-console)).
+- **Correction on 100-hour players:** Alinea's own report puts players past 100 hours at **over 1.2 million**, not the 11 million in Vice's write-up we reported on 17 December. We've gone with Alinea's figure.
+- **Still estimates, with no India split.** Take-Two hasn't updated its 20 November launch figures.
+
 ## Update, 17 December: 61.4 million copies and $5.4 billion
 
 - **About 61.4 million copies and $5.4 billion in gross revenue by 14 December,** Alinea Analytics estimates ([Vice](https://vice.com/en/article/gta-6-sales-so-far-december-2026)). That is about 1.4 million more copies since its 10 December count.
-- **Over 11 million players have already passed 100 hours** in the game, by the same estimate ([Vice](https://vice.com/en/article/gta-6-sales-so-far-december-2026)). Looking for things to do after the story? Try our [guides](/guides/).
+- **Vice reported over 11 million players past 100 hours;** Alinea's own report (19 December update above) says over 1.2 million. Looking for things to do after the story? Try our [guides](/guides/).
 - **PS5 about 46.8 million (76.3%), Xbox Series X/S about 14.6 million (23.7%)** ([Vice](https://vice.com/en/article/gta-6-sales-so-far-december-2026)).
 - **Still not official.** Take-Two hasn't shared a sales figure since its 20 November launch-day numbers, and there is no India figure ([Vice](https://vice.com/en/article/gta-6-sales-so-far-december-2026)).
 

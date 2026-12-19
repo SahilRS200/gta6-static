@@ -1,22 +1,24 @@
 ---
-updated: 2026-12-19T08:38:00+05:30
-headline: GTA 6 sweeps PlayStation's own awards: 9 Platinum trophies, voted Best PS5 Game of 2026 by players
-search: [best ps5 game, techno gamerz, uk retail, money glitch]
+updated: 2026-12-19T10:38:00+05:30
+headline: GTA 6 is 2026's runaway best-seller: 61.8 million copies, over 3x the next new game, Alinea estimates
+search: [sales, best ps5 game, techno gamerz, dolos]
 ---
 ## 🔥 Hot in India
 
-- **GTA 6 is PlayStation players' Best PS5 Game of 2026.** It won 9 Platinums in the PS Blog vote, from Best Story to Best Use of DualSense, and Lucia beat Jason for Best New Character. [All the wins →](/news/gta-6-playstation-blog-game-of-the-year-2026-nine-platinum-best-ps5-game/)
-- **Two Indians in GTA 6's top-earning creators list.** Techno Gamerz is 5th worldwide at about $249,900 and CarryMinati 13th, Kapwing estimates. [The top 20 →](/news/gta-6-creator-earnings-techno-gamerz-5th-carryminati-kapwing/)
-
-## 🌍 Around the world
-
-- **GTA 6 shows up in UK economic data.** Official ONS figures show UK retail sales rose 0.3% in November, beating forecasts of a fall, with shops crediting games and consoles. [The numbers →](/news/gta-6-uk-retail-sales-rise-november-ons-games-consoles/)
+- **61.8 million copies, three times 2026's next best-seller.** Alinea also estimates $5.4 billion, 76.5% on PS5. No India split, and Take-Two hasn't confirmed it. [The numbers →](/news/gta-6-45-million-copies-sold-4-days-alinea-estimate/)
+- **PlayStation players voted GTA 6 Best PS5 Game of 2026.** It took 9 Platinums in the PS Blog vote. [All the wins →](/news/gta-6-playstation-blog-game-of-the-year-2026-nine-platinum-best-ps5-game/)
+- **Techno Gamerz is GTA 6's 5th-highest-earning creator worldwide,** about $249,900 by Kapwing's estimate, with CarryMinati 13th. [The top 20 →](/news/gta-6-creator-earnings-techno-gamerz-5th-carryminati-kapwing/)
 
 ## ✅ Try this today
 
-- **The ladder money glitch still works after the patch.** Climb a ladder with a full stash bag and it roughly doubles. Save first and stop near $300,000 a bag. [Step by step →](/news/gta-6-money-glitch-red-barn-unlimited-cash/)
+- **Raid the hidden Dolos Exotic Car Rental garage.** Opposite Vice-Dale police: three luxury cars and a safe, about $51,000. Bring the Key Cloner. [How to do it →](/news/gta-6-dolos-exotic-car-rental-hidden-garage-three-cars-51000/)
+- **The ladder money glitch still works.** Save first, and stop near $300,000 a bag. [Step by step →](/news/gta-6-money-glitch-red-barn-unlimited-cash/)
 
 ## 🛠️ Fix of the day
 
-- **Cops arrest you for self-defence.** Hit back at an NPC who started it and you get the stars. Walk away instead. [What we know →](/news/gta-6-police-arrest-you-for-self-defense-npc-starts-fight/)
-- **Still no patch since 8 December.** 01.003.001 is 11 days old, and Rockstar hasn't dated the next one. [What's still broken →](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/)
+- **Cops arrest you for self-defence.** Hit back at an NPC who started it and you get the stars. Walk away. [What we know →](/news/gta-6-police-arrest-you-for-self-defense-npc-starts-fight/)
+- **Still no patch since 8 December.** Rockstar hasn't dated the next one. [What's still broken →](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/)
+
+## 🌍 Around the world
+
+- **GTA 6 shows up in UK economic data.** UK retail sales rose 0.3% in November, and shops credited games and consoles. [The numbers →](/news/gta-6-uk-retail-sales-rise-november-ons-games-consoles/)
