@@ -30,4 +30,6 @@ A post shared by PlayStation LifeStyle claims reaching Chapter 2, where most ext
 
 If you want the extras early, they won't come early: you get them by playing the story either way. On the Standard Edition? Nothing here changes the game itself, so there's no rush to upgrade. For reference, the main story runs [about 50 hours](/news/gta-6-how-long-to-beat-story-hours/). Need in-game cash for cars instead? See our [money guide](/news/gta-6-how-to-make-money-fast-early-game/).
 
+Extras vanished on Xbox after Quick Resume? That's a reported bug, not a lock. [The workaround →](/news/gta-6-ultimate-edition-items-missing-xbox-quick-resume-fix/)
+
 Missed the free pre-order pack? The [Vintage Vice City Pack is now a $4.99 add-on](/news/gta-6-vintage-vice-city-pack-paid-dlc-499/).

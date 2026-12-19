@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-19T08:38:00+05:30
-source: /news/gta-6-playstation-blog-game-of-the-year-2026-nine-platinum-best-ps5-game/
+slot: 2026-12-19T12:37:00+05:30
+source: /news/gta-6-dolos-exotic-car-rental-hidden-garage-three-cars-51000/
 ---
-PlayStation players voted. GTA 6 took 9 Platinums 🏆
+An unmarked garage opposite Vice-Dale police hides about $51,000 🚗
 
-Best PS5 Game of 2026, picked by fans, not a jury.
+Dolos Exotic Car Rental: 3 luxury cars plus a safe.
 
-🎭 Lucia beat Jason for Best New Character
-🎧 Best Soundtrack and Best Use of DualSense
-🎮 Rockstar: Studio of the Year
+🪜 Skip the shutter, take the roof ladder
+🔑 Bring the Key Cloner
+💰 Sell to Randy, not Moses
 
-All wins: gta6info (link in bio)
+How to do it: gta6info (link in bio)
 
-#GTA6 #ViceCity
+#GTA6 #GTAVI

@@ -2,6 +2,7 @@
 title: GTA 6 Update 1.004 Isn't Out Yet — No Patch in 10 Days After Weekly Fixes, and What Players Want in It
 description: No GTA 6 update 1.004 yet: the last patch, 01.003.001, came on 8 December after weekly fixes, and Rockstar has no date. Players want motel sleep, mission replay and fairer races.
 date: 2026-12-18T20:37:00+05:30
+updated: 2026-12-19T12:37:00+05:30
 tags: [patch, bugs, ps5, xbox, reactions]
 type: news
 sources:
@@ -22,6 +23,8 @@ Esports Driven lists these problems as not covered by the 8 December notes:
 - **Chapter 4, Raul's call never comes.** [The workaround →](/news/gta-6-chapter-4-softlock-raul-call-never-comes-lucia/)
 - **PS5 crash CE-108255-1.** [What to try, and the Sony India refund case →](/news/gta-6-ce-108255-1-sony-india-refund-ps5-crash/)
 - **Weather stuck on sunny.** [Workarounds →](/news/gta-6-weather-stuck-sunny-bug-after-patch/)
+
+Also still open: on Xbox, Ultimate Edition clothes, weapons and cars can vanish after Quick Resume. [The workaround →](/news/gta-6-ultimate-edition-items-missing-xbox-quick-resume-fix/)
 
 ## What players want in the next patch
 
