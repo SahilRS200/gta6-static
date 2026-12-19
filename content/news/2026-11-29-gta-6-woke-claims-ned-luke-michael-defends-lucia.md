@@ -2,12 +2,18 @@
 title: GTA 6 'Woke' Claims — GTA 5's Michael Actor Ned Luke Defends Lucia, Calls Her 'So Badass'
 description: Ned Luke, the voice of GTA 5's Michael, hit back at fans who call GTA 6 'woke' for having a female lead, telling Dexerto Lucia is more badass than her critics, GAMINGbible reports.
 date: 2026-11-29T11:37:00+05:30
+updated: 2026-12-20T00:37:00+05:30
 tags: [reactions, rockstar, lucia]
 type: news
 sources:
+  - Dexerto — GTA 5 Michael actor says GTA 6's story is much better than his game | https://www.dexerto.com/gta/gta-5-michael-actor-says-gta-6s-story-is-much-better-than-his-game-3437948/
   - GAMINGbible — Grand Theft Auto icon slams fans for claiming GTA 6 has gone 'woke' | https://www.gamingbible.com/news/grand-theft-auto-michael-gta-6-woke-530473-20261128
 ---
 **Ned Luke**, the actor who played **Michael De Santa** in GTA 5, has hit back at players who say GTA 6 has gone "woke" because **Lucia** is one of its two playable leads, alongside Jason. He said it in an interview with Dexerto, [GAMINGbible reported](https://www.gamingbible.com/news/grand-theft-auto-michael-gta-6-woke-530473-20261128) on 28 November. No story spoilers here.
+
+## Update, 18 December: he says GTA 6's story beats GTA 5's
+
+In a video for Partychat, Luke was shown a fan comment claiming GTA 5 had the better story, and disagreed: he said GTA 6's story "is going to be much better than our story", called it "more of a Red Dead type story", and said GTA 5's plot existed mostly "to make chaos" and was satire. He had played about **five hours**, still in Chapter 1, and rated it **eight out of ten** so far ([Dexerto](https://www.dexerto.com/gta/gta-5-michael-actor-says-gta-6s-story-is-much-better-than-his-game-3437948/), 18 December).
 
 ## What he said
 
