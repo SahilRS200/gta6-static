@@ -27,4 +27,4 @@ Not from the official store. The Rockstar Store ships its GTA 6 collection to a 
 - **Or try for a free box:** Rockstar gave r/GTA6 gift boxes to raffle until 10 December. [How to enter →](/news/gta-6-reddit-giveaway-rockstar-gift-boxes-r-gta6-how-to-enter/)
 - **Dress up in the game instead:** [how to change clothes, outfits and hair in GTA 6](/news/gta-6-how-to-change-clothes-outfits-hair-barber/).
 
-Related: [GTA 6 in India](/gta-6-india/) · [the GTA 6 soundtrack album](/news/gta-6-soundtrack-album-34-songs-justice-score-december-11/)
+Related: [official Sideshow GTA 6 figures are coming →](/news/gta-6-sideshow-official-sixth-scale-figures-rockstar/) · [GTA 6 in India](/gta-6-india/) · [the GTA 6 soundtrack album](/news/gta-6-soundtrack-album-34-songs-justice-score-december-11/)

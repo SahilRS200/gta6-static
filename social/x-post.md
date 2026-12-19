@@ -1,15 +1,16 @@
 ---
-slot: 2026-12-19T12:37:00+05:30
-source: /news/gta-6-dolos-exotic-car-rental-hidden-garage-three-cars-51000/
+slot: 2026-12-19T18:38:00+05:30
+source: /news/gta-6-cal-laptop-easter-egg-dirt-on-brian-folder-binoculars/
 ---
-An unmarked garage opposite Vice-Dale police hides about $51,000 🚗
+Cal has a folder on his laptop called "Dirt on Brian" 👀
 
-Dolos Exotic Car Rental: 3 luxury cars plus a safe.
+Get behind him with binoculars and zoom in.
 
-🪜 Skip the shutter, take the roof ladder
-🔑 Bring the Key Cloner
-💰 Sell to Randy, not Moses
+Also on there:
+🦍 Skunkape research
+🌍 The Hollow Earth
+🐙 Sea monsters
 
-How to do it: gta6info (link in bio)
+How to spot it: gta6info (link in bio)
 
-#GTA6 #GTAVI
+#GTA6 #GTA6Secrets
