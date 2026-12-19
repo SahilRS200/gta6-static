@@ -2,10 +2,11 @@
 title: GTA 6 Wanted Level Explained — 6 Stars, What the Red Icons Mean, and How to Lose the Cops
 description: GTA 6 has six wanted stars, and police remember your outfit, car and partner. What the stars and red icons mean, how to shake the heat, and the portal and bunker that wipe six stars.
 date: 2026-11-19T11:37:00+05:30
-updated: 2026-12-16T12:37:00+05:30
+updated: 2026-12-20T02:37:00+05:30
 tags: [guide, gameplay, tips, police]
 type: guide
 sources:
+  - Power Up Gaming — GTA 6 Jason and Lucia kissing hack to evade cops | https://powerupgaming.co.uk/2026/12/19/gta-6-jason-lucia-kissing-hack-evade-cops/
   - Beebom — GTA 6 wanted system explained | https://beebom.com/gta-6-wanted-system-explained/
   - Dexerto — GTA 6 wanted system explained | https://www.dexerto.com/wikis/gta-6/wanted-system-explained/
   - GameSpot — Grand Theft Auto 6 review | https://www.gamespot.com/reviews/grand-theft-auto-6-review/
@@ -52,6 +53,8 @@ Icons under the stars show what police know: **a weapon**, **your physical descr
 5. **Don't escalate.** More violence during the chase raises your stars ([Dexerto](https://www.dexerto.com/wikis/gta-6/wanted-system-explained/)).
 6. **Repaint.** A Pay 'n' Spray respray helps the cops ease off ([GameSpot](https://www.gamespot.com/reviews/grand-theft-auto-6-review/)). Planning a job? See [how to rob a store and get away](/news/gta-6-how-to-rob-a-store-safe-code-cameras-escape/).
 7. **Swim for it (new, 15 December).** A clip shared on X on 14 December shows a player shaking a **five-star** chase by driving into the water, leaving the car and swimming underwater to the far shore, coming up only for air. Back on land, a change of clothes and a pair of glasses finished the job and the game showed "Escape Successful". It's a five-star trick only: at six stars police and the military keep coming. How long you can stay under depends on your lung capacity, and watch for sharks ([PlayStation LifeStyle](https://playstationlifestyle.net/2026/12/15/gta-6-player-escapes-five-star-wanted-level-underwater-trick)).
+
+8. **Kiss it out (new, 20 December).** At relationship level 3 or 4, players report that breaking line of sight and holding a long Jason and Lucia kiss greys out your icon like hiding in cover, and the cops eventually give up ([Power Up Gaming](https://powerupgaming.co.uk/2026/12/19/gta-6-jason-lucia-kissing-hack-evade-cops/)). Unconfirmed by Rockstar. [How the kiss trick works →](/news/gta-6-kiss-trick-lose-cops-clear-store-witnesses-jason-lucia/)
 
 Players have also found a bug that stops the cops noticing you at all. It's fiddly and will probably be patched: [the drone-race god mode glitch →](/news/gta-6-god-mode-glitch-drone-race-cops-ignore-you/)
 

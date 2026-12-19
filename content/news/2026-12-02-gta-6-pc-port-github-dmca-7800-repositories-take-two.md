@@ -1,11 +1,13 @@
 ---
 title: GTA 6 PC Port Takedowns Hit 13,892 GitHub Repos — and Take-Two's Own Notices Hint at a PC Version
-description: Take-Two's 22 DMCA notices have now removed 13,892 'GTA 6 PC port' repos from GitHub, and its notices speak of a PC version before its own release. No PC version is announced; PC downloads are fake.
+description: Take-Two's DMCA notices have removed about 14,000 'GTA 6 PC port' repos from GitHub, and now port developers report legal letters. No PC version is announced; PC downloads are fake.
 date: 2026-12-02T12:37:00+05:30
-updated: 2026-12-16T08:37:00+05:30
+updated: 2026-12-20T02:37:00+05:30
 tags: [pc, scam, india, leaks, malware]
 type: news
 sources:
+  - Notebookcheck — GTA 6 PC port devs receive cease-and-desist as Take-Two escalates | https://www.notebookcheck.net/GTA-6-PC-port-devs-receive-cease-and-desist-as-Take-Two-escalates-legal-demands.1483345.0.html
+  - VGTimes — GTA 6 PC port developers get Take-Two cease-and-desist letters, two quit | https://vgtimes.com/gaming-news/178275-two-gta-vi-pc-port-developers-leave-project-after-take-two-legal-notices.html
   - VGTimes — Take-Two seeks to disable 12 GitHub repositories tied to GTA 6 PC port | https://vgtimes.com/gaming-news/177966-take-two-seeks-to-disable-12-github-repositories-tied-to-gta-6-pc-port.html
   - PC Games Hardware — GTA 6 auf PC: Take-Two lässt nun auch Xbox-Projekte sperren (13,892 repositories, 22 notices) | https://www.pcgameshardware.de/GTA-6-Spiel-55239/News/PC-14000-Repositorys-gesperrt-Xbox-Projekte-1561854/
   - PC Games — Take-Two will beim PC-Release von GTA 6 Erster sein (more than 10,000 repositories blocked) | https://www.pcgames.de/GTA-6-Spiel-55239/News/Take-Two-GitHub-Loeschungen-PC-Ports-1561713/
@@ -16,6 +18,12 @@ sources:
   - Rockstar Games — Grand Theft Auto VI (platforms) | https://www.rockstargames.com/VI
 ---
 Seen a "GTA 6 PC port" on GitHub, Telegram or YouTube? Take-Two has just pulled most of them down. Its **11 DMCA notices, dated 1 December**, led to roughly **7,800 GitHub repositories** being removed, XDA Developers reports ([XDA](https://www.xda-developers.com/rockstars-biggest-gta-6-dmca-takedown-yet-wipes-7800-pc-ports-off-github/)). GTA 6 is still only on **PS5 and Xbox Series X/S** ([Rockstar](https://www.rockstargames.com/VI)).
+
+## Update, 20 December: from GitHub takedowns to letters aimed at developers
+
+- **Take-Two has reportedly sent cease-and-desist letters to two developers** of an unofficial port called Project Whiplash, and **both have left the project**. Before this, Take-Two had only filed takedowns against GitHub repositories ([Notebookcheck](https://www.notebookcheck.net/GTA-6-PC-port-devs-receive-cease-and-desist-as-Take-Two-escalates-legal-demands.1483345.0.html), 19 December; [VGTimes](https://vgtimes.com/gaming-news/178275-two-gta-vi-pc-port-developers-leave-project-after-take-two-legal-notices.html)).
+- **The claim comes from the project's own channels.** A moderator confirmed it on the project's Discord. The letters haven't been published, and Take-Two hasn't commented ([VGTimes](https://vgtimes.com/gaming-news/178275-two-gta-vi-pc-port-developers-leave-project-after-take-two-legal-notices.html), [Notebookcheck](https://www.notebookcheck.net/GTA-6-PC-port-devs-receive-cease-and-desist-as-Take-Two-escalates-legal-demands.1483345.0.html)).
+- **Nothing changes for players.** There's still no official PC version or date ([Rockstar](https://www.rockstargames.com/VI)), and any "PC download" is unofficial or a scam.
 
 ## Update, 16 December: another notice, aimed at LARP and Foxhound
 

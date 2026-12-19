@@ -30,7 +30,7 @@ The meter has four steps, VGC reports ([VGC](https://www.videogameschronicle.com
 VGC's one-line rule: **do as much together as possible.**
 
 - **Main missions together** count for a lot.
-- **Small gestures:** hold hands while walking (R2 when prompted), kiss or show affection when the prompt appears, and sleep next to each other at the safe house.
+- **Small gestures:** hold hands while walking (R2 when prompted), kiss or show affection when the prompt appears, and sleep next to each other at the safe house. Once you reach level 3 or 4, that kiss has a sneaky use: [it can shake the cops and empty a store →](/news/gta-6-kiss-trick-lose-cops-clear-store-witnesses-jason-lucia/)
 - **Text.** Send a quick check-in (hold right on the D-pad) and reply to texts promptly when the two are apart.
 - **Hang out:** working out, basketball or pool together all help. Our [gym guide](/news/gta-6-gym-workouts-strength-stamina-guide/) covers where to train.
 - **Crime counts too:** a clean robbery or a successful escape from the cops lifts it ([VGC](https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/)). Rockstar co-studio head Rob Nelson told Edge that beach walks, gym sessions and drives together all build closeness ([GTA Boom](https://www.gtaboom.com/edge-interview-breaks-down-how-the-gta-6-romance-works-f036)).
