@@ -1,11 +1,12 @@
 ---
-title: GTA 6 PC Port Takedowns Hit 13,892 GitHub Repos — and Take-Two's Own Notices Hint at a PC Version
-description: Take-Two's DMCA notices have removed about 14,000 'GTA 6 PC port' repos from GitHub, and now port developers report legal letters. No PC version is announced; PC downloads are fake.
+title: GTA 6 PC Port Takedowns Hit 13,892 GitHub Repos, and Nexus Mods Says Skip the Unofficial Ports
+description: Take-Two's DMCA notices removed about 14,000 'GTA 6 PC port' repos, port developers report legal letters, and Nexus Mods says wait for the real PC version. No PC date yet.
 date: 2026-12-02T12:37:00+05:30
-updated: 2026-12-20T02:37:00+05:30
+updated: 2026-12-20T10:36:00+05:30
 tags: [pc, scam, india, leaks, malware]
 type: news
 sources:
+  - GTA Boom — Nexus Mods tells GTA 6 fans to skip unofficial PC ports and wait for the real thing | https://www.gtaboom.com/nexus-mods-tells-gta-6-fans-to-skip-unofficial-pc-ports-and-wait-for-the-real-thing-7d21
   - Notebookcheck — GTA 6 PC port devs receive cease-and-desist as Take-Two escalates | https://www.notebookcheck.net/GTA-6-PC-port-devs-receive-cease-and-desist-as-Take-Two-escalates-legal-demands.1483345.0.html
   - VGTimes — GTA 6 PC port developers get Take-Two cease-and-desist letters, two quit | https://vgtimes.com/gaming-news/178275-two-gta-vi-pc-port-developers-leave-project-after-take-two-legal-notices.html
   - VGTimes — Take-Two seeks to disable 12 GitHub repositories tied to GTA 6 PC port | https://vgtimes.com/gaming-news/177966-take-two-seeks-to-disable-12-github-repositories-tied-to-gta-6-pc-port.html
@@ -18,6 +19,12 @@ sources:
   - Rockstar Games — Grand Theft Auto VI (platforms) | https://www.rockstargames.com/VI
 ---
 Seen a "GTA 6 PC port" on GitHub, Telegram or YouTube? Take-Two has just pulled most of them down. Its **11 DMCA notices, dated 1 December**, led to roughly **7,800 GitHub repositories** being removed, XDA Developers reports ([XDA](https://www.xda-developers.com/rockstars-biggest-gta-6-dmca-takedown-yet-wipes-7800-pc-ports-off-github/)). GTA 6 is still only on **PS5 and Xbox Series X/S** ([Rockstar](https://www.rockstargames.com/VI)).
+
+## Update, 20 December (morning): Nexus Mods says skip the unofficial ports
+
+- **Nexus Mods, the biggest PC modding site, opened a GTA 6 hub on 16 December** with support for its Vortex mod manager, and says it plans a "Modathon" for the official PC release ([GTA Boom](https://www.gtaboom.com/nexus-mods-tells-gta-6-fans-to-skip-unofficial-pc-ports-and-wait-for-the-real-thing-7d21), 17 December).
+- **Its advice to players: wait for the official PC version** to avoid headaches from the unofficial ports. Nexus says the hub is for the real release, not for projects built from leaked console files ([GTA Boom](https://www.gtaboom.com/nexus-mods-tells-gta-6-fans-to-skip-unofficial-pc-ports-and-wait-for-the-real-thing-7d21)).
+- **A mod hub is not a PC announcement.** Rockstar still lists only PS5 and Xbox Series X/S, with no PC date ([Rockstar](https://www.rockstargames.com/VI)).
 
 ## Update, 20 December: from GitHub takedowns to letters aimed at developers
 
