@@ -34,4 +34,4 @@ Tired of cops shooting out your tyres in every chase? GTA 6 has a car that shrug
 - **Buckingham Bourbon Windsor** at Sound4Sound Studio: bullet-resistant windows and puncture-proof tyres, but the soft top leaves you open from behind, VICE says.
 - **Granforma Tsunami Zorrusso** in a Peacock Estates mansion garage: its tyres survived a spike-strip test; VICE hasn't confirmed bulletproof glass.
 
-Need a free garage first? [Free garage codes →](/news/gta-6-free-garage-pink-growler-la-perla-code-92665/) · Losing the cops after: [Wanted levels explained →](/news/gta-6-wanted-level-heat-system-explained/) · More stealable rides: [Fastest cars →](/news/gta-6-fastest-cars-where-to-find-ruiner-nitrous-early/)
+Need a free garage first? [Free garage codes →](/news/gta-6-free-garage-pink-growler-la-perla-code-92665/) · Losing the cops after: [Wanted levels explained →](/news/gta-6-wanted-level-heat-system-explained/) · More stealable rides: [Fastest cars →](/news/gta-6-fastest-cars-where-to-find-ruiner-nitrous-early/) · [the John Wick Revenant Gauntlet →](/news/gta-6-john-wick-car-revenant-gauntlet-frogswater-barn-capri-classic/)

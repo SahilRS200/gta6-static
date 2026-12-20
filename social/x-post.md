@@ -1,13 +1,14 @@
 ---
-slot: 2026-12-20T18:37:00+05:30
-source: /news/gta-6-tom-hardy-mobland-filming-delay-report-trailer/
+slot: 2026-12-20T22:37:00+05:30
+source: /news/gta-6-john-wick-car-revenant-gauntlet-frogswater-barn-capri-classic/
 ---
-Would you keep a film crew waiting to finish a GTA 6 mission? 🎮
+GTA 6 has a John Wick car, and it's rusting in a barn 🚗
 
-Tom Hardy reportedly does, on the MobLand set, says one unnamed source in The Sun.
+It's the Revenant Gauntlet, in a red barn in Frogswater, west of Ambrosia.
 
-⚠️ Unconfirmed, no comment yet
+🔑 Register it: about $23,000
+🎨 Capri Classic: gunmetal paint, black hood stripes, no wing
 
-More: gta6info (link in bio)
+Full guide: gta6info (link in bio)
 
-#GTA6 #ViceCity
+#GTA6 #GTAVI
