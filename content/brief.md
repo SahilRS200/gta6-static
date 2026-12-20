@@ -1,17 +1,17 @@
 ---
-updated: 2026-12-20T10:37:00+05:30
-headline: Nexus Mods opens a GTA 6 mod hub before any PC version exists, and tells fans to skip the unofficial ports
-search: [pc port, kiss trick, makeup, killer karen]
+updated: 2026-12-20T12:39:00+05:30
+headline: That viral GTA 6 DeLorean code '1985' is fake, but a real Back to the Future car waits in Waning Sands
+search: [delorean, pc port, kiss trick, makeup]
 ---
 ## 🔥 Hot in India
 
-- **Nexus Mods' GTA 6 hub is open, for a PC version that doesn't exist yet.** It says skip the unofficial ports and wait. Any "GTA 6 PC download" is fake. [What it means →](/news/gta-6-pc-port-github-dmca-7800-repositories-take-two/)
-- **The Jason and Lucia kiss trick.** At relationship level 3 or 4, break line of sight and hold a kiss: the cops reportedly give up. A player find, not confirmed. [How to do it →](/news/gta-6-kiss-trick-lose-cops-clear-store-witnesses-jason-lucia/)
-- **Lucia's makeup smears in rain.** Skip the salon: Freshen Up at any sink cleans it free. [The free fix →](/news/gta-6-lucia-makeup-smears-freshen-up-sink-free-fix-focus/)
+- **The "1985" DeLorean code is fake.** Typing it at the Port Gellhorn drive-in does nothing. The real nod is a silver '85 Dinka Blista with plate FLX PWRD at a Waning Sands mansion. [Where to find it →](/news/gta-6-delorean-1985-code-fake-dinka-blista-flx-pwrd-waning-sands/)
+- **Nexus Mods' GTA 6 hub is open, for a PC version that doesn't exist yet.** It says skip the unofficial ports. Any "GTA 6 PC download" is fake. [What it means →](/news/gta-6-pc-port-github-dmca-7800-repositories-take-two/)
+- **The Jason and Lucia kiss trick.** At relationship level 3 or 4, break line of sight and hold a kiss to lose the cops. A player find, not confirmed. [How to do it →](/news/gta-6-kiss-trick-lose-cops-clear-store-witnesses-jason-lucia/)
 
 ## ✅ Try this today
 
-- **Hunt Killer Karen after midnight** in Lake Bonner for a Sanchez dirt bike. [Full guide →](/news/gta-6-killer-karen-serial-killer-lake-bonner-hoa-four-victims/)
+- **Lucia's makeup smeared in the rain?** Freshen Up at any sink cleans it free. [The free fix →](/news/gta-6-lucia-makeup-smears-freshen-up-sink-free-fix-focus/)
 
 ## 🛠️ Fix of the day
 

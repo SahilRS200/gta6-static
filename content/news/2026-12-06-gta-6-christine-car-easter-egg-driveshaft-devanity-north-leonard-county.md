@@ -30,3 +30,5 @@ GTA 6 has another Stephen King nod, after the [Pennywise elevator scare](/news/g
 ## More horror finds
 
 [The Pennywise elevator scare →](/news/gta-6-pennywise-clown-easter-egg-haymarket-hotel-elevator/) · [a free classic Stallion behind garage code 120113 →](/news/gta-6-prison-escape-tunnel-garage-code-120113-emancipator-stallion/) · [La Llorona on a night road →](/news/gta-6-la-llorona-ghost-woman-haunted-car-easter-egg-lummox-county/) · [the python that ate an influencer →](/news/gta-6-python-influencer-easter-egg-pelican-river-phone-video/)
+
+Another film car: [the real Back to the Future lookalike, and why the viral "1985" DeLorean code is fake →](/news/gta-6-delorean-1985-code-fake-dinka-blista-flx-pwrd-waning-sands/)

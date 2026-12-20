@@ -1,14 +1,14 @@
 ---
-slot: 2026-12-20T08:38:00+05:30
-source: /news/gta-6-kiss-trick-lose-cops-clear-store-witnesses-jason-lucia/
+slot: 2026-12-20T12:39:00+05:30
+source: /news/gta-6-delorean-1985-code-fake-dinka-blista-flx-pwrd-waning-sands/
 ---
-Cops on your tail in GTA 6? Try kissing 💋
+That "1985" DeLorean code in GTA 6? Fake 🚫
 
-Players say a Jason and Lucia kiss loses the police (relationship level 3+, not confirmed by Rockstar).
+The real Back to the Future nod: a silver '85 Dinka Blista, plate FLX PWRD, at a Waning Sands mansion.
 
-👀 Break line of sight first
-🛒 In a busy shop, customers walk out
+🔓 No alarm, no tracker
+📸 Screenshot the plate: registering swaps it
 
-How to do it: gta6info (link in bio)
+Where: gta6info (link in bio)
 
-#GTA6 #ViceCity
+#GTA6 #GTAVI
