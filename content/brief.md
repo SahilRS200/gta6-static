@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-20T22:37:00+05:30
+updated: 2026-12-21T00:36:00+05:30
 headline: GTA 6 has a John Wick car: a rusty '69-style Revenant Gauntlet is hiding in a Kelly County barn
 search: [john wick, kiss trick, tom hardy, makeup]
 ---
@@ -20,4 +20,4 @@ search: [john wick, kiss trick, tom hardy, makeup]
 
 ## 🌍 Around the world
 
-- **Still no patch since 8 December,** 12 days and counting. [What's still broken →](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/)
+- **Still no patch since 8 December,** 13 days and counting. [What's still broken →](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/)
