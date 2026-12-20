@@ -27,3 +27,5 @@ In a video for Partychat, Luke was shown a fan comment claiming GTA 5 had the be
 The "woke" argument has followed GTA 6 since Lucia was revealed, GAMINGbible notes. For how players have actually reacted to the game, see our [player reactions round-up →](/news/gta-6-player-reactions-critics-99-fans-split-30fps/). Luke isn't in GTA 6, but as the face of GTA 5 his view carries weight with long-time fans. He has defended Rockstar before, in January 2024, GAMINGbible notes. Rockstar hasn't commented.
 
 Michael himself turns up in GTA 6 only as a name on a movie poster ([the De Santa easter egg →](/news/gta-6-michael-jimmy-de-santa-easter-egg-righteous-slaughter-poster/)). New to the game? Here's [how to switch between Jason and Lucia →](/news/gta-6-how-to-switch-between-jason-and-lucia/).
+
+Another actor hooked: [Tom Hardy reportedly keeps his MobLand crew waiting to finish GTA 6 missions →](/news/gta-6-tom-hardy-mobland-filming-delay-report-trailer/)
