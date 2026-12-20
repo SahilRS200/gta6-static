@@ -2,7 +2,7 @@
 title: GTA 6 How to Change Clothes and Hair — Use the Safehouse, Save Outfits to Your Car, Visit a Barber
 description: In GTA 6 you change clothes at your safehouse and save outfits to your car's trunk. Hair changes at barbers, and scanning hidden magazines with Waink unlocks extra hairstyles and tattoos.
 date: 2026-11-20T20:38:00+05:30
-updated: 2026-12-13T22:36:00+05:30
+updated: 2026-12-20T08:37:00+05:30
 tags: [guide, tips, first-hours, clothes, waink]
 type: guide
 sources:
@@ -25,7 +25,7 @@ Police in GTA 6 remember what you were wearing, and VGC calls a change of outfit
 ## Hair, beard and makeup
 
 - **Barbers and stylists** across Leonida do haircuts and hair dye. For Jason they also change facial hair ([VGC](https://www.videogameschronicle.com/guide/how-to-change-hair-in-gta-6)).
-- **Lucia's makeup and nails** are done at beauty parlours, marked with a lip icon on the map.
+- **Lucia's makeup and nails** are done at beauty parlours, marked with a lip icon on the map. Her makeup smudges over time and in water; *added 20 December:* [clean it free at any sink with Freshen Up →](/news/gta-6-lucia-makeup-smears-freshen-up-sink-free-fix-focus/)
 - Both have **signature hairstyles** plus standard ones, and some styles are sold only at certain shops.
 - **Pre-order bonus:** if you got the Vice City Style pack, its haircuts, facial hair and makeup are applied at the same shops.
 

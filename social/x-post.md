@@ -1,14 +1,14 @@
 ---
-slot: 2026-12-19T22:37:00+05:30
-source: /news/gta-6-killer-karen-serial-killer-lake-bonner-hoa-four-victims/
+slot: 2026-12-20T08:38:00+05:30
+source: /news/gta-6-kiss-trick-lose-cops-clear-store-witnesses-jason-lucia/
 ---
-GTA 6 has a hidden serial killer, and she's an HOA Karen 🔪
+Cops on your tail in GTA 6? Try kissing 💋
 
-Lake Bonner, after midnight: 4 bodies, 4 notes on the rules they broke.
+Players say a Jason and Lucia kiss loses the police (relationship level 3+, not confirmed by Rockstar).
 
-🔧 Bring the Cut-Off Tool
-🏍️ Check her garage for a dirt bike
+👀 Break line of sight first
+🛒 In a busy shop, customers walk out
 
-Full route: gta6info (link in bio)
+How to do it: gta6info (link in bio)
 
-#GTA6 #GTAVI
+#GTA6 #ViceCity
