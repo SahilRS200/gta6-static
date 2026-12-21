@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-21T18:36:00+05:30
-source: /news/gta-6-pet-cemetery-ghost-cat-grayson-zombie-deer-tattoo/
+slot: 2026-12-21T22:37:00+05:30
+source: /news/gta-6-game-share-ps5-xbox-console-sharing-split-cost/
 ---
-Heard a meow in Grayson? That's GTA 6's ghost cat 🐈‍⬛
+Two friends, one GTA 6 copy? Yes, you can game share 🎮
 
-Spot it twice, then follow it to a hidden pet cemetery.
+The ₹5,999 game can run on two consoles.
 
-👻 Enter Benson Real Estate after 9 PM
-📱 Scan the magazine with WAiNK for the Zombie Deer tattoo
-🕯️ Light the last candle
+PS5: turn on Console Sharing on their PS5
+Xbox: make theirs your home Xbox
+Boxed copy? It's a code, so it works too
 
 gta6info (link in bio)
 
-#GTA6 #ViceCity
+#GTA6 #PS5 #IndianGaming

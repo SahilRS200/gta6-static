@@ -1,13 +1,13 @@
 ---
-updated: 2026-12-21T16:37:00+05:30
-headline: GTA 6 Online datamine called BS by insider Tex2: no Gold Bars, no config files, and Rockstar still silent
-search: [gta online, ghost cat, money glitch, scoop]
+updated: 2026-12-21T22:37:00+05:30
+headline: One ₹5,999 copy, two consoles: how to game share GTA 6 with a friend on PS5 and Xbox
+search: [game share, gta online, ghost cat, scoop]
 ---
 ## 🔥 Hot in India
 
-- **The GTA 6 Online datamine, now disputed.** Insider Tex2 says the crossplay and matchmaking names are just Xbox toolkit code, and there are no Gold Bars. Rockstar is silent on both sides, so don't buy any "early access". [Both sides →](/news/gta-6-online-datamine-crossplay-gold-bars-xbox-files-rumour/)
-- **The Grayson ghost cat and pet cemetery.** Spot the black cat twice, enter Benson Real Estate after 9 PM, then light the last candle. Play as Jason for the Zombie Deer tattoo. [How to do it →](/news/gta-6-pet-cemetery-ghost-cat-grayson-zombie-deer-tattoo/)
-- **A new money loop in Port Gellhorn.** Pickup trucks by the church can respawn loot cases; it's reported, not tested. The ladder bag trick is still the big earner. [Money glitches →](/news/gta-6-money-glitch-red-barn-unlimited-cash/)
+- **Game sharing GTA 6 to split the ₹5,999.** Turn on Console Sharing on a friend's PS5, or make it your home Xbox, and both of you can play one copy. Even the boxed version is a download code. [How to do it →](/news/gta-6-game-share-ps5-xbox-console-sharing-split-cost/)
+- **The GTA 6 Online datamine, now disputed.** Insider Tex2 calls it BS: no Gold Bars, no config files. Rockstar is silent, so ignore any "early access" offers. [Both sides →](/news/gta-6-online-datamine-crossplay-gold-bars-xbox-files-rumour/)
+- **The Grayson ghost cat and pet cemetery.** Spot the black cat twice, enter Benson Real Estate after 9 PM, then light the last candle. [How to do it →](/news/gta-6-pet-cemetery-ghost-cat-grayson-zombie-deer-tattoo/)
 
 ## ✅ Try this today
 

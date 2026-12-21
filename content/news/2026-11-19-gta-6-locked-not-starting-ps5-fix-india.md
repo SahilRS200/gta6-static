@@ -15,7 +15,7 @@ GTA 6 unlocked in India at **12:00 AM IST**, but not every PS5 got the memo. If 
 
 ## 1. Are you on the right account?
 
-The game unlocks only for the PSN account that bought it, or the account that redeemed the code. PlayStation India's GTA VI support page asks you to confirm you're signed in to the **pre-order account** before anything else ([PlayStation India](https://www.playstation.com/en-in/support/games/gta-vi-support/)). If a family member bought it, they need to turn on **Console Sharing and Offline Play** from their own account: *Settings > Users and Accounts > Other > Console Sharing and Offline Play > Enable*.
+The game unlocks only for the PSN account that bought it, or the account that redeemed the code. PlayStation India's GTA VI support page asks you to confirm you're signed in to the **pre-order account** before anything else ([PlayStation India](https://www.playstation.com/en-in/support/games/gta-vi-support/)). If a family member bought it, they need to turn on **Console Sharing and Offline Play** from their own account: *Settings > Users and Accounts > Other > Console Sharing and Offline Play > Enable*. Sharing one copy with a friend? [Game share guide →](/news/gta-6-game-share-ps5-xbox-console-sharing-split-cost/)
 
 ## 2. Restore licences
 

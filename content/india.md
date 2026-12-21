@@ -1,11 +1,12 @@
 ---
-updated: 2026-12-19T18:38:00+05:30
+updated: 2026-12-21T22:37:00+05:30
 headline: India's Techno Gamerz is the 5th-highest-earning GTA 6 creator in the world, about $249,900, Kapwing estimates.
 price: ₹5,999 Standard · ₹7,499 Ultimate on PlayStation Store India
 ---
 ## 🛒 Buy it
 
 - **PlayStation Store India:** ₹5,999 Standard, ₹7,499 Ultimate, as reported by Business Today. No Black Friday discount on GTA 6; Sony's sale cuts older Rockstar games like RDR2 instead. [Price and where to buy →](/gta-6-price-in-india/) · [Black Friday →](/news/gta-6-black-friday-sale-india-no-discount-ps-store/)
+- **Splitting the cost with a friend?** One digital copy (the boxed version is a download code) can run on two consoles: Console Sharing on PS5, home Xbox on Xbox. Share only with someone you trust. [How to game share →](/news/gta-6-game-share-ps5-xbox-console-sharing-split-cost/)
 - **Official GTA 6 merch?** Rockstar added 31 items on 3 December, but its store doesn't ship to India; check the seller before buying anything sold here as official. Sideshow's official GTA 6 figures are coming too, with no India shipping word yet. [What dropped →](/news/gta-6-merch-drop-31-items-manatees-jersey-rockstar-store-india/) · [Sideshow figures →](/news/gta-6-sideshow-official-sixth-scale-figures-rockstar/)
 - **Bought Ultimate (₹7,499)?** Its 16 extras unlock chapter by chapter; the '95 Grotti Cheetah only arrives in Chapter 5. [What unlocks when →](/news/gta-6-ultimate-edition-bonuses-unlock-chapters/)
 - **Want the GTA 6 controller?** The limited-edition GTA 6 DualSense is listed at ₹7,490 (Vijay Sales, pre-book). The custom GTA 6 PS5 Pro is not for sale: only about 100 were made, as gifts. [What to know →](/news/gta-6-ps5-pro-limited-edition-100-consoles-not-for-sale/)
