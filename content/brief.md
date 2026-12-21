@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-21T22:37:00+05:30
+updated: 2026-12-22T00:36:00+05:30
 headline: One ₹5,999 copy, two consoles: how to game share GTA 6 with a friend on PS5 and Xbox
 search: [game share, gta online, ghost cat, scoop]
 ---
@@ -19,4 +19,4 @@ search: [game share, gta online, ghost cat, scoop]
 
 ## 🌍 Around the world
 
-- **Still no patch since 8 December,** 13 days and counting, and no GTA 6 Christmas event announced. [What's still broken →](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/)
+- **Still no patch since 8 December,** 14 days and counting, and no GTA 6 Christmas event announced. [What's still broken →](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/)
