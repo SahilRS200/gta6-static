@@ -29,4 +29,5 @@ GameRant and VGTimes both say to treat it as a rumour until Rockstar announces s
 - **Nothing to buy yet.** There is no GTA 6 Online to pre-order. Anyone selling "early access", codes or accounts is scamming you. [Avoid these scams →](/news/gta-6-free-download-apk-scam-warning/)
 - **Paid ₹7,499 for Ultimate?** If the carry-over claim is true, your extras would follow you online. For now they unlock chapter by chapter in story mode. [What unlocks when →](/news/gta-6-ultimate-edition-bonuses-unlock-chapters/)
 - **When could it come?** Kotaku's sources say summer 2027 or later, not December. [Kotaku's report →](/news/gta-6-online-summer-2027-or-later-kotaku-sources/)
+- **Related:** a rumoured 20 December datamine claims the Xbox files mention crossplay and a 'Gold Bars' currency. [The datamine →](/news/gta-6-online-datamine-crossplay-gold-bars-xbox-files-rumour/)
 - **What's confirmed so far:** GTA 6 is single-player only, and no Online date exists. [GTA 6 Online status →](/news/gta-6-online-multiplayer-not-at-launch/) · [Everything for Indian players →](/gta-6-india/)

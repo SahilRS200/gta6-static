@@ -27,4 +27,5 @@ Some players have also spotted "opening soon" banners on apartment buildings in 
 
 - **Nothing to buy or download.** There's no GTA 6 Online to pre-order; anyone selling "early access", beta codes or accounts is scamming you. [Avoid these scams →](/news/gta-6-free-download-apk-scam-warning/)
 - **The $39.99 leak is still only a rumour.** [What it claimed →](/news/gta-6-online-leak-39-99-standalone-no-private-lobbies-rumour/)
+- **A new rumoured datamine** says the Xbox files mention crossplay, a 'Gold Bars' currency and a subscription; Rockstar hasn't confirmed it. [The datamine →](/news/gta-6-online-datamine-crossplay-gold-bars-xbox-files-rumour/)
 - **Plenty to do in the story meanwhile.** [Bulletproof cars →](/news/gta-6-bulletproof-cars-devils-rope-gauntlet-location/) · [All 8 paranormal missions →](/news/gta-6-paranormal-creepy-missions-all-8-ufo-bigfoot-ghost-ship-hell/) · [GTA 6 Online status →](/news/gta-6-online-multiplayer-not-at-launch/) · [Everything for Indian players →](/gta-6-india/)
