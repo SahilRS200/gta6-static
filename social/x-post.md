@@ -1,16 +1,15 @@
 ---
-slot: 2026-12-21T12:36:00+05:30
-source: /news/gta-6-online-datamine-crossplay-gold-bars-xbox-files-rumour/
+slot: 2026-12-21T18:36:00+05:30
+source: /news/gta-6-pet-cemetery-ghost-cat-grayson-zombie-deer-tattoo/
 ---
-Rumoured: GTA 6 Online is already in the Xbox files 👀
+Heard a meow in Grayson? That's GTA 6's ghost cat 🐈‍⬛
 
-A dataminer claims 12 co-op mission files and crossplay flags.
+Spot it twice, then follow it to a hidden pet cemetery.
 
-💰 A 'Gold Bars' currency
-🔁 A subscription, like GTA+
-
-Rockstar hasn't confirmed it. Crossplay: yes or no?
+👻 Enter Benson Real Estate after 9 PM
+📱 Scan the magazine with WAiNK for the Zombie Deer tattoo
+🕯️ Light the last candle
 
 gta6info (link in bio)
 
-#GTA6 #GTA6Online
+#GTA6 #ViceCity
