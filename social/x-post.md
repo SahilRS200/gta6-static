@@ -1,14 +1,16 @@
 ---
-slot: 2026-12-21T08:37:00+05:30
-source: /news/gta-6-scoop-container-locations-17-free-cars-cut-off-tool/
+slot: 2026-12-21T12:36:00+05:30
+source: /news/gta-6-online-datamine-crossplay-gold-bars-xbox-files-rumour/
 ---
-17 free cars and bikes are locked in GTA 6's yellow SCOOP containers 🔓
+Rumoured: GTA 6 Online is already in the Xbox files 👀
 
-Cut the lock with the Cut-off Tool from Meet the Heders.
+A dataminer claims 12 co-op mission files and crossplay flags.
 
-🏎️ Pixel Elegy: Capri pier yard
-🛡️ Emerus: Port Vice City docks, guarded
+💰 A 'Gold Bars' currency
+🔁 A subscription, like GTA+
 
-Full guide: gta6info (link in bio)
+Rockstar hasn't confirmed it. Crossplay: yes or no?
 
-#GTA6 #ViceCity
+gta6info (link in bio)
+
+#GTA6 #GTA6Online
