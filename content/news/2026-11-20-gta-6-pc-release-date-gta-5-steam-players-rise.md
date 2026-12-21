@@ -1,6 +1,6 @@
 ---
 title: GTA 6 PC Release Date — Still Not Announced; RDR2 Hits a Record 105,033 Steam Players as PC Fans Wait
-description: GTA 6 is on PS5 and Xbox Series X/S only; Rockstar has not announced a PC date. New Rockstar North Steam placeholders point to GTA IV, not GTA 6. GamesBeat reports early 2027; a new DualSense rumour is shakier.
+description: GTA 6 is on PS5 and Xbox Series X/S only and Rockstar has not announced a PC date. New Steam placeholders point to GTA IV, not GTA 6. GamesBeat reports early 2027; a DualSense rumour is shakier.
 date: 2026-11-20T11:38:00+05:30
 updated: 2026-12-21T12:36:00+05:30
 tags: [pc, whats-next, gta-5, india, rumours]
