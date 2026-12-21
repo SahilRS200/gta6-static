@@ -1,13 +1,17 @@
 ---
 title: GTA 6 Online Datamine (Rumoured) — Xbox Files Hint at Crossplay, 'Gold Bars' Currency and a Subscription
-description: A rumoured GTA 6 datamine says the Xbox files mention crossplay, a 'Gold Bars' premium currency, a subscription and 12 co-op missions. Rockstar and Microsoft have confirmed none of it.
+description: A rumoured GTA 6 datamine says the Xbox files mention crossplay, 'Gold Bars' and a subscription. Insider Tex2 calls it BS, and Rockstar and Microsoft have confirmed none of it.
 date: 2026-12-21T10:36:00+05:30
+updated: 2026-12-21T16:36:00+05:30
 tags: [gta-online, multiplayer, leaks]
 type: news
 sources:
+  - Dexerto — GTA 6 Online leak debunked as insider reveals Rockstar has "hidden" everything (21 Dec) | https://dexerto.com/gta/gta-6-online-leak-debunked-as-insider-reveals-rockstar-has-hidden-everything-3438377
   - GTA Boom — Dataminer says GTA 6 Online crossplay and "Gold Bars" are hiding in the Xbox files (20 Dec) | https://www.gtaboom.com/dataminer-says-gta-6-online-crossplay-and-gold-bars-are-hiding-in-the-xbox-files-cf42
 ---
 **This is a rumour.** On 20 December a dataminer called Roro posted on Reddit's r/GamingLeaksAndRumours that the Xbox Series version of GTA 6 already carries files for an online mode. GTA Boom went through the claims, and **neither Rockstar nor Microsoft has confirmed or commented on any of them** ([GTA Boom](https://www.gtaboom.com/dataminer-says-gta-6-online-crossplay-and-gold-bars-are-hiding-in-the-xbox-files-cf42)). Rockstar still hasn't announced GTA 6 Online.
+
+**Update, 21 December: an insider calls it fake.** Tex2, a long-time Rockstar insider, replied on GTAForums: "It's BS. There are no config files, no Shark Cards, and no gold bars." He says the crossplay and matchmaking names come from **Xbox's own GDK toolkit** and the 32-player traces are **leftovers from Red Dead Redemption 2**, "not a confirmation" ([Dexerto](https://dexerto.com/gta/gta-6-online-leak-debunked-as-insider-reveals-rockstar-has-hidden-everything-3438377)). Tex2 is not Rockstar either, and Rockstar still hasn't said anything, so treat both sides as unconfirmed.
 
 ## What the datamine claims
 

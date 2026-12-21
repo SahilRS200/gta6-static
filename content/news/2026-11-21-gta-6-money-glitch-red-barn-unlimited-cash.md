@@ -2,7 +2,7 @@
 title: GTA 6 Money Glitch After Patch 1.003.001: Ladder Stash Bag Trick, $450,000 in 2 Minutes
 description: GTA 6 money glitch after update 1.003.001: drop a stash bag by a ladder, pick it up and climb, and it roughly doubles, up to about $300,000. Plus the swamp brick loop.
 date: 2026-11-21T16:38:00+05:30
-updated: 2026-12-18T22:36:00+05:30
+updated: 2026-12-21T16:36:00+05:30
 tags: [money, glitch, tips, guide, progress, patch, ladder]
 type: guide
 sources:
@@ -22,6 +22,8 @@ sources:
   - ComicBook.com — GTA 6 players find another infinite money glitch | https://comicbook.com/gaming/news/gta-6-players-find-another-infinite-money-glitch-and-its-the-best-one-so-far/
   - ComicBook.com — GTA 6 players found a new infinite spawn money glitch | https://comicbook.com/gaming/news/gta-6-players-found-a-new-infinite-spawn-money-glitch-where-to-go-how-to-do-it/
   - Game Rant — GTA 6 players have found yet another infinite money glitch | https://gamerant.com/gta-6-infinite-money-glitch/
+  - Notebookcheck — GTA 6: Rockstar patches money glitch, players immediately find two new ones (16 Dec) | https://www.notebookcheck.net/GTA-6-Rockstar-patches-money-glitch-players-immediately-find-two-new-ones.1480578.0.html
+  - Power Up Gaming — GTA 6 players discover repeatable loot glitches (16 Dec) | https://powerupgaming.co.uk/2026/12/16/gta-6-players-discover-repeatable-loot-glitches/
   - Kotaku — There's an infinite money glitch in GTA 6, but many players are refusing to use it | https://kotaku.com/gta-6-infinite-money-glitch-how-to-rockstar-games-ps5-2000758907
 ---
 **Update, 18 December: the ladder trick, the easiest one yet.** VICE tested a new stash bag duplication that works **after the December patch** and needs only one character: it made **over $450,000 in two minutes** ([VICE](https://vice.com/en/article/gta-6-new-money-glitch-ladder), 18 December). Khel Now reports the same trick works with either Jason or Lucia ([Khel Now](https://khelnow.com/gaming/gta-6-ladder-bag-duplication-money-glitch-202612)).
@@ -45,6 +47,8 @@ sources:
 6. **Fence it.** Bring your partner (Jason or Lucia) and have them sell while you keep collecting. Your bank still tops out at $2 million. [The bank limit →](/news/gta-6-buckme-bank-limit-cant-deposit-money-family-savings/)
 
 Similar loops have been patched within days, so make a manual save first and don't count on it after the next patch. Want a bigger trunk for it? [The van storage glitch →](/news/gta-6-van-storage-glitch-10-slot-trunk-any-car/)
+
+**Also reported, 16 December: a Port Gellhorn loot loop.** Notebookcheck and Power Up Gaming describe a second respawn spot: the **pickup trucks parked beside the Gellhorn Center of Praise & Purpose** sometimes carry **loot cases in their beds**. Take a case, drive out of sight, come back and the loot can be there again; if no truck has a case, save and reload ([Notebookcheck](https://www.notebookcheck.net/GTA-6-Rockstar-patches-money-glitch-players-immediately-find-two-new-ones.1480578.0.html), [Power Up Gaming](https://powerupgaming.co.uk/2026/12/16/gta-6-players-discover-repeatable-loot-glitches/)). Expect **0 to 3 cases** a visit. Neither outlet gives a payout or tested it themselves; it comes from a Reddit post and a YouTube Short, so treat it as a bonus stop, not a sure thing.
 
 **Update, 10 December: the drop trick is dead, a new handover trick works.** VICE now reports the crouch-and-drop stash bag glitch **no longer works after update 1.003.001** (8 December): you can still drop and pick up the bag, but the loot doesn't grow ([VICE](https://www.vice.com/en/article/gta-6-update-1-003-001-money-glitch/)). Players found a replacement within a day, which VICE and games.gg wrote up on 9 December ([VICE](https://www.vice.com/en/article/gta-6-money-glitch-after-patch/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-new-money-glitch-after-patch-1-003-001/)):
 
