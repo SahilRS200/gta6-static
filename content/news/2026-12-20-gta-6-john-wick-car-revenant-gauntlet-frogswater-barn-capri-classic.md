@@ -28,4 +28,4 @@ At **Capri Classic** in Capri, south of Tortoise Lake ([iGeeksBlog](https://www.
 2. Add **twin black hood stripes**.
 3. **Lower the hood scoop** and **remove the tall wing**.
 
-Want a Gauntlet that takes bullets instead? [The bulletproof Devil's Rope Gauntlet →](/news/gta-6-bulletproof-cars-devils-rope-gauntlet-location/) · More film cars: [the real Back to the Future car →](/news/gta-6-delorean-1985-code-fake-dinka-blista-flx-pwrd-waning-sands/) · [the Christine car →](/news/gta-6-christine-car-easter-egg-driveshaft-devanity-north-leonard-county/) · [Playing from India →](/gta-6-india/)
+Want a Gauntlet that takes bullets instead? [The bulletproof Devil's Rope Gauntlet →](/news/gta-6-bulletproof-cars-devils-rope-gauntlet-location/) · More free cars: [17 in SCOOP containers →](/news/gta-6-scoop-container-locations-17-free-cars-cut-off-tool/) · More film cars: [the real Back to the Future car →](/news/gta-6-delorean-1985-code-fake-dinka-blista-flx-pwrd-waning-sands/) · [the Christine car →](/news/gta-6-christine-car-easter-egg-driveshaft-devanity-north-leonard-county/) · [Playing from India →](/gta-6-india/)

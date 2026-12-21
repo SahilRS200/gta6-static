@@ -1,18 +1,18 @@
 ---
-updated: 2026-12-21T00:36:00+05:30
-headline: GTA 6 has a John Wick car: a rusty '69-style Revenant Gauntlet is hiding in a Kelly County barn
-search: [john wick, kiss trick, tom hardy, makeup]
+updated: 2026-12-21T08:37:00+05:30
+headline: 17 free cars are locked inside GTA 6's yellow SCOOP containers, including a Skyline-style Elegy and an Emerus
+search: [scoop, john wick, kiss trick, makeup]
 ---
 ## 🔥 Hot in India
 
-- **The John Wick car, found in a Frogswater barn.** The Bravado Revenant Gauntlet sits west of Ambrosia; registering it costs about $23,000, and gunmetal paint at Capri Classic finishes the look. [Where it is →](/news/gta-6-john-wick-car-revenant-gauntlet-frogswater-barn-capri-classic/)
-- **The Jason and Lucia kiss trick.** At relationship level 3 or 4, break line of sight and hold a kiss to lose the cops. A player find, not confirmed. [How to do it →](/news/gta-6-kiss-trick-lose-cops-clear-store-witnesses-jason-lucia/)
-- **Tom Hardy vs his MobLand crew, over GTA 6.** One unnamed source tells The Sun he finishes missions in his trailer before coming to set. Unconfirmed. [What's reported →](/news/gta-6-tom-hardy-mobland-filming-delay-report-trailer/)
+- **17 free cars in yellow SCOOP containers.** Cut the lock with the Cut-off Tool from Meet the Heders; the Pixel Elegy and Emerus are the prizes. [All locations →](/news/gta-6-scoop-container-locations-17-free-cars-cut-off-tool/)
+- **The John Wick car, in a Frogswater barn.** The Revenant Gauntlet sits west of Ambrosia; registering it costs about $23,000. [Where it is →](/news/gta-6-john-wick-car-revenant-gauntlet-frogswater-barn-capri-classic/)
+- **The Jason and Lucia kiss trick.** Break line of sight and kiss to lose the cops. [How to do it →](/news/gta-6-kiss-trick-lose-cops-clear-store-witnesses-jason-lucia/)
 
 ## ✅ Try this today
 
-- **Lucia's makeup smeared in the rain?** Freshen Up at any sink cleans it free. [The free fix →](/news/gta-6-lucia-makeup-smears-freshen-up-sink-free-fix-focus/)
-- **The "1985" DeLorean code is fake.** The real nod is a silver '85 Dinka Blista in Waning Sands. [Where to find it →](/news/gta-6-delorean-1985-code-fake-dinka-blista-flx-pwrd-waning-sands/)
+- **Scan before you keep.** WAiNK shows a container car's tracker and registration price first. [The steps →](/news/gta-6-scoop-container-locations-17-free-cars-cut-off-tool/)
+- **Lucia's makeup smeared?** Freshen Up at any sink fixes it free. [The fix →](/news/gta-6-lucia-makeup-smears-freshen-up-sink-free-fix-focus/)
 
 ## 🛠️ Fix of the day
 
@@ -20,4 +20,5 @@ search: [john wick, kiss trick, tom hardy, makeup]
 
 ## 🌍 Around the world
 
+- **Tom Hardy vs his MobLand crew,** reportedly over GTA 6. One unnamed source; unconfirmed. [What's reported →](/news/gta-6-tom-hardy-mobland-filming-delay-report-trailer/)
 - **Still no patch since 8 December,** 13 days and counting. [What's still broken →](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/)

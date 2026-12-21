@@ -22,7 +22,7 @@ Wondering why you can't open that crate or that locked door yet? GTA 6 gives you
 ## Chapter 2 and 3: breaking in
 
 - **Slim Jim** — opens cars without setting off the alarm. Arrives in Chapter 2's *Moses*.
-- **Pry Bar** and **Cut-Off Tool** — break open sealed crates and cut heavy locks on containers and some vehicles. Both come in Chapter 3's *Meet the Heders*.
+- **Pry Bar** and **Cut-Off Tool** — break open sealed crates and cut heavy locks on containers and some vehicles. Both come in Chapter 3's *Meet the Heders*.  Use the Cut-Off Tool on the yellow SCOOP containers for free cars: [all 17 →](/news/gta-6-scoop-container-locations-17-free-cars-cut-off-tool/)
 - **Dye Pack Jammer** — stops the dye packs hidden in marked bills from going off during bank and payday-loan robberies. Comes in Chapter 3's *Credit Check*.
 - **Key Cloner** — steals keyless high-end cars. You get it during Randy's job to steal a Zorrusso, after you meet him in Chapter 3. [How car theft works →](/news/gta-6-how-to-steal-cars-waink-app-hotwire-key-cloner/)
 - **Snap Gun** — picks door locks without tripping alarms. It's the odd one out: finish **one of Yasmani's jewellery jobs**, which open up after Chapter 3's *Boobie Time* ([safe codes and walkthrough](/news/gta-6-yasmani-jewelry-jobs-safe-codes-snap-gun/)). Both it and the Dye Pack Jammer matter most in [bank robberies](/news/gta-6-how-to-rob-a-bank-vault-payouts-marked-bills/).

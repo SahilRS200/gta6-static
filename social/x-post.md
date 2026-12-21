@@ -1,14 +1,14 @@
 ---
-slot: 2026-12-20T22:37:00+05:30
-source: /news/gta-6-john-wick-car-revenant-gauntlet-frogswater-barn-capri-classic/
+slot: 2026-12-21T08:37:00+05:30
+source: /news/gta-6-scoop-container-locations-17-free-cars-cut-off-tool/
 ---
-GTA 6 has a John Wick car, and it's rusting in a barn 🚗
+17 free cars and bikes are locked in GTA 6's yellow SCOOP containers 🔓
 
-It's the Revenant Gauntlet, in a red barn in Frogswater, west of Ambrosia.
+Cut the lock with the Cut-off Tool from Meet the Heders.
 
-🔑 Register it: about $23,000
-🎨 Capri Classic: gunmetal paint, black hood stripes, no wing
+🏎️ Pixel Elegy: Capri pier yard
+🛡️ Emerus: Port Vice City docks, guarded
 
 Full guide: gta6info (link in bio)
 
-#GTA6 #GTAVI
+#GTA6 #ViceCity
