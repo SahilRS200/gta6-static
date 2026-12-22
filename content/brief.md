@@ -1,7 +1,7 @@
 ---
-updated: 2026-12-22T14:37:00+05:30
+updated: 2026-12-22T20:36:00+05:30
 headline: GTA 6 hides a $4,200 Arthur Morgan "Howdy!" livery, a skeleton in his hat for your Caracara 4x4
-search: [arthur morgan, cell tower, licence, game share]
+search: [arthur morgan, cell tower, licence, christmas house]
 ---
 ## 🔥 Hot in India
 
@@ -11,8 +11,8 @@ search: [arthur morgan, cell tower, licence, game share]
 
 ## ✅ Try this today
 
+- **Christmas is in three days, and Leonida has a Christmas House.** Visit the red-and-white stilt house in Key Lento after dark and scan it, the Festive Poodle and the Rudolph Tao boat with WAiNK. [Where it is →](/news/gta-6-christmas-house-key-lento-festive-poodle-rudolph-tao-boat/)
 - **Game share GTA 6 to split the ₹5,999.** Console Sharing on a friend's PS5, or make it your home Xbox. [How to do it →](/news/gta-6-game-share-ps5-xbox-console-sharing-split-cost/)
-- **17 free cars in yellow SCOOP containers.** Cut the lock with the Cut-off Tool. [All locations →](/news/gta-6-scoop-container-locations-17-free-cars-cut-off-tool/)
 
 ## 🌍 Around the world
 
