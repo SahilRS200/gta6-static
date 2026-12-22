@@ -1,12 +1,14 @@
 ---
-slot: 2026-12-22T18:37:00+05:30
-source: /news/gta-6-arthur-morgan-hat-rdr2-easter-egg-port-gellhorn-yard-sale/
+slot: 2026-12-22T22:37:00+05:30
+source: /news/gta-6-no-post-game-after-ending-rob-nelson-explains-free-roam-rewind/
 ---
-Arthur Morgan is hiding in GTA 6. Twice 🤠
+Beat GTA 6 and got sent back before the final mission? That's on purpose 🎬
 
-🎩 His hat: $35 at a Port Gellhorn yard sale
-🛻 His "Howdy!" livery: $4,200 for the Caracara 4x4 at Wasteland Off-Road
+Rockstar says a world after the ending didn't work.
 
-Steps: gta6info (link in bio)
+💾 Save by hand before the finale
+🎮 After the credits: 61 cheats + the 100% list
 
-#GTA6 #RDR2
+More: gta6info (link in bio)
+
+#GTA6 #GTAVI

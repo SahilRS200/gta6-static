@@ -42,3 +42,5 @@ At the other extreme, a speedrunner has finished the story in 21 hours 38 minute
 There is no menu to replay finished missions, so [save before the ones you want to play again](/news/gta-6-replay-missions-no-replay-menu-save-slots/).
 
 These are early figures from reviewers and press reports; we'll update this post if Rockstar shares official numbers. More for Indian players: [everything you need to know →](/gta-6-india/)
+
+Related: [why GTA 6 has no post-game and rewinds to before the final mission](/news/gta-6-no-post-game-after-ending-rob-nelson-explains-free-roam-rewind/), as Rockstar's Rob Nelson explains.

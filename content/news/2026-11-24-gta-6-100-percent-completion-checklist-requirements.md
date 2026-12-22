@@ -34,3 +34,5 @@ Planning to finish everything in Leonida? GTA 6 tracks it with a **100% checklis
 - Scan **200 of 277** base-model vehicles, find **50 of 66** standard-issue weapons and study **100 of 255** animals ([PowerPyx](https://www.powerpyx.com/gta-6-100-completion-checklist-guide/)). The birds count: [birdwatching guide →](/news/gta-6-birdwatching-62-bird-species-wildlife-logbook/)
 
 These counts come from guide writers at launch, not from Rockstar, and could shift with a patch. Going for the Platinum? 100% is the biggest part of it: [trophy list →](/news/gta-6-trophy-list-platinum-missable-trophy-guide/)
+
+Related: [why GTA 6 has no post-game and rewinds to before the final mission](/news/gta-6-no-post-game-after-ending-rob-nelson-explains-free-roam-rewind/), as Rockstar's Rob Nelson explains.
