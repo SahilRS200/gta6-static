@@ -52,6 +52,8 @@ A crash can cost you progress, so [make a manual save regularly →](/news/gta-6
 
 PlayStation's page splits it: **PlayStation Support** for launch, download, code and refund problems; **Rockstar Support** for bugs and gameplay issues. Game runs but glitches? See [the launch bugs players are reporting →](/news/gta-6-bugs-glitches-launch-falling-through-map/)
 
+Got a "will expire in 15 minutes" alert after playing offline? [Here's what it means →](/news/gta-6-ps5-will-expire-in-15-minutes-licence-warning-offline-fix/)
+
 Thinking of a refund instead? Sony refuses most once the download (pre-load included) has started: [GTA 6 refund rules →](/news/gta-6-refund-ps5-xbox-denied-preload-rule-india/)
 
 Once you're in: [19 hidden features the game doesn't tell you →](/news/gta-6-tips-hidden-features-spoiler-free/) · [everything Indian players need to know →](/gta-6-india/)
