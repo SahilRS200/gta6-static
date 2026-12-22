@@ -1,13 +1,13 @@
 ---
-updated: 2026-12-22T00:36:00+05:30
-headline: One ₹5,999 copy, two consoles: how to game share GTA 6 with a friend on PS5 and Xbox
-search: [game share, gta online, ghost cat, scoop]
+updated: 2026-12-22T08:37:00+05:30
+headline: A GTA 6 cell tower calls Jason by name, and solving it wins a free 1982 Crawler
+search: [cell tower, game share, gta online, scoop]
 ---
 ## 🔥 Hot in India
 
-- **Game sharing GTA 6 to split the ₹5,999.** Turn on Console Sharing on a friend's PS5, or make it your home Xbox, and both of you can play one copy. Even the boxed version is a download code. [How to do it →](/news/gta-6-game-share-ps5-xbox-console-sharing-split-cost/)
-- **The GTA 6 Online datamine, now disputed.** Insider Tex2 calls it BS: no Gold Bars, no config files. Rockstar is silent, so ignore any "early access" offers. [Both sides →](/news/gta-6-online-datamine-crossplay-gold-bars-xbox-files-rumour/)
-- **The Grayson ghost cat and pet cemetery.** Spot the black cat twice, enter Benson Real Estate after 9 PM, then light the last candle. [How to do it →](/news/gta-6-pet-cemetery-ghost-cat-grayson-zombie-deer-tattoo/)
+- **The Manifest Canyon cell tower mystery.** A stranger rings you at the hilltop tower and says leave. Come back two in-game days later, read code 6156 on the computer and open Nancy's garage for a free Canis Crawler. [How to do it →](/news/gta-6-cell-tower-mystery-manifest-canyon-nancy-crawler-code-6156/)
+- **Game sharing GTA 6 to split the ₹5,999.** Turn on Console Sharing on a friend's PS5, or make it your home Xbox. Even the boxed copy is a download code. [How to do it →](/news/gta-6-game-share-ps5-xbox-console-sharing-split-cost/)
+- **The GTA 6 Online datamine, now disputed.** Insider Tex2 calls it BS and Rockstar is silent, so ignore any "early access" offers. [Both sides →](/news/gta-6-online-datamine-crossplay-gold-bars-xbox-files-rumour/)
 
 ## ✅ Try this today
 

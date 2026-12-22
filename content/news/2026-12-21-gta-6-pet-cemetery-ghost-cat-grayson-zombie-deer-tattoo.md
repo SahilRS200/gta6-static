@@ -32,4 +32,4 @@ One of GTA 6's creepier free-roam secrets is a nod to Stephen King's *Pet Semata
 
 ## More creepy finds
 
-[All 8 paranormal quests →](/news/gta-6-paranormal-creepy-missions-all-8-ufo-bigfoot-ghost-ship-hell/) · [La Llorona's haunted car, also in Lummox County →](/news/gta-6-la-llorona-ghost-woman-haunted-car-easter-egg-lummox-county/) · [all guides →](/guides/)
+[All 8 paranormal quests →](/news/gta-6-paranormal-creepy-missions-all-8-ufo-bigfoot-ghost-ship-hell/) · [La Llorona's haunted car, also in Lummox County →](/news/gta-6-la-llorona-ghost-woman-haunted-car-easter-egg-lummox-county/) · [The Manifest Canyon cell tower that calls you by name →](/news/gta-6-cell-tower-mystery-manifest-canyon-nancy-crawler-code-6156/) · [all guides →](/guides/)

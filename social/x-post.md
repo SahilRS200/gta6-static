@@ -1,15 +1,16 @@
 ---
-slot: 2026-12-21T22:37:00+05:30
-source: /news/gta-6-game-share-ps5-xbox-console-sharing-split-cost/
+slot: 2026-12-22T08:37:00+05:30
+source: /news/gta-6-cell-tower-mystery-manifest-canyon-nancy-crawler-code-6156/
 ---
-Two friends, one GTA 6 copy? Yes, you can game share 🎮
+A GTA 6 cell tower knows your name and wants you gone 📞
 
-The ₹5,999 game can run on two consoles.
+Ignore it. The prize: a free 1982 Canis Crawler.
 
-PS5: turn on Console Sharing on their PS5
-Xbox: make theirs your home Xbox
-Boxed copy? It's a code, so it works too
+🗼 Force the hut door, Manifest Canyon
+⏳ Wait 2 in-game days
+💻 Read code 6156 inside
+🔑 Open Nancy's garage
 
-gta6info (link in bio)
+Steps: gta6info (link in bio)
 
-#GTA6 #PS5 #IndianGaming
+#GTA6 #ViceCity

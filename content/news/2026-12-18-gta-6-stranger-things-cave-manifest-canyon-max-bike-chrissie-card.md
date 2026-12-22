@@ -30,6 +30,7 @@ Players have found a hidden cave in the desert north of Leonida that looks a lot
 
 ## More spooky Easter eggs
 
+- [The Manifest Canyon cell tower mystery and Nancy's free Crawler](/news/gta-6-cell-tower-mystery-manifest-canyon-nancy-crawler-code-6156/)
 - [Silent Hill room in the Marbelle Hotel](/news/gta-6-silent-hill-easter-egg-marbelle-hotel-safe-code-955214/)
 - [The Gliding Man mystery: all 4 fire towers](/news/gta-6-gliding-man-mystery-fire-towers-shed-code-moreau-radio/)
 - [Pennywise clown in the Haymarket Hotel elevator](/news/gta-6-pennywise-clown-easter-egg-haymarket-hotel-elevator/)
