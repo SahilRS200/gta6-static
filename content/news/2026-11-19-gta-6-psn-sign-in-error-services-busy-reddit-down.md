@@ -35,4 +35,6 @@ As India's **12:00 AM IST** unlock got close, PlayStation players started report
 
 GTA 6 has **no online multiplayer at launch** ([why →](/news/gta-6-online-multiplayer-not-at-launch/)), so there are no game servers to crash. The pinch points are PSN sign-in, the PlayStation Store and code redemption.
 
+On Xbox instead? Related: [the 22 December Xbox Live sign-in outage and how a home Xbox keeps GTA 6 playable →](/news/gta-6-xbox-live-down-sign-in-outage-december-22-fixed-home-xbox/)
+
 [Everything Indian players need to know →](/gta-6-india/)

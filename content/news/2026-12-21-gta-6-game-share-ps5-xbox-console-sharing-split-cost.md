@@ -43,5 +43,6 @@ Xbox limits how often you can change your home Xbox, so don't flip it back and f
 - **Ultimate Edition extras may not follow.** Bonus items and pre-order content can be tied to the buying account, so your friend may not get them ([Cultured Vultures](https://culturedvultures.com/how-to-game-share-gta-6-on-ps5-and-xbox/)). Extras missing on your own Xbox? [Try the Quick Resume fix →](/news/gta-6-ultimate-edition-items-missing-xbox-quick-resume-fix/)
 - **Lost access to the console?** You can deactivate all devices from Account Management, but only once every 6 months ([PlayStation India](https://www.playstation.com/en-in/support/account/ps5-console-sharing-offline-play/)).
 - **Padlock on the game tile?** Check the buying account has sharing on, then restore licences. [PS5 locked or not starting →](/news/gta-6-locked-not-starting-ps5-fix-india/) Licence "will expire" alert? [The 15-minute warning fix →](/news/gta-6-ps5-will-expire-in-15-minutes-licence-warning-offline-fix/)
+- **GTA 6 wouldn't start during an Xbox Live outage?** A home Xbox can still launch it offline. [The 22 December outage fix →](/news/gta-6-xbox-live-down-sign-in-outage-december-22-fixed-home-xbox/)
 
 More for Indian players: [the GTA 6 India hub →](/gta-6-india/)
