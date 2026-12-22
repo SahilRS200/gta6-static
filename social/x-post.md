@@ -1,16 +1,12 @@
 ---
-slot: 2026-12-22T12:36:00+05:30
-source: /news/gta-6-ps5-will-expire-in-15-minutes-licence-warning-offline-fix/
+slot: 2026-12-22T18:37:00+05:30
+source: /news/gta-6-arthur-morgan-hat-rdr2-easter-egg-port-gellhorn-yard-sale/
 ---
-PS5 offline to dodge GTA 6 patches? Read this ⚠️
+Arthur Morgan is hiding in GTA 6. Twice 🤠
 
-A digital player got a "will expire in 15 minutes" alert.
+🎩 His hat: $35 at a Port Gellhorn yard sale
+🛻 His "Howdy!" livery: $4,200 for the Caracara 4x4 at Wasteland Off-Road
 
-The fix:
-🌐 Go online until it clears
-🎮 Console Sharing and Offline Play: ON
-🔄 Restore Licences (saves stay)
+Steps: gta6info (link in bio)
 
-Full fix: gta6info (link in bio)
-
-#GTA6 #PS5
+#GTA6 #RDR2
