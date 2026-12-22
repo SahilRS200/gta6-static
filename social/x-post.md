@@ -1,16 +1,16 @@
 ---
-slot: 2026-12-22T08:37:00+05:30
-source: /news/gta-6-cell-tower-mystery-manifest-canyon-nancy-crawler-code-6156/
+slot: 2026-12-22T12:36:00+05:30
+source: /news/gta-6-ps5-will-expire-in-15-minutes-licence-warning-offline-fix/
 ---
-A GTA 6 cell tower knows your name and wants you gone 📞
+PS5 offline to dodge GTA 6 patches? Read this ⚠️
 
-Ignore it. The prize: a free 1982 Canis Crawler.
+A digital player got a "will expire in 15 minutes" alert.
 
-🗼 Force the hut door, Manifest Canyon
-⏳ Wait 2 in-game days
-💻 Read code 6156 inside
-🔑 Open Nancy's garage
+The fix:
+🌐 Go online until it clears
+🎮 Console Sharing and Offline Play: ON
+🔄 Restore Licences (saves stay)
 
-Steps: gta6info (link in bio)
+Full fix: gta6info (link in bio)
 
-#GTA6 #ViceCity
+#GTA6 #PS5
