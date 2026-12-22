@@ -28,3 +28,5 @@ Seen GTA 6 screenshots of Jason and Lucia with hairstyles, tattoos and body type
 - **On Xbox?** Auto-uploaded clips have triggered suspensions. [How to stay safe →](/news/gta-6-xbox-ban-auto-upload-clips-turn-off/)
 
 Related: [GTA 6 in India](/gta-6-india/) · [How saving works in GTA 6](/news/gta-6-how-to-save-manual-save-crash-lost-progress/)
+
+Related: [GTA 6 PS5 licence warning and offline fix](/news/gta-6-ps5-will-expire-in-15-minutes-licence-warning-offline-fix/).

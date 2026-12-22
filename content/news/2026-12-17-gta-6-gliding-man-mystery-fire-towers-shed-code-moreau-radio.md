@@ -30,3 +30,5 @@ Who the Gliding Man is, what happened to the missing rangers, and where to go af
 ## More mysteries
 
 [The Evergreen Cabin code worth $60,000 →](/news/gta-6-evergreen-cabin-code-7304-leonidan-supremacy-mystery/) · [the burning lighthouse radio message →](/news/gta-6-hidden-radio-message-circoloco-burning-lighthouse-mystery/) · [the RDR2 Spider Dream clues →](/news/gta-6-rdr2-spider-dream-mystery-clues-capri-house-spider-sign/) · [all 8 paranormal missions →](/news/gta-6-paranormal-creepy-missions-all-8-ufo-bigfoot-ghost-ship-hell/)
+
+Related: [GTA 6 cell tower mystery in Manifest Canyon](/news/gta-6-cell-tower-mystery-manifest-canyon-nancy-crawler-code-6156/).

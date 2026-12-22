@@ -26,3 +26,5 @@ Most fast cars in GTA 6 have a tiny trunk, so a big robbery haul means a slow va
 - **It's an exploit, so Rockstar may patch it.** Do it on a save you don't mind, and make a manual save first. [How to save →](/news/gta-6-how-to-save-manual-save-crash-lost-progress/)
 
 Related: [Swamp money glitch that fills a van fast](/news/gta-6-money-glitch-red-barn-unlimited-cash/) · [Fastest cars and where to find them](/news/gta-6-fastest-cars-where-to-find-ruiner-nitrous-early/) · [The manure-spreader robbery trick](/news/gta-6-manure-spreader-tractor-rob-jewelry-store-trick/) · [GTA 6 in India](/gta-6-india/)
+
+Related: [Advanced GTA 6 tips](/news/gta-6-advanced-tips-guard-dogs-pet-snacks-gold-guns/) and the [Bluegrass secret warehouse](/news/gta-6-secret-warehouse-bluegrass-free-weapons-body-armor/).

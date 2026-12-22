@@ -33,3 +33,5 @@ These come from players, not Rockstar ([Notebookcheck](https://www.notebookcheck
 4. **Don't buy the items again yet.** Repurchased clothes reportedly vanished after a reload.
 
 Some extras also only unlock later in the story, so check [when each Ultimate bonus unlocks](/news/gta-6-ultimate-edition-bonuses-unlock-chapters/) before assuming yours are missing. We'll change this fix's status when a patch lands. Every open problem is on our [fixes page](/fixes/).
+
+Related: [GTA 6 PS5 licence warning and offline fix](/news/gta-6-ps5-will-expire-in-15-minutes-licence-warning-offline-fix/).

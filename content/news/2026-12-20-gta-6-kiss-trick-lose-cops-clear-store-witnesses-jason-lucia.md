@@ -37,3 +37,5 @@ Neither report says how many stars it works on, so don't count on it at five or 
 - **Save before you try it on a big job.** [How to save manually →](/news/gta-6-how-to-save-manual-save-crash-lost-progress/)
 
 Related: [GTA 6 sync shot, the other move Jason and Lucia do together →](/news/gta-6-sync-shot-jason-lucia-tag-two-enemies-takedown/) · [Everything for Indian players →](/gta-6-india/)
+
+Related: [Why police can arrest you after self-defence](/news/gta-6-police-arrest-you-for-self-defense-npc-starts-fight/).

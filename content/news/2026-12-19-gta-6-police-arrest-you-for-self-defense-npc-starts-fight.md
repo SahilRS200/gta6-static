@@ -33,3 +33,5 @@ There's no fix. Our suggestions, based on how the wanted system works:
 - **Holster your gun** in crowds; a visible weapon makes locals react faster.
 
 We'll change this fix's status if a patch addresses it. Every open problem is on our [fixes page](/fixes/), and the next update's status is [here](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/).
+
+Related: [GTA 6 kiss trick to lose cops](/news/gta-6-kiss-trick-lose-cops-clear-store-witnesses-jason-lucia/) and the [combat moves list for PS5 and Xbox](/news/gta-6-combat-moves-list-ps5-xbox-buttons-jason-lucia/).

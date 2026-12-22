@@ -34,3 +34,5 @@ Driving it out doesn't make it yours. **Scan it with WAiNK** to see the tracker 
 Can't wait for Chapter 3? games.gg says the **Purple Drank Emerus** on Waxman Island sits in a container that's already open.
 
 More free rides: [the John Wick barn car →](/news/gta-6-john-wick-car-revenant-gauntlet-frogswater-barn-capri-classic/) · [Every tool and when you get it →](/news/gta-6-equipment-list-all-12-tools-how-to-unlock/) · [How WAiNK and stealing cars work →](/news/gta-6-how-to-steal-cars-waink-app-hotwire-key-cloner/) · [Playing from India →](/gta-6-india/)
+
+Related: [GTA 6 Dolos exotic car rental hidden garage](/news/gta-6-dolos-exotic-car-rental-hidden-garage-three-cars-51000/).

@@ -36,3 +36,5 @@ Players have found a hidden cave in the desert north of Leonida that looks a lot
 - [Pennywise clown in the Haymarket Hotel elevator](/news/gta-6-pennywise-clown-easter-egg-haymarket-hotel-elevator/)
 - [Every trading card set and what they sell for](/news/gta-6-trading-cards-480-collectible-cards-sell-pawn-shop-panini/)
 - [Every guide →](/guides/)
+
+Related: [GTA 6 cell tower mystery in Manifest Canyon](/news/gta-6-cell-tower-mystery-manifest-canyon-nancy-crawler-code-6156/).
