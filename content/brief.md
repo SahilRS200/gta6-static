@@ -1,17 +1,13 @@
 ---
-updated: 2026-12-23T04:36:00+05:30
-headline: Xbox Live was down 6 hours on 22 Dec, locking players out of GTA 6; it's fixed, so set your home Xbox now
-search: [outage, dlc, post-game, christmas house]
+updated: 2026-12-23T10:36:00+05:30
+headline: Christmas is 2 days away and GTA 6 has no snow, but Leonida's hidden Christmas House is lit up every night
+search: [christmas house, outage, snow, dlc]
 ---
 ## 🔥 Hot in India
 
-- **A six-hour Xbox Live outage kept GTA 6 from starting.** Sign-in broke from about 4 PM to 9:47 PM IST on 22 December; Microsoft blamed a server syncing error. Make your console your home Xbox so GTA 6 can start offline next time. [The fix →](/news/gta-6-xbox-live-down-sign-in-outage-december-22-fixed-home-xbox/)
-- **A rumoured five-chapter story expansion.** Fan accounts claim new chapters in January 2027 with Niko Bellic; Rockstar has announced nothing. [What's been said →](/news/gta-6-story-dlc-map-expansions-schreier-sideways/)
-- **Why GTA 6 has no post-game.** Rockstar's Rob Nelson says the credits drop you back before the final mission on purpose. [What it means →](/news/gta-6-no-post-game-after-ending-rob-nelson-explains-free-roam-rewind/)
-
-## ✅ Try this today
-
-- **Christmas is in two days, and Leonida has a Christmas House.** Scan the red-and-white stilt house in Key Lento after dark with WAiNK. [Where it is →](/news/gta-6-christmas-house-key-lento-festive-poodle-rudolph-tao-boat/)
+- **GTA 6's Christmas House is the festive spot to hit this week.** A red-and-white stilt house in Key Lento lights up after dark; scan it, the Festive Poodle and the Rudolph Tao boat with WAiNK. [Where it is →](/news/gta-6-christmas-house-key-lento-festive-poodle-rudolph-tao-boat/)
+- **Xbox explains the six-hour outage that blocked GTA 6.** Its CTO says cloud servers fell out of sync; everything was fully back by about 10:28 PM IST on 22 December. Set your home Xbox so GTA 6 starts offline next time. [The fix →](/news/gta-6-xbox-live-down-sign-in-outage-december-22-fixed-home-xbox/)
+- **No snow in Leonida, officially.** Modders switched on hidden snow weather, but Rockstar hasn't announced any winter update. [What's real →](/news/gta-6-snow-hidden-weather-game-files-modders-not-official/)
 
 ## 🛠️ Fix of the day
 
@@ -19,4 +15,5 @@ search: [outage, dlc, post-game, christmas house]
 
 ## 🌍 Around the world
 
-- **Still no patch since 8 December,** two weeks now, and no GTA 6 Christmas event announced. [What's still broken →](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/)
+- **A rumoured five-chapter story expansion.** Fan accounts claim January 2027; Rockstar has announced nothing. [What's been said →](/news/gta-6-story-dlc-map-expansions-schreier-sideways/)
+- **Still no patch since 8 December.** [What's still broken →](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/)
