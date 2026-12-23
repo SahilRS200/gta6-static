@@ -1,13 +1,16 @@
 ---
-title: GTA 6 Hidden Radio Message Points to a Burning Lighthouse, and No One Has Solved It Yet
-description: A distorted voice in a GTA 6 CircoLoco Records Radio track mentions a burning lighthouse and a hidden city. A player has now traced a sunken road and shipwreck at sea. Still unsolved.
+title: GTA 6 Hidden Radio Message and the Atlantis Ruins: Burning Lighthouse Mystery Still Unsolved
+description: A hidden voice in a GTA 6 CircoLoco Radio track talks of a burning lighthouse and a hidden city. Players followed it to sunken "Atlantis" ruins with a blocked entrance. Still unsolved.
 date: 2026-12-09T16:37:00+05:30
-updated: 2026-12-12T18:37:00+05:30
-tags: [easter-eggs, radio, mystery]
+updated: 2026-12-23T18:36:00+05:30
+tags: [easter-eggs, radio, mystery, scuba]
 type: news
 sources:
   - Entertainment Weekly (via AOL) — GTA VI players discover a creepy hidden message on the radio | https://aol.com/articles/gta-vi-players-discover-creepy-180945000.html
   - Notebookcheck — GTA 6 hidden city: player finds promising clue | https://www.notebookcheck.net/GTA-6-hidden-city-Player-finds-promising-clue-and-calls-on-others-to-join.1472707.0.html
+  - GameSpot — GTA 6 players may have discovered Leonida's own version of Atlantis | https://www.gamespot.com/articles/gta-6-atlantis-underwater-ruins/
+  - RockstarINTEL — GTA VI players may have discovered the lost city of Atlantis | https://rockstarintel.com/gta-vi-players-may-have-discovered-the-lost-city-of-atlantis/
+  - Journal du Geek — GTA 6: how to find the ruins of the underwater city | https://journaldugeek.com/2026/12/19/gta-6-comment-decouvrir-les-vestiges-de-latlantide-la-cite-sous-marine
 ---
 GTA 6 has a new mystery, and it's hiding in the music. A distorted voice buried in **"Rhythm of the Night" by Michael Bibi**, which plays on **CircoLoco Records Radio**, seems to speak straight to the player, Entertainment Weekly reports ([Entertainment Weekly via AOL](https://aol.com/articles/gta-vi-players-discover-creepy-180945000.html)). No story spoilers below.
 
@@ -24,6 +27,15 @@ A Reddit player, **u/Utnapishtom**, went looking for the place shown on a **post
 
 - **Why it fits:** the message talks about a road that "should not exist", broken signs, the edge of the map and a city hidden among palm trees. The player arrived after dark and saw distant lights that reminded them of the burning lighthouse.
 - **What's next:** the postcard says "Dive right in", so the player thinks the next clue is underwater at the wreck. It is **not solved**: the player had only just reached the spot and asked others to help search. Diving gear: [treasure diving guide →](/news/gta-6-treasure-diving-scuba-kenton-shipwrecks/)
+
+## Newest lead: sunken "Atlantis" ruins (updated 23 Dec)
+
+Players who followed the message underwater have found ruins on the seabed that they now call Leonida's **Atlantis**, GameSpot reports ([GameSpot](https://www.gamespot.com/articles/gta-6-atlantis-underwater-ruins/)).
+
+- **Where:** in open water in **Leonida Bay, south of the Mariana County coast**, where a YouTuber ended up after following the radio clues ([RockstarINTEL](https://rockstarintel.com/gta-vi-players-may-have-discovered-the-lost-city-of-atlantis/)). The water is shallow, so the ruins are easy to spot once you dive.
+- **What's there:** an avenue of pillars and stairs that ends at an **entrance blocked by rubble**, with what look like old campfires nearby. Only the top of the city shows; a cable on the seabed leads you to the entrance ([Journal du Geek](https://journaldugeek.com/2026/12/19/gta-6-comment-decouvrir-les-vestiges-de-latlantide-la-cite-sous-marine)).
+- **Still not solved:** nobody has opened the entrance, another creator says not every line of the message fits the ruins, and Rockstar hasn't said anything (RockstarINTEL, GameSpot).
+- **To go yourself:** you need the scuba gear Kenton gives you after Chapter 1's Island Dreams. [Treasure diving guide →](/news/gta-6-treasure-diving-scuba-kenton-shipwrecks/)
 
 ## Is it linked to the marsh bunker?
 

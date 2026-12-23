@@ -1,14 +1,11 @@
 ---
-slot: 2026-12-23T12:36:00+05:30
-source: /news/gta-6-xbox-live-down-sign-in-outage-december-22-fixed-home-xbox/
+slot: 2026-12-23T18:37:00+05:30
+source: /news/gta-6-travis-scott-music-video-lucia-actress-manni-perez-december-23/
 ---
-Xbox Live was down 6 hours on 22 Dec and GTA 6 wouldn't start. Don't get locked out again 🎮
+Travis Scott seems to play Jason in his GTA 6 video teaser. Reddit: "Bro thinks he's Jason" 😭
 
-One setting fixes it:
-Settings > General > Personalisation > My home Xbox
+It stars Manni L. Perez, who plays Lucia, and drops 23 Dec US time: late tonight or early tomorrow in India.
 
-It holds your licences, so GTA 6 can start offline next time.
+All we know: gta6info (link in bio)
 
-Full fix: gta6info (link in bio)
-
-#GTA6 #Xbox
+#GTA6 #ViceCity
