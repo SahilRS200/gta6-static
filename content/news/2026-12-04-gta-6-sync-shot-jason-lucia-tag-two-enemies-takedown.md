@@ -23,4 +23,4 @@ Players are only now noticing that Jason and Lucia can **take out two enemies at
 - **Best use:** two guards watching each other. Dropping both at once stops one from raising the alarm, the same idea behind the [31-million-view stealth hangar clip](/news/gta-6-stealth-hangar-raid-clip-31-million-views/).
 - **Aim feels loose?** Switch Targeting to Lock-On first. [How →](/news/gta-6-lock-on-aim-how-to-turn-on-targeting-setting/)
 
-Related: [Focus ability explained →](/news/gta-6-focus-ability-explained-how-to-use-level-up/) · [how to switch between Jason and Lucia →](/news/gta-6-how-to-switch-between-jason-and-lucia/) · [weapons guide →](/news/gta-6-weapons-guide-ammu-nation-buy-store-recover-guns/) · [GTA 6 in India →](/gta-6-india/)
+Related: [Focus ability explained →](/news/gta-6-focus-ability-explained-how-to-use-level-up/) · [how to switch between Jason and Lucia →](/news/gta-6-how-to-switch-between-jason-and-lucia/) · [weapons guide →](/news/gta-6-weapons-guide-ammu-nation-buy-store-recover-guns/) · [one-handed aiming with a half-press →](/news/gta-6-one-handed-aiming-half-press-trigger-pistol-smg/) · [GTA 6 in India →](/gta-6-india/)
