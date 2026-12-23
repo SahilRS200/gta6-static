@@ -26,4 +26,6 @@ sources:
 - **The Game Awards are on Friday morning in India.** Perez is nominated for **Best Performance** as Lucia, one of GTA 6's eight nominations; the show streams free from **6:00 AM IST on 11 December**. [Nominations and how to watch →](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/)
 - GTA 6 also leads BAFTA's 2027 longlist. [The BAFTA list →](/news/gta-6-bafta-games-awards-2027-longlist-12-entries/)
 
+Next up for Perez: [a Travis Scott music video for his GTA 6 song, out 23 December →](/news/gta-6-travis-scott-music-video-lucia-actress-manni-perez-december-23/)
+
 More for Indian players on the [India hub](/gta-6-india/).

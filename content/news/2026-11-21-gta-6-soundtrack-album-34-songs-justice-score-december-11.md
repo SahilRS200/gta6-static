@@ -65,3 +65,5 @@ Coming next: **Vice City Dreamin'**, the full CircoLoco Records Radio station as
 Related: [Weird Al hosts Vice City FM, plus other GTA 6 discoveries →](/news/gta-6-discoveries-bigfoot-pinkpantheress-radio/)
 
 In the game itself there's far more: [21 radio stations and 742 songs, station by station →](/news/gta-6-radio-stations-list-21-stations-742-songs/)
+
+Travis Scott's album opener now has its own video: [the "Burn This Sh*t Down" music video with Lucia actress Manni L. Perez →](/news/gta-6-travis-scott-music-video-lucia-actress-manni-perez-december-23/)
