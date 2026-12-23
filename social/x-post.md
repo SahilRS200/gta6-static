@@ -1,14 +1,14 @@
 ---
-slot: 2026-12-22T22:37:00+05:30
-source: /news/gta-6-no-post-game-after-ending-rob-nelson-explains-free-roam-rewind/
+slot: 2026-12-23T08:36:00+05:30
+source: /news/gta-6-christmas-house-key-lento-festive-poodle-rudolph-tao-boat/
 ---
-Beat GTA 6 and got sent back before the final mission? That's on purpose 🎬
+Christmas in 2 days. Leonida already has a Christmas House 🎄
 
-Rockstar says a world after the ending didn't work.
+Key Lento, red-and-white stilts. Go after dark.
 
-💾 Save by hand before the finale
-🎮 After the credits: 61 cheats + the 100% list
+🐩 Scan the Santa poodle
+🚤 Hitch the Rudolph Tao boat: no tracker
 
-More: gta6info (link in bio)
+Where it is: gta6info (link in bio)
 
-#GTA6 #GTAVI
+#GTA6 #ViceCity
