@@ -1,14 +1,14 @@
 ---
-slot: 2026-12-23T08:36:00+05:30
-source: /news/gta-6-christmas-house-key-lento-festive-poodle-rudolph-tao-boat/
+slot: 2026-12-23T12:36:00+05:30
+source: /news/gta-6-xbox-live-down-sign-in-outage-december-22-fixed-home-xbox/
 ---
-Christmas in 2 days. Leonida already has a Christmas House 🎄
+Xbox Live was down 6 hours on 22 Dec and GTA 6 wouldn't start. Don't get locked out again 🎮
 
-Key Lento, red-and-white stilts. Go after dark.
+One setting fixes it:
+Settings > General > Personalisation > My home Xbox
 
-🐩 Scan the Santa poodle
-🚤 Hitch the Rudolph Tao boat: no tracker
+It holds your licences, so GTA 6 can start offline next time.
 
-Where it is: gta6info (link in bio)
+Full fix: gta6info (link in bio)
 
-#GTA6 #ViceCity
+#GTA6 #Xbox
