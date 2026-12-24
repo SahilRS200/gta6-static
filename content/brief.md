@@ -1,13 +1,13 @@
 ---
-updated: 2026-12-24T22:38:00+05:30
-headline: No Christmas update for GTA 6, but its glowing Key Lento Christmas House is the place to be tonight
-search: [christmas house, secret radio, pregnancy test, tiger]
+updated: 2026-12-25T00:36:00+05:30
+headline: It's Christmas Day and GTA 6 has no snow: Rockstar's festive event and free car are in GTA Online only
+search: [christmas house, secret radio, tiger, pregnancy test]
 ---
 ## 🔥 Hot in India
 
-- **GTA 6's Christmas House, after dark.** No snow or event from Rockstar, but this red-and-white Key Lento stilt house glows at night, with a Santa poodle outside. [Where it is →](/news/gta-6-christmas-house-key-lento-festive-poodle-rudolph-tao-boat/)
-- **A secret party station for Christmas night.** Scan the red poster inside The Vault nightclub with WAiNK and a hidden radio station unlocks. [How →](/news/gta-6-secret-radio-station-the-vault-waink-poster/)
-- **GTA 6 on a pregnancy test.** MORPH streams it from an Xbox to a 160 x 80 screen at about 12 FPS. [How it works →](/news/gta-6-pregnancy-test-12-fps-morph-xbox-series-x-stream/)
+- **No Christmas update for GTA 6.** No snow, event or gifts; Rockstar's snow and a free MonstroCiti (until 6 January) are in GTA Online, the GTA 5 one. [What to know →](/news/gta-6-christmas-house-key-lento-festive-poodle-rudolph-tao-boat/)
+- **Leonida's only festive spot: the Christmas House.** This red-and-white Key Lento stilt house glows after dark, with a Santa poodle outside. [Where it is →](/news/gta-6-christmas-house-key-lento-festive-poodle-rudolph-tao-boat/)
+- **A secret party station for Christmas night.** Scan the red poster inside The Vault with WAiNK to unlock a hidden radio station. [How →](/news/gta-6-secret-radio-station-the-vault-waink-poster/)
 
 ## ✅ Try this today
 
@@ -20,5 +20,5 @@ search: [christmas house, secret radio, pregnancy test, tiger]
 
 ## 🌍 Around the world
 
-- **Nearly 90% haven't finished the story.** About 11% of tracked PS5 players have the final trophy. [The numbers →](/news/gta-6-how-many-players-finished-story-trophy-data-under-1-percent/)
-- **No patch for 16 days.** Playfront expects the next update in 2027; Rockstar hasn't said. [What's still broken →](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/)
+- **GTA 6 on a pregnancy test.** MORPH streams it from an Xbox to a 160 x 80 screen at about 12 FPS. [How it works →](/news/gta-6-pregnancy-test-12-fps-morph-xbox-series-x-stream/)
+- **No patch for 17 days.** Rockstar hasn't dated the next update. [What's still broken →](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/)
