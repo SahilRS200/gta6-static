@@ -1,13 +1,15 @@
 ---
-slot: 2026-12-24T12:36:00+05:30
-source: /news/gta-6-pregnancy-test-12-fps-morph-xbox-series-x-stream/
+slot: 2026-12-24T18:37:00+05:30
+source: /news/gta-6-secrets-players-missed-tiger-van-hat-alligators-fortune-teller/
 ---
-Still no GTA 6 on PC. But it's on a pregnancy test now 💀
+Pushed a van out of the mud in GTA 6? Don't open the back 🐯
 
-An Xbox Series X streams it to a Clearblue test's 160 x 80 screen. About 12 FPS.
+A tiger is inside. The push pays about $200.
 
-A tiny chip inside just shows the stream 📺
+Also missed by most:
+🐊 Alligators in hats
+🔮 A fortune teller who seems to talk to you
 
-How it works: gta6info (link in bio)
+More: gta6info (link in bio)
 
-#GTA6 #Xbox
+#GTA6 #GTAVI
