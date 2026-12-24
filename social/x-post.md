@@ -1,13 +1,13 @@
 ---
-slot: 2026-12-24T08:37:00+05:30
-source: /news/gta-6-how-to-pet-dogs-cats-can-you-own-pet-dolores/
+slot: 2026-12-24T12:36:00+05:30
+source: /news/gta-6-pregnancy-test-12-fps-morph-xbox-series-x-stream/
 ---
-Yes, you can pet the dog in GTA 6 🐶
+Still no GTA 6 on PC. But it's on a pregnancy test now 💀
 
-Hold L2 (LT), Praise until Pet shows, then Triangle (Y). Cats too.
+An Xbox Series X streams it to a Clearblue test's 160 x 80 screen. About 12 FPS.
 
-But you can't adopt one. Your only pet is Dolores the snake 🐍
+A tiny chip inside just shows the stream 📺
 
 How it works: gta6info (link in bio)
 
-#GTA6 #ViceCity
+#GTA6 #Xbox
