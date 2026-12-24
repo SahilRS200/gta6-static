@@ -1,13 +1,13 @@
 ---
-slot: 2026-12-23T22:37:00+05:30
-source: /news/gta-6-one-handed-aiming-half-press-trigger-pistol-smg/
+slot: 2026-12-24T08:37:00+05:30
+source: /news/gta-6-how-to-pet-dogs-cats-can-you-own-pet-dolores/
 ---
-GTA 6 has a hidden aim most players never found 👀
+Yes, you can pet the dog in GTA 6 🐶
 
-Half-press R2 on PS5 (first notch) or RT on Xbox with a pistol or SMG, and Jason or Lucia holds it in one hand.
+Hold L2 (LT), Praise until Pet shows, then Triangle (Y). Cats too.
 
-No rifles. Press fully and you fire, so careful near people.
+But you can't adopt one. Your only pet is Dolores the snake 🐍
 
 How it works: gta6info (link in bio)
 
-#GTA6 #PS5
+#GTA6 #ViceCity

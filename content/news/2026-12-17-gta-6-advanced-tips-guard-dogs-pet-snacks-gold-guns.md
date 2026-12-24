@@ -41,4 +41,4 @@ A month in, most players know the basics. Kotaku's Zack Zwiezen has now listed *
 
 Kotaku's list also repeats a few we covered on launch night (flipping cars, the car-door hit, which buildings you can enter): [19 hidden features →](/news/gta-6-tips-hidden-features-spoiler-free/)
 
-Related: [GTA 6 combat moves on PS5 and Xbox →](/news/gta-6-combat-moves-list-ps5-xbox-buttons-jason-lucia/) · [Everything Indian players need to know →](/gta-6-india/)
+Related: [how to pet dogs and cats →](/news/gta-6-how-to-pet-dogs-cats-can-you-own-pet-dolores/) · [GTA 6 combat moves on PS5 and Xbox →](/news/gta-6-combat-moves-list-ps5-xbox-buttons-jason-lucia/) · [Everything Indian players need to know →](/gta-6-india/)
