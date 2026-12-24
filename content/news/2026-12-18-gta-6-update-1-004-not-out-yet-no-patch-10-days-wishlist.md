@@ -1,16 +1,21 @@
 ---
-title: GTA 6 Update 1.004 Isn't Out Yet — No Patch in 10 Days After Weekly Fixes, and What Players Want in It
-description: No GTA 6 update 1.004 yet: the last patch, 01.003.001, came on 8 December after weekly fixes, and Rockstar has no date. Players want motel sleep, mission replay and fairer races.
+title: GTA 6 Update 1.004 Isn't Out Yet — No Patch Since 8 December, Likely Not Before Christmas
+description: No GTA 6 update 1.004 yet: the last patch, 01.003.001, came on 8 December, Rockstar has no date, and the next one may slip into 2027. Players want motel sleep and fairer races.
 date: 2026-12-18T20:37:00+05:30
-updated: 2026-12-19T12:37:00+05:30
+updated: 2026-12-24T16:36:00+05:30
 tags: [patch, bugs, ps5, xbox, reactions]
 type: news
 sources:
   - PlayStationInfo — GTA 6: next update is taking its time, Rockstar breaks a habit | https://www.playstationinfo.de/2026/12/17/gta-6-naechstes-update-laesst-auf-sich-warten-und-rockstar-bricht-mit-einer-bisherigen-gewohnheit/
   - Esports Driven — Is GTA 6 update 1.004 out yet? | https://esportsdriven.com/gta/news/1501/is-gta-6-update-1004-out-yet-current-patch-status-december-8-notes-and-next-fix-expectations
+  - Playfront — GTA 6: last chance for a patch before Christmas | https://playfront.de/en/gta-6-letzte-chance-auf-einen-patch-vor-weihnachten-spieler-warten-auf-wichtige-fixes/
   - gamers.plus — GTA 6: Rockstar makes players wait before Christmas, the ten changes fans want | https://gamers.plus/gta-6-rockstar-laesst-spieler-vor-weihnachten-warten-diese-zehn-aenderungen-wuenschen-sich-fans
 ---
 Waiting for the next GTA 6 patch? It isn't here. As of 18 December, the newest version is still **01.003.001** (1.0.3.1 on Xbox), released on **8 December**, and Rockstar has not announced a date for the next one, PlayStationInfo and Esports Driven report ([PlayStationInfo](https://www.playstationinfo.de/2026/12/17/gta-6-naechstes-update-laesst-auf-sich-warten-und-rockstar-bricht-mit-einer-bisherigen-gewohnheit/), [Esports Driven](https://esportsdriven.com/gta/news/1501/is-gta-6-update-1004-out-yet-current-patch-status-december-8-notes-and-next-fix-expectations)).
+
+## Christmas Eve update: still nothing
+
+As of Christmas Eve afternoon (24 December, IST) there is still no new GTA 6 patch: **16 days** since 01.003.001. Playfront called the week before Christmas the last realistic window for a pre-holiday update and said that, without one, the next patch would likely slip into 2027 ([Playfront](https://playfront.de/en/gta-6-letzte-chance-auf-einen-patch-vor-weihnachten-spieler-warten-auf-wichtige-fixes/)). A studio holiday break is Playfront's guess from industry habit, **not something Rockstar has said**; Rockstar has not commented on its timeline. Fixes players are still asking for include saved outfits that disappear, a fishing-bait message that stays on screen, and police who punish you for self-defence. [Why that happens →](/news/gta-6-police-arrest-you-for-self-defense-npc-starts-fight/)
 
 ## Why players expected one by now
 
