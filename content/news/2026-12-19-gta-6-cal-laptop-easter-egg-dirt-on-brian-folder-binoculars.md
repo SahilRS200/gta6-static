@@ -19,3 +19,5 @@ Cal, Jason's conspiracy-loving friend, has a laptop full of folders, and one of 
 Cal's other folders fit the character: research on the **Skunkape** (Leonida's answer to Bigfoot), the **Hollow Earth**, **sea monsters**, and a folder for his **workout routine** ([TheGamer](https://www.thegamer.com/gta-6-easter-egg-cal-hidden-folder-dirt-on-brian/)).
 
 If Cal's conspiracies are your thing, the game has real ones to chase: see [all 8 creepy and paranormal missions →](/news/gta-6-paranormal-creepy-missions-all-8-ufo-bigfoot-ghost-ship-hell/) and the [Leviathan sea monster skeleton →](/news/gta-6-leviathan-sea-monster-skeleton-bobcat-key-location/). Want the camera for zoomed shots? Here's the [hidden DSLR camera →](/news/gta-6-hidden-dslr-camera-how-to-get-zoom/).
+
+Related: [Jason can keep Cal's hat and sunglasses, if you grab them in Gone Fishing →](/news/gta-6-cal-hat-glasses-missable-outfit-gone-fishing/)
