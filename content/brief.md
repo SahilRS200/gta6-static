@@ -1,17 +1,17 @@
 ---
-updated: 2026-12-24T08:37:00+05:30
-headline: It's Christmas Eve in GTA 6 — no Rockstar event or snow, but the Key Lento Christmas House lights up tonight
-search: [christmas house, pet, travis scott, missable]
+updated: 2026-12-24T10:37:00+05:30
+headline: A month after launch, about 9 in 10 GTA 6 players still haven't finished the story, trophy data shows
+search: [christmas house, trophy, tiger, pet]
 ---
 ## 🔥 Hot in India
 
-- **GTA 6's Christmas House, tonight on Christmas Eve.** Rockstar has no holiday event or snow for Leonida, but this Key Lento stilt house lights up after dark; scan the Festive Poodle with WAiNK. [Where it is →](/news/gta-6-christmas-house-key-lento-festive-poodle-rudolph-tao-boat/)
-- **Yes, you can pet the dog (and the cat).** Hold L2 (LT), Praise until Pet shows, then Triangle (Y). You can't adopt one; Dolores the snake is your only pet. [How →](/news/gta-6-how-to-pet-dogs-cats-can-you-own-pet-dolores/)
+- **Nearly 90% haven't finished GTA 6.** Only about 11% of tracked PS5 players (19% on Xbox) have the final story trophy, so if you're still in Chapter 3, you're normal. [The numbers →](/news/gta-6-how-many-players-finished-story-trophy-data-under-1-percent/)
+- **GTA 6's Christmas House, tonight on Christmas Eve.** No Rockstar event or snow, but this Key Lento stilt house lights up after dark. [Where it is →](/news/gta-6-christmas-house-key-lento-festive-poodle-rudolph-tao-boat/)
 
 ## ✅ Try this today
 
-- **Missable outfit: Cal's hat and sunglasses.** Grab them when they fall off in the early Gone Fishing mission. [How →](/news/gta-6-cal-hat-glasses-missable-outfit-gone-fishing/)
-- **Neon signs that spell "CONSUME".** Seven "broken" signs near Panos Plaza hide the word at night. [Where to look →](/news/gta-6-consume-neon-signs-they-live-easter-egg-panos-plaza/)
+- **A tiger hides in a van stuck in the mud.** Push it out for about $200, but don't open the back. Plus alligators in hats and a fortune teller. [Secrets players missed →](/news/gta-6-secrets-players-missed-tiger-van-hat-alligators-fortune-teller/)
+- **Yes, you can pet the dog.** Hold L2 (LT), Praise, then Triangle (Y). [How →](/news/gta-6-how-to-pet-dogs-cats-can-you-own-pet-dolores/)
 
 ## 🛠️ Fix of the day
 
@@ -19,5 +19,5 @@ search: [christmas house, pet, travis scott, missable]
 
 ## 🌍 Around the world
 
-- **Travis Scott's 5:22 video stars the Lucia actress.** It went up on his YouTube channel at 1:30 AM IST; Rockstar's role is unconfirmed. [What we know →](/news/gta-6-travis-scott-music-video-lucia-actress-manni-perez-december-23/)
+- **Travis Scott's video stars the Lucia actress.** Rockstar's role is unconfirmed. [What we know →](/news/gta-6-travis-scott-music-video-lucia-actress-manni-perez-december-23/)
 - **Still no patch since 8 December.** [What's still broken →](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/)

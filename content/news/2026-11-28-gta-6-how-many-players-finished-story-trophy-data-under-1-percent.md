@@ -1,11 +1,13 @@
 ---
-title: GTA 6 Trophy Data — About 1.5 Million PS5 Players Have Finished the Story, Alinea Estimates
-description: How many players have finished GTA 6? About 1.5 million on PS5, Alinea estimates; Sony's own trophy data had 1.7% done by 28 November and 55.7% past Chapter 1.
+title: GTA 6 Trophy Data — a Month In, Only About 11% of Tracked PS5 Players Have Finished the Story
+description: How many players have finished GTA 6? By 21 December about 11% of tracked PS5 players and 19% on Xbox had the final story trophy; the Platinum is at about 0.1%.
 date: 2026-11-28T21:38:00+05:30
-updated: 2026-12-07T12:37:00+05:30
+updated: 2026-12-24T10:37:00+05:30
 tags: [trophies, progress, reactions]
 type: news
 sources:
+  - Beebom — GTA 6 trophy data shows almost 90% of players still haven't beaten the story | https://beebom.com/gta-6-trophy-data-reveals-story-completion-rate/
+  - Dexerto — Nearly 90% of GTA 6 players still haven't finished the story a month after launch | https://dexerto.com/gta/nearly-90-of-gta-6-players-still-havent-finished-the-story-a-month-after-launch-3438431
   - Forbes — GTA 6 has been out for 2 weeks and almost 90 percent of tracked players still haven't made it past the same point | http://www.forbes.com/sites/brianmazique/2026/12/05/gta-6-has-been-out-for-2-weeks-and-almost-90-percent-of-tracked-players-still-havent-made-it-past-the-same-point/
   - Tech4Gamers — Nearly 1.5 million PS5 players have completed GTA 6's story | https://tech4gamers.com/1-5-million-ps5-players-completed-gta-6/
   - 3DMGame — GTA 6 estimated to have nearly 1.5 million PS5 completions | https://en.3dmgame.com/news/12334
@@ -16,7 +18,14 @@ sources:
   - VGTimes — GTA 6's first Platinum trophy has already been unlocked | https://vgtimes.com/gaming-news/175566-a-gta-6-player-has-already-earned-the-platinum-trophy.html
   - VGTimes — Only 40% of GTA 6 players have cleared Chapter 2 | https://vgtimes.com/gaming-news/175648-only-40-of-gta-6-players-have-cleared-chapter-2-achievement-data-shows.html
 ---
-Still stuck in the early chapters and feeling slow? You're in the majority. A week after launch, **fewer than 1 in 100 players had reached the end of GTA 6's story**, according to the public trophy and achievement trackers; two weeks in, it's still only a few percent. No story spoilers below; we only use chapter numbers.
+Still stuck in the early chapters and feeling slow? You're in the majority. A week after launch, **fewer than 1 in 100 players had reached the end of GTA 6's story**, according to the public trophy and achievement trackers; a month in, it's still only about 1 in 10 on PS5. No story spoilers below; we only use chapter numbers.
+
+## Update, 24 December: a month in, about 9 in 10 still haven't finished
+
+- **About 11% of tracked PS5 players have finished the story,** going by the PSNProfiles unlock rate for the final story trophy, "You Gotta Know When to Get Off", on 21 December. On Xbox, TrueAchievements has it at about 19% ([Beebom](https://beebom.com/gta-6-trophy-data-reveals-story-completion-rate/), [Dexerto](https://dexerto.com/gta/nearly-90-of-gta-6-players-still-havent-finished-the-story-a-month-after-launch-3438431)).
+- **Chapter 3 is still where many are.** About 28% of tracked PS5 players and 41% on Xbox have finished it, and about 13% on PS5 have finished Chapter 4 ([Beebom](https://beebom.com/gta-6-trophy-data-reveals-story-completion-rate/)).
+- **The Platinum, "Vice Got a Price", is at about 0.1%** of tracked PS5 players ([Beebom](https://beebom.com/gta-6-trophy-data-reveals-story-completion-rate/)).
+- **Only got it for Christmas? You're not behind.** The "90%" is worked out from tracker sites, not a Rockstar number, but it shows most players are taking it slow. Missed things are easy to find later: [secrets players missed →](/news/gta-6-secrets-players-missed-tiger-van-hat-alligators-fortune-teller/)
 
 ## Update, 7 December: Chapter 4 is where most players are
 

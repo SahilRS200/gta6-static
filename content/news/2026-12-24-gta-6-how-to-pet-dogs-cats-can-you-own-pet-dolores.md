@@ -30,6 +30,7 @@ sources:
 ## More animal finds
 
 - [The Cool Dog jet ski rescue worth $1,200](/news/gta-6-cool-dog-lucky-dog-jet-ski-1200-cash/)
+- [More secrets: a tiger in a van and alligators in hats](/news/gta-6-secrets-players-missed-tiger-van-hat-alligators-fortune-teller/)
 - [The dog that mourns its owner](/news/gta-6-dog-mourns-owner-npc-killed-howls/)
 - [The pet cemetery and ghost cat](/news/gta-6-pet-cemetery-ghost-cat-grayson-zombie-deer-tattoo/)
 - [How Focus works](/news/gta-6-focus-ability-explained-how-to-use-level-up/)
