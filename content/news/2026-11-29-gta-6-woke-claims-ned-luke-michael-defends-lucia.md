@@ -2,7 +2,7 @@
 title: GTA 6 'Woke' Claims — GTA 5's Michael Actor Ned Luke Defends Lucia, Calls Her 'So Badass'
 description: Ned Luke, the voice of GTA 5's Michael, hit back at fans who call GTA 6 'woke' for having a female lead, telling Dexerto Lucia is more badass than her critics, GAMINGbible reports.
 date: 2026-11-29T11:37:00+05:30
-updated: 2026-12-20T00:37:00+05:30
+updated: 2026-12-25T15:09:00+05:30
 tags: [reactions, rockstar, lucia]
 type: news
 sources:
@@ -29,3 +29,5 @@ The "woke" argument has followed GTA 6 since Lucia was revealed, GAMINGbible not
 Michael himself turns up in GTA 6 only as a name on a movie poster ([the De Santa easter egg →](/news/gta-6-michael-jimmy-de-santa-easter-egg-righteous-slaughter-poster/)). New to the game? Here's [how to switch between Jason and Lucia →](/news/gta-6-how-to-switch-between-jason-and-lucia/).
 
 Another actor hooked: [Tom Hardy reportedly keeps his MobLand crew waiting to finish GTA 6 missions →](/news/gta-6-tom-hardy-mobland-filming-delay-report-trailer/)
+
+Related: [Boobie Ike actor Mike Forbs says Lucia fans sent him death threats →](/news/gta-6-boobie-ike-actor-mike-forbs-death-threats-lucia-fans/)
