@@ -1,14 +1,14 @@
 ---
-slot: 2026-12-25T12:37:00+05:30
-source: /news/gta-6-number-one-ps5-download-november-players-choice/
+slot: 2026-12-25T18:37:00+05:30
+source: /news/gta-6-emergency-physicians-acep-letter-rockstar-hospital-violence/
 ---
-Fortnite and Roblox have a GTA 6 problem 👀
+Should GTA 6 hospitals be no-violence zones? 🏥
 
-No. 1 on PlayStation's most-played chart every week since launch. 2.9M+ accounts in the week to 13 Dec.
+38,000 US emergency doctors (ACEP) have asked Rockstar for exactly that.
 
-Also:
-🏆 November's top PS5 download in US and Europe
+✉️ Letter to Sam Houser, 15 Dec
+⏳ No reply from Rockstar, game unchanged
 
 Full story: gta6info (link in bio)
 
-#GTA6 #PlayStation
+#GTA6 #GTAVI
