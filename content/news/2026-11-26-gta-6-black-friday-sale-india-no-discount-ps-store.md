@@ -1,17 +1,24 @@
 ---
-title: GTA 6 Black Friday Sale? No Discount on GTA 6 — What's Cheaper on PlayStation Store India Instead
-description: GTA 6 has no Black Friday discount from Rockstar, PlayStation or Xbox; it stays ₹5,999 in India. Sony's PS Store sale cuts older Rockstar games, like GTA V at ₹1,899 and RDR2 at ₹1,149.
+title: GTA 6 Sale? No Discount in Black Friday or the PS Store Holiday Sale — What's Cheaper in India Instead
+description: GTA 6 isn't in the PS Store Holiday Sale (21 Dec to 20 Jan) and had no Black Friday cut either; it stays ₹5,999 in India. Sony's sales cut older Rockstar games like RDR2 instead.
 date: 2026-11-26T05:38:00+05:30
-updated: 2026-11-26T11:38:00+05:30
-tags: [price, india, ps5, xbox]
+updated: 2026-12-25T06:36:00+05:30
+tags: [price, india, ps5, xbox, sale]
 type: news
 sources:
+  - Beebom — PlayStation Store Holiday Sale 2026 deals revealed (21 December 2026) | https://beebom.com/playstation-store-holiday-sale-2026-deals-revealed/
   - Beebom — Is GTA 6 on sale for Black Friday? Answered (25 November 2026) | https://beebom.com/gta-6-black-friday-sale-2026-deals/
   - Digit — PlayStation Black Friday deals 2026, games to grab | https://www.digit.in/news/gaming/playstation-black-friday-deals-2026-gta-v-to-rdr-2-5-sony-ps5-games-that-you-should-grab-ahead-of-gta-6-launch.html
   - Game Rant — PS5 sold out after GTA 6 launch ahead of Black Friday 2026 (25 November) | https://gamerant.com/ps5-sold-out-gta-6-black-friday-2026/
   - Notebookcheck — GTA 6 release causes mass PS5 console shortage before Black Friday sales | https://www.notebookcheck.net/GTA-6-release-date-causes-mass-PS5-console-shortage-before-Black-Friday-sales.1459434.0.html
   - Business Today — GTA 6 India price, preload and editions | https://www.businesstoday.in/latest/trends/photo/gta-6-arrives-at-midnight-on-19-november-india-price-preload-and-editions-565630-2026-11-04
 ---
+## Update, 25 December: no Christmas discount either
+
+Sony's **PlayStation Store Holiday Sale 2026** went live on Monday, 21 December and runs until **20 January 2027**, [Beebom reports](https://beebom.com/playstation-store-holiday-sale-2026-deals-revealed/). **GTA 6 isn't in it.** Beebom lists Red Dead Redemption 2 at its lowest-ever PS Store price ($14.99 in the US) and a GTA V and Great White Shark bundle deal, but gives no rupee prices, and says some deals end before the sale does. So the advice below still holds: waiting for a Christmas or New Year sale won't get you GTA 6 cheaper. Check the Indian PS Store for the rupee price of RDR2 before you buy.
+
+## Black Friday (26 November)
+
 Waiting for Black Friday (Friday, 27 November) to buy GTA 6 cheaper? Don't. **GTA 6 has no Black Friday sale** from Rockstar, PlayStation or Xbox, [Beebom reported on 25 November](https://beebom.com/gta-6-black-friday-sale-2026-deals/). The only discounts it found were from a few UK retailers, which don't help buyers in India.
 
 ## What GTA 6 costs in India

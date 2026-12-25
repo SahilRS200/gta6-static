@@ -1,11 +1,11 @@
 ---
-updated: 2026-12-21T22:37:00+05:30
-headline: India's Techno Gamerz is the 5th-highest-earning GTA 6 creator in the world, about $249,900, Kapwing estimates.
+updated: 2026-12-25T06:36:00+05:30
+headline: No Christmas discount: GTA 6 isn't in the PS Store Holiday Sale (21 Dec to 20 Jan) and stays ₹5,999 in India.
 price: ₹5,999 Standard · ₹7,499 Ultimate on PlayStation Store India
 ---
 ## 🛒 Buy it
 
-- **PlayStation Store India:** ₹5,999 Standard, ₹7,499 Ultimate, as reported by Business Today. No Black Friday discount on GTA 6; Sony's sale cuts older Rockstar games like RDR2 instead. [Price and where to buy →](/gta-6-price-in-india/) · [Black Friday →](/news/gta-6-black-friday-sale-india-no-discount-ps-store/)
+- **PlayStation Store India:** ₹5,999 Standard, ₹7,499 Ultimate, as reported by Business Today. GTA 6 isn't in Sony's Holiday Sale (21 December to 20 January) and had no Black Friday cut; the sales cut older Rockstar games like RDR2 instead. [Price and where to buy →](/gta-6-price-in-india/) · [Sale or not →](/news/gta-6-black-friday-sale-india-no-discount-ps-store/)
 - **Splitting the cost with a friend?** One digital copy (the boxed version is a download code) can run on two consoles: Console Sharing on PS5, home Xbox on Xbox. Share only with someone you trust. [How to game share →](/news/gta-6-game-share-ps5-xbox-console-sharing-split-cost/)
 - **Official GTA 6 merch?** Rockstar added 31 items on 3 December, but its store doesn't ship to India; check the seller before buying anything sold here as official. Sideshow's official GTA 6 figures are coming too, with no India shipping word yet. [What dropped →](/news/gta-6-merch-drop-31-items-manatees-jersey-rockstar-store-india/) · [Sideshow figures →](/news/gta-6-sideshow-official-sixth-scale-figures-rockstar/)
 - **Bought Ultimate (₹7,499)?** Its 16 extras unlock chapter by chapter; the '95 Grotti Cheetah only arrives in Chapter 5. [What unlocks when →](/news/gta-6-ultimate-edition-bonuses-unlock-chapters/)
