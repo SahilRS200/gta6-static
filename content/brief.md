@@ -1,13 +1,13 @@
 ---
-updated: 2026-12-25T12:37:00+05:30
-headline: GTA 6 has been PlayStation's most-played game every single week since launch, ahead of Fortnite and Roblox
-search: [most played, sale, earbuds, christmas house]
+updated: 2026-12-25T14:37:00+05:30
+headline: Death threats over a video game: GTA 6's Boobie Ike actor says Lucia fans told him they'd kill him
+search: [boobie ike, most played, sale, earbuds]
 ---
 ## 🔥 Hot in India
 
-- **GTA 6 is No. 1 on PlayStation's weekly most-played chart, every week since 19 November.** In the week to 13 December, more than 2.9 million PlayStation accounts played it. [The numbers →](/news/gta-6-number-one-ps5-download-november-players-choice/)
-- **No Christmas discount on GTA 6.** It isn't in the PS Store Holiday Sale, which runs until 20 January, so it's still ₹5,999. [Sale or not →](/news/gta-6-black-friday-sale-india-no-discount-ps-store/)
-- **No Christmas update in GTA 6 either.** The festive event is in GTA Online, the GTA 5 one, but Key Lento's Christmas House lights up after dark. [What to know →](/news/gta-6-christmas-house-key-lento-festive-poodle-rudolph-tao-boat/)
+- **Lucia fans sent the Boobie Ike actor death threats.** Mike Forbs says players blamed him for how his character treats her. [What he said →](/news/gta-6-boobie-ike-actor-mike-forbs-death-threats-lucia-fans/)
+- **GTA 6 has topped PlayStation's weekly most-played chart every week since launch.** 2.9 million+ accounts played it in the week to 13 December. [The numbers →](/news/gta-6-number-one-ps5-download-november-players-choice/)
+- **No Christmas discount on GTA 6.** It isn't in the PS Store Holiday Sale, so it's still ₹5,999. [Sale or not →](/news/gta-6-black-friday-sale-india-no-discount-ps-store/)
 
 ## ✅ Try this today
 
@@ -19,5 +19,5 @@ search: [most played, sale, earbuds, christmas house]
 
 ## 🌍 Around the world
 
-- **Iran has banned GTA 6 in shops and online,** the second country after Iraq. India isn't affected. [What to know →](/news/gta-6-banned-in-iraq-sellers-fined-egypt-jordan/)
+- **Iran has banned GTA 6,** after Iraq. India isn't affected. [What to know →](/news/gta-6-banned-in-iraq-sellers-fined-egypt-jordan/)
 - **No GTA 6 patch for 17 days.** Rockstar hasn't dated the next update. [What's still broken →](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/)

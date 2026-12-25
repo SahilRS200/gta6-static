@@ -32,4 +32,4 @@ Perez had announced the date on Instagram on 22 December (US time); GTA BOOM say
 
 - **Rockstar's role.** Nobody has said Rockstar made or approved the video, or whether Perez plays Lucia in it or appears as herself ([Inven Global](https://www.invenglobal.com/articles/30347/gta-6s-lucia-actress-drops-first-look-at-travis-scotts-burn-this-shit-down-video-out-december-23)).
 
-Perez and Jason actor Dylan Rourke recently [signed with Hollywood agency UTA](/news/gta-6-jason-lucia-actors-manni-perez-dylan-rourke-sign-uta/). More for Indian players on the [India hub](/gta-6-india/).
+Perez and Jason actor Dylan Rourke recently [signed with Hollywood agency UTA](/news/gta-6-jason-lucia-actors-manni-perez-dylan-rourke-sign-uta/). Related: [the Boobie Ike actor says Lucia fans sent him death threats](/news/gta-6-boobie-ike-actor-mike-forbs-death-threats-lucia-fans/). More for Indian players on the [India hub](/gta-6-india/).

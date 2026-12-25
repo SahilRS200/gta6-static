@@ -28,4 +28,6 @@ sources:
 
 Next up for Perez: [a Travis Scott music video for his GTA 6 song, out 23 December →](/news/gta-6-travis-scott-music-video-lucia-actress-manni-perez-december-23/)
 
+Lucia fans have also gone after the cast: [the Boobie Ike actor says he got death threats →](/news/gta-6-boobie-ike-actor-mike-forbs-death-threats-lucia-fans/)
+
 More for Indian players on the [India hub](/gta-6-india/).
