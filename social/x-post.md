@@ -1,13 +1,15 @@
 ---
-slot: 2026-12-24T22:38:00+05:30
-source: /news/gta-6-secret-radio-station-the-vault-waink-poster/
+slot: 2026-12-25T08:37:00+05:30
+source: /news/gta-6-black-friday-sale-india-no-discount-ps-store/
 ---
-GTA 6 has a secret radio station most players never unlock 📻
+Waiting for a Christmas sale on GTA 6? Don't 🎄
 
-Go inside The Vault nightclub in Downtown Vice City, scan the red poster with WAiNK, then tune in.
+It's not in the PS Store Holiday Sale (till 20 Jan). Still ₹5,999 in India.
 
-4 more posters unlock a hidden playlist 🎧
+Cheaper instead: RDR2 and older Rockstar games 🤠
 
-Full guide: gta6info (link in bio)
+A cheap GTA 6 "key"? Red flag 🚩
 
-#GTA6 #ViceCity
+Full story: gta6info (link in bio)
+
+#GTA6 #PS5 #IndianGaming

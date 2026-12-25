@@ -37,7 +37,7 @@ The rest: AfroBank FM (31), Stockyard FM (37), Cocoteo FM (30), CircoLoco Record
 
 ## Tips
 
-- **Music on foot:** Jason and Lucia can listen through their phone and headphones, not only in a car ([VGTimes](https://vgtimes.com/gaming-news/175880-gta-6-has-nearly-two-days-of-radio-with-742-tracks-across-21-stations.html)).
+- **Music on foot:** Jason and Lucia can listen through their phone and headphones, not only in a car ([VGTimes](https://vgtimes.com/gaming-news/175880-gta-6-has-nearly-two-days-of-radio-with-742-tracks-across-21-stations.html)). Here's [how to get earbuds and play the radio on foot →](/news/gta-6-how-to-listen-to-radio-on-foot-earbuds-headphones/)
 - **Streaming on YouTube?** Licensed radio songs can still draw copyright claims, even with the mute setting on. See [how to avoid YouTube strikes and claims →](/news/gta-6-youtube-strikes-copyright-claims-streamers-nudity-mute-music/)
 - **Liked a song?** Part of the soundtrack is on streaming services as [GTA 6's 57-song album, now No. 1 on the Billboard 200 →](/news/gta-6-soundtrack-album-34-songs-justice-score-december-11/)
 

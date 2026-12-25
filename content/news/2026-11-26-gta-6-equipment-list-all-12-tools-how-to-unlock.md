@@ -15,7 +15,7 @@ Wondering why you can't open that crate or that locked door yet? GTA 6 gives you
 - **Binoculars** — scope out enemies and robbery targets from a distance, and study animals. Unlock automatically in the mission *Gone Fishing*.
 - **Flashlight** — lights up dark rooms. Also from *Gone Fishing*.
 - **Duffel Bag** — carries loot (marked bills, jewellery and more) to a drop-off. Comes in *Lab Fees*.
-- **Headphones** — listen to the radio on foot. **Buy them** at an electronics store once *Gear Up* is done.
+- **Headphones** — listen to the radio on foot. **Buy them** at an electronics store once *Gear Up* is done. [How to put them on and play the radio →](/news/gta-6-how-to-listen-to-radio-on-foot-earbuds-headphones/)
 - **Masks** — hide your face from witnesses, cops and CCTV, which helps keep your [wanted level](/news/gta-6-wanted-level-heat-system-explained/) down. **Buy them** at Ammu-Nation after *Gear Up*.
 - **Metal Detector** — finds metal nearby, and works underwater for [treasure diving](/news/gta-6-treasure-diving-scuba-kenton-shipwrecks/). Unlocks after *Island Dreams*.
 
