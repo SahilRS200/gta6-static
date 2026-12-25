@@ -1,14 +1,13 @@
 ---
-slot: 2026-12-25T18:37:00+05:30
-source: /news/gta-6-emergency-physicians-acep-letter-rockstar-hospital-violence/
+slot: 2026-12-25T22:36:00+05:30
+source: /news/gta-6-how-to-listen-to-radio-on-foot-earbuds-headphones/
 ---
-Should GTA 6 hospitals be no-violence zones? 🏥
+GTA 6 radio works on foot 🎧
 
-38,000 US emergency doctors (ACEP) have asked Rockstar for exactly that.
+Buy earbuds at an electronics shop, put them on from the item wheel, press Left on the D-pad.
 
-✉️ Letter to Sam Houser, 15 Dec
-⏳ No reply from Rockstar, game unchanged
+Jason and Lucia each need a pair.
 
-Full story: gta6info (link in bio)
+Guide: gta6info (link in bio)
 
-#GTA6 #GTAVI
+#GTA6 #ViceCity
