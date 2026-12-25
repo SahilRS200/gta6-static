@@ -1,15 +1,19 @@
 ---
-title: GTA 6 Was the No. 1 PS5 Download of November in 12 Days, and Won PlayStation's Players' Choice Vote
-description: GTA 6 topped November's PS5 download charts in US/Canada and Europe after only 12 days on sale, beating Call of Duty and EA FC 27, and won PlayStation's Players' Choice poll.
+title: GTA 6 Is PlayStation's Most-Played Game Every Week Since Launch, and Was November's No. 1 PS5 Download
+description: GTA 6 has topped the weekly PlayStation most-played chart every week since 19 November, ahead of Fortnite and Roblox, and was November's No. 1 PS5 download in US/Canada and Europe.
 date: 2026-12-12T06:36:00+05:30
-tags: [ps5, records, sales, playstation]
+updated: 2026-12-25T10:36:00+05:30
+tags: [ps5, records, sales, playstation, most-played]
 type: news
 sources:
+  - IBTimes Australia — GTA 6 dominates PlayStation as most-played and most-downloaded PS5 game | https://www.ibtimes.com.au/gta-vi-tops-playstation-gameplay-download-charts-1881154
   - PlayStation Blog — PlayStation Store: November 2026's top downloads | https://blog.playstation.com/2026/12/07/playstation-store-november-2026s-top-downloads/
   - PPC Land — GTA VI wins November's PS5 download charts after 12 days on sale | https://ppc.land/gta-vi-wins-novembers-ps5-download-charts-after-12-days-on-sale/
   - Games.gg — Grand Theft Auto VI tops November PS5 downloads in US and Europe | https://games.gg/news/grand-theft-auto-vi-tops-november-ps5-downloads-in-us-and-europe/
   - Beebom — GTA 6 wins PlayStation Players' Choice for November | https://beebom.com/gta-6-wins-playstation-players-choice/
 ---
+**Update (25 December):** GTA 6 has been **No. 1 on the weekly PlayStation most-played chart every week since it launched**, knocking Fortnite to second in its first week and staying ahead of Fortnite and Roblox since. In the latest week tracked (ending 13 December) it had **more than 2.9 million active PlayStation accounts**, according to TrueTrophies' chart, while GTA V has slipped to 10th ([IBTimes Australia](https://www.ibtimes.com.au/gta-vi-tops-playstation-gameplay-download-charts-1881154)). The same report says a Japanese outlet, Yomimono, put GTA 6 first in Sony's November PS5 download chart for Japan and Asia, released on 11 December; we haven't seen Sony's chart ourselves, and it doesn't break out India.
+
 GTA 6 was on sale for only **12 of November's 30 days** (it unlocked on 19 November, 12:00 AM IST in India), and that was enough. Sony's **November 2026 PlayStation Store chart**, published on **7 December**, puts Grand Theft Auto VI at **No. 1 among PS5 downloads** in both **US/Canada and Europe** ([PlayStation Blog](https://blog.playstation.com/2026/12/07/playstation-store-november-2026s-top-downloads/), [PPC Land](https://ppc.land/gta-vi-wins-novembers-ps5-download-charts-after-12-days-on-sale/)).
 
 ## The PS5 top 5
@@ -27,7 +31,7 @@ PlayStation's monthly **Players' Choice** poll, where fans vote for the best new
 
 ## What about India?
 
-Sony's US/Canada and Europe charts don't cover India, and we haven't seen a November Asia chart yet. For what the game costs here (₹5,999 Standard, ₹7,499 Ultimate) and where to buy, see our [India hub](/gta-6-india/).
+Sony's US/Canada and Europe charts don't cover India, and the Japan/Asia chart reported above has no India figure. For what the game costs here (₹5,999 Standard, ₹7,499 Ultimate) and where to buy, see our [India hub](/gta-6-india/).
 
 Related: [GTA 6 wins Game of the Year with 8 awards](/news/gta-6-game-awards-2026-eight-nominations-goty-ist/) · [TIME names GTA 6 the best game of 2026](/news/gta-6-time-best-video-game-of-2026-number-one/)
 
