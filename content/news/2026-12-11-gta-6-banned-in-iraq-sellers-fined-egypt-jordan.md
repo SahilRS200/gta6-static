@@ -1,13 +1,15 @@
 ---
-title: GTA 6 Banned in Iraq — Sellers Face 30 Million Dinar Fines, Egypt and Jordan Weigh Blocks
-description: Iraq's media regulator banned GTA 6 on 9 December, with fines of 30 million dinars (about $20,000) per violation for sellers. Egypt and Jordan are weighing blocks; India is not affected.
+title: GTA 6 Banned in Iraq and Iran — Sellers Face 30 Million Dinar Fines, Egypt and Jordan Weigh Blocks
+description: Iraq banned GTA 6 on 9 December, with 30 million dinar (about $20,000) fines for sellers, and Iran banned its sale on 20 December. Egypt and Jordan weigh blocks; India is not affected.
 date: 2026-12-11T16:36:00+05:30
-updated: 2026-12-21T14:37:00+05:30
+updated: 2026-12-25T12:37:00+05:30
 tags: [ban, age-rating, parents, rockstar]
 type: news
 sources:
   - The National — Iraq bans GTA 6 and threatens 30 million dinar fines for sellers | https://www.thenationalnews.com/news/mena/2026/12/09/iraq-bans-gta-6-and-threatens-30-million-dinar-fines-for-sellers/
   - Shafaq News — Iraq bans GTA VI, threatens fines | https://shafaq.com/en/society/Iraq-bans-GTA-VI-threatens-fines
+  - CNN via KESQ — Iran bans GTA VI over drug use, sexual content and 'unconventional relationships' (20 Dec) | https://kesq.com/news/national-world/cnn-world/2026/12/20/iran-bans-gta-vi-over-drug-use-sexual-content-and-unconventional-relationships/
+  - Digit — GTA 6 faces ban in Iran over drug use, nudity and unconventional relationships | https://www.digit.in/news/gaming/gta-6-faces-ban-in-iran-over-drug-use-nudity-and-unconventional-relationships-all-you-need-to-know.html
   - Caspian Post — Iran orders crackdown on sales of restricted GTA VI (17 Dec 2026) | https://caspianpost.com/iran/iran-orders-crackdown-on-sales-of-restricted-gta-vi
 ---
 Iraq has banned GTA 6. The country's media regulator, the Communications and Media Commission (CMC), announced a nationwide ban on Wednesday, 9 December, three weeks after the game came out ([The National](https://www.thenationalnews.com/news/mena/2026/12/09/iraq-bans-gta-6-and-threatens-30-million-dinar-fines-for-sellers/)).
@@ -29,6 +31,12 @@ According to The National:
 - **Jordan:** the telecoms regulator is working toward a formal block, citing minors and online chat.
 - **Qatar, Kuwait, Bahrain, Oman and Lebanon:** GTA 6 is missing from the PlayStation Store there, but no formal ban has been announced.
 - **UAE:** no ban; the game carries a 21+ rating there.
+
+## Update, 25 December: Iran has now banned GTA 6 outright
+
+- **Iran is the second country to ban the game.** On Sunday, 20 December, Reza Ahmadi, deputy director of Iran's National Foundation for Computer Games, said the distribution and publication of GTA 6 in shops and on websites is banned ([CNN via KESQ](https://kesq.com/news/national-world/cnn-world/2026/12/20/iran-bans-gta-vi-over-drug-use-sexual-content-and-unconventional-relationships/)).
+- **The reasons given:** realistic violence, drug and alcohol use, nudity, sexual content, adult language, "unconventional relationships" and portrayals of crime, which the regulator says make it unsuitable for children and teenagers ([Digit](https://www.digit.in/news/gaming/gta-6-faces-ban-in-iran-over-drug-use-nudity-and-unconventional-relationships-all-you-need-to-know.html)).
+- **No penalty named.** Neither report gives a fine, and Rockstar hasn't commented. This replaces the 21 December line below, which said a nationwide ban hadn't been confirmed.
 
 ## Update, 21 December: Iran cracks down on the Ultimate Edition
 

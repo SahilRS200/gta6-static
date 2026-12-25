@@ -1,15 +1,14 @@
 ---
-slot: 2026-12-25T08:37:00+05:30
-source: /news/gta-6-black-friday-sale-india-no-discount-ps-store/
+slot: 2026-12-25T12:37:00+05:30
+source: /news/gta-6-number-one-ps5-download-november-players-choice/
 ---
-Waiting for a Christmas sale on GTA 6? Don't 🎄
+Fortnite and Roblox have a GTA 6 problem 👀
 
-It's not in the PS Store Holiday Sale (till 20 Jan). Still ₹5,999 in India.
+No. 1 on PlayStation's most-played chart every week since launch. 2.9M+ accounts in the week to 13 Dec.
 
-Cheaper instead: RDR2 and older Rockstar games 🤠
-
-A cheap GTA 6 "key"? Red flag 🚩
+Also:
+🏆 November's top PS5 download in US and Europe
 
 Full story: gta6info (link in bio)
 
-#GTA6 #PS5 #IndianGaming
+#GTA6 #PlayStation
