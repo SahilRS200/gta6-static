@@ -44,4 +44,4 @@ According to The National:
 
 ## What about India?
 
-Nothing changes for players in India: GTA 6 is on sale here at ₹5,999 (Standard) and ₹7,499 (Ultimate) on the PlayStation Store, and it is an 18+ game. If you have younger players at home, read our [age rating explainer](/news/gta-6-age-rating-18-police-warn-parents-kids/). More for Indian players on our [India hub](/gta-6-india/).
+Nothing changes for players in India: GTA 6 is on sale here at ₹5,999 (Standard) and ₹7,499 (Ultimate) on the PlayStation Store, and it is an 18+ game. If you have younger players at home, read our [age rating explainer](/news/gta-6-age-rating-18-police-warn-parents-kids/). Related: US emergency doctors have [asked Rockstar to make GTA 6 hospitals no-violence zones](/news/gta-6-emergency-physicians-acep-letter-rockstar-hospital-violence/). More for Indian players on our [India hub](/gta-6-india/).
