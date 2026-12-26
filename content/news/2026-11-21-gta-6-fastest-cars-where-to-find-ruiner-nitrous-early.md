@@ -41,5 +41,6 @@ The green Eclipse-style car from *The Fast and the Furious* sits in a villa gara
 - From Chapter 3 there's a free one with a pink Pfister Growler inside: [the secret La Perla garage code](/news/gta-6-free-garage-pink-growler-la-perla-code-92665/).
 - In Key Lento, a locked party-house garage hides a Spider-Man-style 1964 Coquette: [code 092319 and how to get it](/news/gta-6-spider-man-car-spiderweb-coquette-key-lento-garage-code-092319/).
 - Want armour instead of speed? [GTA 6's bulletproof cars and where to find them](/news/gta-6-bulletproof-cars-devils-rope-gauntlet-location/).
+- Wondering where the Buffalo or Cheetah went? A datamine found [hundreds of cut vehicles in GTA 6's files](/news/gta-6-cut-vehicles-list-datamine-357-cars-gta-5-online/).
 
 A fast car won't win races on its own: [how to beat GTA 6's rubber banding](/news/gta-6-races-rubber-banding-how-to-win/). Want to make your car faster? See [how mod shops work and the 6 upgrades worth paying for](/news/gta-6-mod-shops-car-customization-best-upgrades/). Playing from India? Everything else is on our [India hub](/gta-6-india/).

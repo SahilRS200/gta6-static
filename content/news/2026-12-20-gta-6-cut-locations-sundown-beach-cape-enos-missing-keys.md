@@ -24,4 +24,4 @@ Treat it as a fun theory. A sign is not proof: GTA games have long name-dropped 
 
 The **Key Lento signpost** is the easiest one to check: drive down to Key Lento and look for the souvenir shop. While you're out there, try the [Key Lento radio tower sniper mystery →](/news/gta-6-unkillable-npc-key-lento-radio-tower-sniper/).
 
-Related: [GTA 6 cut features: tennis, cinemas and crafting →](/news/gta-6-cut-features-tennis-cinemas-crawling-crafting-rockstar/) · [Which buildings you can enter →](/news/gta-6-which-buildings-can-you-enter-interiors-map/)
+Related: [GTA 6 cut features: tennis, cinemas and crafting →](/news/gta-6-cut-features-tennis-cinemas-crawling-crafting-rockstar/) · [The cut vehicles list, about 357 entries →](/news/gta-6-cut-vehicles-list-datamine-357-cars-gta-5-online/) · [Which buildings you can enter →](/news/gta-6-which-buildings-can-you-enter-interiors-map/)
