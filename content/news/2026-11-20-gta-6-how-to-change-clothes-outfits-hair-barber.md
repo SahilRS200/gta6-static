@@ -37,6 +37,7 @@ Police in GTA 6 remember what you were wearing, and VGC calls a change of outfit
 - **Where:** in ordinary rooms, offices and quiet spots on the map, so check indoors as you explore.
 - **What you get:** per the community guides Notebookcheck cites, magazine scans count toward a **"Discovered Styles"** collection: 13 styles for Jason, 15 for Lucia (hair and makeup) and 17 tattoos. The new look then appears at a salon or tattoo parlour.
 - **Not official yet:** Rockstar hasn't published a list, so treat the counts as players' tallies.
+- **Don't lose Lucia's default cut:** *Added 26 December.* It isn't sold at any salon, so change only her hair colour in New Look. [How to keep it →](/news/gta-6-lucia-default-hairstyle-missable-new-look-hair-colour-only/)
 - **Where they are:** *Added 13 December.* [All 28 hair, makeup and beard magazine locations, by neighbourhood →](/news/gta-6-magazine-styles-all-28-locations-lucia-jason-hairstyles/)
 
 Waink does more than this: it scans cars to steal ([how to steal cars →](/news/gta-6-how-to-steal-cars-waink-app-hotwire-key-cloner/)) and a poster unlocks a secret radio station ([The Vault →](/news/gta-6-secret-radio-station-the-vault-waink-poster/)).

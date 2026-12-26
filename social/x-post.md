@@ -1,13 +1,13 @@
 ---
-slot: 2026-12-26T12:37:00+05:30
-source: /news/gta-6-cut-vehicles-list-datamine-357-cars-gta-5-online/
+slot: 2026-12-26T18:37:00+05:30
+source: /news/gta-6-lucia-default-hairstyle-missable-new-look-hair-colour-only/
 ---
-Where did the Buffalo and the Cheetah go? 🚗
+Lucia's starting hairstyle is missable 💇‍♀️
 
-A datamine found about 357 vehicles in GTA 6's files that you can't drive in Leonida, many straight from GTA 5.
+No salon sells it, so a new cut in the New Look mission loses it for good.
 
-Which one do you miss most? Rockstar hasn't said if any return.
+Change only her hair colour: the mission still completes.
 
-Full list: gta6info (link in bio)
+Full guide: gta6info (link in bio)
 
-#GTA6 #GTAOnline
+#GTA6 #PS5
