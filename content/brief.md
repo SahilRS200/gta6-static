@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-26T22:36:00+05:30
+updated: 2026-12-27T00:36:00+05:30
 headline: GTA 6 roleplay servers? Take-Two just filed a "SixM" trademark for mods and player-run servers
 search: [roleplay, vignette, hairstyle, sale]
 ---
@@ -17,4 +17,4 @@ search: [roleplay, vignette, hairstyle, sale]
 ## 🌍 Around the world
 
 - **GTA 6's hidden list of cut vehicles.** About 357 unused vehicles sit in the files. [What's on it →](/news/gta-6-cut-vehicles-list-datamine-357-cars-gta-5-online/)
-- **No GTA 6 patch for 18 days.** Rockstar hasn't dated the next update. [What's still broken →](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/)
+- **No GTA 6 patch for 19 days.** Rockstar hasn't dated the next update. [What's still broken →](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/)
