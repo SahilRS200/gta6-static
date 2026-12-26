@@ -1,13 +1,13 @@
 ---
-updated: 2026-12-26T00:36:00+05:30
-headline: 38,000 US emergency doctors want Rockstar to make GTA 6's hospitals no-violence zones
-search: [hospital, christmas house, sale, earbuds]
+updated: 2026-12-26T08:37:00+05:30
+headline: GTA 6's radio mocks a 22-year-old influencer fighting an 86-year-old boxer, and Jake Paul replied
+search: [jake paul, sale, hospital, earbuds]
 ---
 ## 🔥 Hot in India
 
-- **US doctors' group asks Rockstar to change GTA 6 hospitals.** ACEP wants violence inside hospitals removed. Rockstar hasn't replied, and the game is unchanged. [What they asked →](/news/gta-6-emergency-physicians-acep-letter-rockstar-hospital-violence/)
-- **No Christmas Day surprise in Leonida.** The Key Lento Christmas House was checked on Christmas Day and nothing new turned up: no snow, no event. [What's there →](/news/gta-6-christmas-house-key-lento-festive-poodle-rudolph-tao-boat/)
-- **No Christmas discount on GTA 6.** It isn't in the PS Store Holiday Sale, so it's still ₹5,999. [Sale or not →](/news/gta-6-black-friday-sale-india-no-discount-ps-store/)
+- **GTA 6's Jake Paul vs Mike Tyson radio joke.** A sports bulletin covers influencer Jacob Parker, 22, fighting ex-champ Tyler McNeil, 86. Paul says his younger self "is smiling". [The Easter egg →](/news/gta-6-jake-paul-mike-tyson-radio-easter-egg-jacob-parker/)
+- **No holiday discount on GTA 6.** It isn't in the PS Store Holiday Sale, so it's still ₹5,999. [Sale or not →](/news/gta-6-black-friday-sale-india-no-discount-ps-store/)
+- **US doctors want GTA 6 hospitals changed.** ACEP asked Rockstar to remove violence inside hospitals. No reply yet, and the game is unchanged. [What they asked →](/news/gta-6-emergency-physicians-acep-letter-rockstar-hospital-violence/)
 
 ## ✅ Try this today
 
@@ -19,5 +19,5 @@ search: [hospital, christmas house, sale, earbuds]
 
 ## 🌍 Around the world
 
-- **Boobie Ike's actor got death threats.** Mike Forbs says Lucia fans blamed him for his character. [What he said →](/news/gta-6-boobie-ike-actor-mike-forbs-death-threats-lucia-fans/)
+- **No Christmas event in Leonida.** The Key Lento Christmas House had nothing new on Christmas Day. [What's there →](/news/gta-6-christmas-house-key-lento-festive-poodle-rudolph-tao-boat/)
 - **No GTA 6 patch for 18 days.** Rockstar hasn't dated the next update. [What's still broken →](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/)

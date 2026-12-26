@@ -1,13 +1,13 @@
 ---
-slot: 2026-12-25T22:36:00+05:30
-source: /news/gta-6-how-to-listen-to-radio-on-foot-earbuds-headphones/
+slot: 2026-12-26T08:37:00+05:30
+source: /news/gta-6-jake-paul-mike-tyson-radio-easter-egg-jacob-parker/
 ---
-GTA 6 radio works on foot 🎧
+GTA 6's radio roasts a 22-year-old influencer fighting an 86-year-old boxer 🥊
 
-Buy earbuds at an electronics shop, put them on from the item wheel, press Left on the D-pad.
+Fans call it a Jake Paul vs Mike Tyson dig. Paul replied: his younger self "is smiling".
 
-Jason and Lucia each need a pair.
+Heard the bulletin yet? Keep the radio on.
 
-Guide: gta6info (link in bio)
+Story: gta6info (link in bio)
 
-#GTA6 #ViceCity
+#GTA6 #JakePaul
