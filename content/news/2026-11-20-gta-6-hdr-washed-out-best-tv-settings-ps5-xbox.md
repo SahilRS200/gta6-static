@@ -2,7 +2,7 @@
 title: GTA 6 Looks Washed Out? Best HDR and TV Settings for PS5 and Xbox, Plus the Grey-Screenshot Fix
 description: GTA 6 looking grey or washed out? Calibrate HDR on PS5 or Xbox, use Game Mode, set Black Levels to 0 and turn off tone mapping. The dark screen edges are intentional and can't be turned off.
 date: 2026-11-20T12:37:00+05:30
-updated: 2026-12-18T08:38:00+05:30
+updated: 2026-12-26T20:36:00+05:30
 tags: [guide, settings, performance, ps5, xbox, vignette]
 type: guide
 sources:
@@ -13,6 +13,7 @@ sources:
   - VGTimes — Why you can't turn off GTA 6's vignette and how to tone it down | https://vgtimes.com/gaming-news/175929-gta-6s-vignette-cant-be-turned-off-on-consoles.html
   - Kotaku — GTA 6's vignette explained: what is it and can you turn it off (15 Dec) | https://kotaku.com/trying-to-get-to-the-bottom-of-one-of-gta-6s-most-debated-features-2001009336
   - Notebookcheck — GTA 6 vignette sparks debate among players | https://www.notebookcheck.net/GTA-6-Controversial-graphics-effect-sparks-debate-among-thousands-of-players.1465248.0.html
+  - Game Rant — Hidden Reduce Vignetting setting found in the files (26 Dec) | https://gamerant.com/gta-6-updates-reduce-vignette-settings-option/
   - GamingBolt — GTA 6 upscaled from 1440p to 4K (vignette is an artistic choice) | https://gamingbolt.com/gta-6-upscaled-from-1440p-to-4k-on-ps5-and-xbox-series-x-using-in-house-taa
 ---
 Leonida is meant to look like a sunburnt postcard. If yours looks flat, grey or foggy, the culprit is almost always **HDR set up wrong somewhere between the console, the TV and the game.** Here's the order to fix it in. None of this needs a patch.
@@ -43,6 +44,7 @@ If the corners and edges of the picture look darker, that's the game's **vignett
 - **Night softens it:** it gets weaker after dark and can move to the bottom of the screen. Weather seems to play a part too.
 - **What didn't help in Kotaku's tests:** sleeping, coffee, showering or taking sunglasses on or off. That cuts against the popular Reddit theory that the vignette means your character is tired, a thread that drew tens of thousands of reactions ([Notebookcheck](https://www.notebookcheck.net/GTA-6-Controversial-graphics-effect-sparks-debate-among-thousands-of-players.1465248.0.html)). Some players also say it feels stronger with HDR on.
 - **Still no off switch.** Rockstar didn't answer Kotaku's questions, and there's no official way to remove it; the only "fixes" Kotaku saw were glitches and modded consoles, which we don't recommend.
+- **A fix is in the files (26 December).** A recent update quietly added a hidden **Reduce Vignetting** option that "softens" the effect, dataminer Tex2 found. It isn't in the menu yet, and Rockstar can switch it on server-side ([Game Rant](https://gamerant.com/gta-6-updates-reduce-vignette-settings-option/)). [What we know →](/news/gta-6-reduce-vignetting-hidden-setting-files-not-enabled/)
 
 You can soften it a little. Players report the darkening gets stronger when your character is hurt, tired or drunk, and they suggest two tweaks, VGTimes reports ([VGTimes](https://vgtimes.com/gaming-news/175929-gta-6s-vignette-cant-be-turned-off-on-consoles.html)):
 
