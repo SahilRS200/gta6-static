@@ -1,13 +1,15 @@
 ---
-slot: 2026-12-26T18:37:00+05:30
-source: /news/gta-6-lucia-default-hairstyle-missable-new-look-hair-colour-only/
+slot: 2026-12-26T22:36:00+05:30
+source: /news/gta-6-online-roleplay-sixm-trademark-take-two-filing/
 ---
-Lucia's starting hairstyle is missable 💇‍♀️
+GTA 5 had FiveM. Is GTA 6 getting SixM? 👀
 
-No salon sells it, so a new cut in the New Look mission loses it for good.
+Take-Two filed a "SixM" trademark in Dec for mod tools and game servers.
 
-Change only her hair colour: the mission still completes.
+🎭 Fans read it as a roleplay hint
+🔇 Rockstar hasn't said a word
+💻 RP has been PC-only so far
 
-Full guide: gta6info (link in bio)
+Full story: gta6info (link in bio)
 
-#GTA6 #PS5
+#GTA6 #GTA6Online
