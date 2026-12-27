@@ -1,18 +1,18 @@
 ---
-updated: 2026-12-27T10:37:00+05:30
-headline: Nearly 2,000 NPC drops mapped — a fan tool shows where to take GTA 6's rarest hats and glasses
-search: [glasses, christmas, sale, roleplay]
+updated: 2026-12-27T12:37:00+05:30
+headline: One lever drains a whole lake in GTA 6, and the empty lakebed hides a one-of-a-kind pistol
+search: [reservoir, glasses, christmas, sale]
 ---
 ## 🔥 Hot in India
 
+- **GTA 6's drainable Kalaga Reservoir.** Pull the lever at Dawson Dam and the lake empties over about five nights, revealing the unique Patriarch DRX pistol. [How to do it →](/news/gta-6-drain-kalaga-reservoir-dawson-dam-patriarch-drx-pistol/)
 - **A fan map of GTA 6's rare accessories.** NPC Hunt pins nearly 2,000 NPC drops, from cowboy hats to a pink cap for Lucia. [How it works →](/news/gta-6-steal-npc-glasses-hats-clip-n-fade-rectangle-specs-lucia/)
-- **GTA 6's secret Christmas Dubsta.** The $995 Mystery Paint Job at One-Eyed Willie's puts Santa on the SUV's bonnet. It needs the Ultimate Edition (₹7,499). [How to get it →](/news/gta-6-christmas-dubsta-mystery-paint-job-santa-candy-cane-lure/)
 - **No holiday discount on GTA 6.** It's still ₹5,999 on the PS Store. [Sale or not →](/news/gta-6-black-friday-sale-india-no-discount-ps-store/)
 
 ## ✅ Try this today
 
-- **Lucia's Rectangle Specs.** The green-haired Clip N Fade stylist always wears them, so that's where to get them. [Where →](/news/gta-6-steal-npc-glasses-hats-clip-n-fade-rectangle-specs-lucia/)
-- **Keep Lucia's default hairstyle.** No salon sells it back, so change only her hair colour. [How →](/news/gta-6-lucia-default-hairstyle-missable-new-look-hair-colour-only/)
+- **Skip the wait.** Swim down to the sunken station wagon off the reservoir's southwest shore and grab the pistol with the lake still full. [Where →](/news/gta-6-drain-kalaga-reservoir-dawson-dam-patriarch-drx-pistol/)
+- **GTA 6's secret Christmas Dubsta.** The $995 Mystery Paint Job at One-Eyed Willie's puts Santa on the SUV (Ultimate Edition only). [How →](/news/gta-6-christmas-dubsta-mystery-paint-job-santa-candy-cane-lure/)
 
 ## 🌍 Around the world
 

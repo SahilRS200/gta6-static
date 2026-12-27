@@ -1,16 +1,16 @@
 ---
-slot: 2026-12-27T08:36:00+05:30
-source: /news/gta-6-christmas-dubsta-mystery-paint-job-santa-candy-cane-lure/
+slot: 2026-12-27T12:37:00+05:30
+source: /news/gta-6-drain-kalaga-reservoir-dawson-dam-patriarch-drx-pistol/
 ---
-GTA 6 has a secret Christmas car 🎅
+You can drain a whole lake in GTA 6 🌊
 
-A $995 Mystery Paint Job at One-Eyed Willie's turns the Dubsta into a Santa SUV.
+One lever at Dawson Dam drains Kalaga Reservoir in ~5 nights to reveal the unique Patriarch DRX pistol.
 
 Also:
-🔑 Needs the Key Cloner
-⭐ Ultimate Edition only
-🍬 Plus a candy cane lure in South Ambrosia
+🪜 Enter via the roof hatch
+🤿 Or swim down for it
+🔁 Pull again to refill
 
-How to get it: gta6info (link in bio)
+Full guide: gta6info (link in bio)
 
-#GTA6 #ViceCity
+#GTA6 #GTAVI

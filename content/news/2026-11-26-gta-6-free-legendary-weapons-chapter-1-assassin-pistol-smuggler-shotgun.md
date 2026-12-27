@@ -2,6 +2,7 @@
 title: GTA 6 Free Legendary Weapons in Chapter 1 — a Silenced Pistol, a Shotgun and a Suppressed Rifle
 description: Three legendary guns are free in GTA 6's first chapter: the silenced Assassin Nipper .38 and Smuggler Gorse 425 shotgun in the Permit Keys, and the Kingfishers W-22 rifle at Wetman Bay.
 date: 2026-11-26T19:38:00+05:30
+updated: 2026-12-27T12:36:00+05:30
 tags: [guide, weapons, first-hours, tips]
 type: guide
 sources:
@@ -34,6 +35,6 @@ You don't need Ammu-Nation money to get good guns early. GTA 6 hides **three leg
 
 - **Make a manual save first** in case a fight goes wrong: [how to save](/news/gta-6-how-to-save-manual-save-crash-lost-progress/).
 - **Unique guns can't be modified** at Ammu-Nation, so take them as they come. Store and recover guns with our [weapons guide](/news/gta-6-weapons-guide-ammu-nation-buy-store-recover-guns/).
-- **Want more?** Later legendary guns: the Hellspawn Comshot 12 from the [secret Satan boss](/news/gta-6-secret-satan-boss-hell-mission-hellspawn-shotgun/), the Island Poacher sniper from the [Hyde Island hunt](/news/gta-6-hyde-island-saw-hunt-secret-mission-island-poacher-sniper/), the Fury DW-9 from the [furry mission](/news/gta-6-furry-chase-the-fox-fury-dw9-smg-or-cash/) and the Cold War 556 from the [free-tank bunker](/news/gta-6-free-tank-secret-bunker-codes-presidents-bunker/). Two more sit in Lummox County: Lyle's revolver and Martha's 1922 pistol from the [Bonnie and Clyde easter egg](/news/gta-6-bonnie-and-clyde-easter-egg-martha-lyle-revolver-vamos/). A Convict .50 pistol waits at the end of the [prison escape tunnel](/news/gta-6-prison-escape-tunnel-garage-code-120113-emancipator-stallion/).
+- **Want more?** Later legendary guns: the Hellspawn Comshot 12 from the [secret Satan boss](/news/gta-6-secret-satan-boss-hell-mission-hellspawn-shotgun/), the Island Poacher sniper from the [Hyde Island hunt](/news/gta-6-hyde-island-saw-hunt-secret-mission-island-poacher-sniper/), the Fury DW-9 from the [furry mission](/news/gta-6-furry-chase-the-fox-fury-dw9-smg-or-cash/) and the Cold War 556 from the [free-tank bunker](/news/gta-6-free-tank-secret-bunker-codes-presidents-bunker/). Two more sit in Lummox County: Lyle's revolver and Martha's 1922 pistol from the [Bonnie and Clyde easter egg](/news/gta-6-bonnie-and-clyde-easter-egg-martha-lyle-revolver-vamos/). A Convict .50 pistol waits at the end of the [prison escape tunnel](/news/gta-6-prison-escape-tunnel-garage-code-120113-emancipator-stallion/), and the unique Patriarch DRX pistol lies at the bottom of [Kalaga Reservoir](/news/gta-6-drain-kalaga-reservoir-dawson-dam-patriarch-drx-pistol/).
 
 More tips for Indian players on the [India hub](/gta-6-india/) and in our [guides](/guides/).
