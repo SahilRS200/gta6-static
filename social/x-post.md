@@ -1,15 +1,16 @@
 ---
-slot: 2026-12-26T22:36:00+05:30
-source: /news/gta-6-online-roleplay-sixm-trademark-take-two-filing/
+slot: 2026-12-27T08:36:00+05:30
+source: /news/gta-6-christmas-dubsta-mystery-paint-job-santa-candy-cane-lure/
 ---
-GTA 5 had FiveM. Is GTA 6 getting SixM? 👀
+GTA 6 has a secret Christmas car 🎅
 
-Take-Two filed a "SixM" trademark in Dec for mod tools and game servers.
+A $995 Mystery Paint Job at One-Eyed Willie's turns the Dubsta into a Santa SUV.
 
-🎭 Fans read it as a roleplay hint
-🔇 Rockstar hasn't said a word
-💻 RP has been PC-only so far
+Also:
+🔑 Needs the Key Cloner
+⭐ Ultimate Edition only
+🍬 Plus a candy cane lure in South Ambrosia
 
-Full story: gta6info (link in bio)
+How to get it: gta6info (link in bio)
 
-#GTA6 #GTA6Online
+#GTA6 #ViceCity
