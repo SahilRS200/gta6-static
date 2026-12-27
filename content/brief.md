@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-28T00:36:00+05:30
+updated: 2026-12-28T02:36:00+05:30
 headline: GTA 6's hidden loot spot: drugs and jewelry stashed inside toilet cisterns, so check the bathroom
 search: [toilets, rodrigo, scooter, exabytes]
 ---
@@ -16,4 +16,4 @@ search: [toilets, rodrigo, scooter, exabytes]
 ## 🌍 Around the world
 
 - **GTA 6 downloads hit nearly 2 exabytes on Akamai.** Traffic peaked at 65 Tbps on launch day. [The numbers →](/news/gta-6-akamai-2-exabytes-downloads-ddos-471-gbps-rockstar/)
-- **No GTA 6 patch for 19 days.** Rockstar hasn't dated the next update. [What's still broken →](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/)
+- **No GTA 6 patch for 20 days.** Rockstar hasn't dated the next update. [What's still broken →](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/)
