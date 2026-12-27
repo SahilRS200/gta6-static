@@ -32,4 +32,4 @@ We haven't seen any Indian ISP publish traffic figures. On social media, Indian 
 
 **If your download is crawling:** use a wired connection or 5 GHz Wi-Fi, and if the game shows a padlock, try our [6 fixes for PS5 in India](/news/gta-6-locked-not-starting-ps5-fix-india/) before you redownload anything.
 
-Related: [7.9 million people watched GTA 6 streams at once](/news/gta-6-streaming-record-twitch-5-million-viewers/) · [how long the story is](/news/gta-6-how-long-to-beat-story-hours/) · [everything Indian players need to know](/gta-6-india/)
+Related: [Akamai delivered nearly 2 exabytes of GTA 6 and blocked a 471 Gbps attack](/news/gta-6-akamai-2-exabytes-downloads-ddos-471-gbps-rockstar/) · [7.9 million people watched GTA 6 streams at once](/news/gta-6-streaming-record-twitch-5-million-viewers/) · [how long the story is](/news/gta-6-how-long-to-beat-story-hours/) · [everything Indian players need to know](/gta-6-india/)
