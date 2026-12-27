@@ -35,4 +35,4 @@ Five weeks in, players on their second run of GTA 6 are still finding things mos
 
 More secrets: [the python influencer's last video](/news/gta-6-python-influencer-easter-egg-pelican-river-phone-video/) · [the pet cemetery ghost cat](/news/gta-6-pet-cemetery-ghost-cat-grayson-zombie-deer-tattoo/) · [Killer Karen of Lake Bonner](/news/gta-6-killer-karen-serial-killer-lake-bonner-hoa-four-victims/)
 
-Related: [loot to collect at old mission locations](/news/gta-6-revisit-mission-locations-hidden-stash-cash-vitello/) · [GTA 6 India hub](/gta-6-india/)
+Related: [the e-scooter glitch that launches Lucia into the sky](/news/gta-6-scooter-glitch-launch-lucia-into-sky-vice-city-view/) · [loot to collect at old mission locations](/news/gta-6-revisit-mission-locations-hidden-stash-cash-vitello/) · [GTA 6 India hub](/gta-6-india/)
