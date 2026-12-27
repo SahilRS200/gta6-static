@@ -1,16 +1,15 @@
 ---
-slot: 2026-12-27T12:37:00+05:30
-source: /news/gta-6-drain-kalaga-reservoir-dawson-dam-patriarch-drx-pistol/
+slot: 2026-12-27T18:36:00+05:30
+source: /news/gta-6-akamai-2-exabytes-downloads-ddos-471-gbps-rockstar/
 ---
-You can drain a whole lake in GTA 6 🌊
+Your GTA 6 pre-load was part of nearly 2 exabytes 🤯
 
-One lever at Dawson Dam drains Kalaga Reservoir in ~5 nights to reveal the unique Patriarch DRX pistol.
+Akamai sent 1,990 PB of it to PS5 and Xbox in 9-19 Nov, peaking at 65 Tbps.
 
 Also:
-🪜 Enter via the roof hatch
-🤿 Or swim down for it
-🔁 Pull again to refill
+📦 70% landed before unlock
+🛡️ A 471 Gbps DDoS attack failed
 
-Full guide: gta6info (link in bio)
+Full story: gta6info (link in bio)
 
-#GTA6 #GTAVI
+#GTA6 #PS5
