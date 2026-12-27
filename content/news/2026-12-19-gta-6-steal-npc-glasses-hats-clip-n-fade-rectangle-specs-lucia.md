@@ -1,11 +1,13 @@
 ---
-title: GTA 6 Rare Glasses — Why Players Knock Out NPCs for Hats and Specs, and the Clip N Fade Stylist's Pair
-description: GTA 6 shops don't sell clear glasses, so players knock out NPCs and pick up their specs or hats. The Clip N Fade stylist drops Lucia's sought-after Rectangle Specs.
+title: GTA 6 Rare Glasses and Hats — Take Them From NPCs, Plus a Fan Map of Nearly 2,000 Drops
+description: GTA 6 shops don't sell clear glasses, so players knock out NPCs for specs and hats. A fan map now pins nearly 2,000 NPC drops, and the Clip N Fade stylist drops Lucia's Rectangle Specs.
+updated: 2026-12-27T10:36:00+05:30
 date: 2026-12-19T14:37:00+05:30
-tags: [outfits, clothes, lucia, tips]
+tags: [outfits, clothes, lucia, npc, tips]
 type: guide
 sources:
   - Forbes — 'GTA 6' players are hunting and killing NPCs for their clothing (Paul Tassi, 14 Dec 2026) | https://www.forbes.com/sites/paultassi/2026/12/14/gta-6-players-are-hunting-and-killing-npcs-for-their-clothing/
+  - Game Rant — GTA 6 tool is a goldmine for rare cosmetic hunters (Mohsen Baqery, 20 Dec 2026) | https://gamerant.com/gta-6-npc-hunt-tool-rare-accessories/
   - The Tab — There's a very specific way to get Lucia's tiny Y2K glasses in GTA 6 (Dec 2026) | https://thetab.com/2026/12/14/theres-a-very-specific-way-to-get-lucias-tiny-y2k-glasses-in-gta-6-and-its-super-chaotic
 ---
 Some of the best-looking accessories in GTA 6 aren't in any shop. Players have worked out that a few can be taken straight off pedestrians, and one Vice City hairstylist has become the most wanted woman in Leonida because of her glasses ([Forbes](https://www.forbes.com/sites/paultassi/2026/12/14/gta-6-players-are-hunting-and-killing-npcs-for-their-clothing/)). No story spoilers below.
@@ -21,6 +23,14 @@ Some of the best-looking accessories in GTA 6 aren't in any shop. Players have w
 1. Go to the **Clip N Fade** hair salon in Vice City and find the **green-haired hairstylist**. Forbes says she always spawns wearing the thin, rimless frames many players want for Lucia ([Forbes](https://www.forbes.com/sites/paultassi/2026/12/14/gta-6-players-are-hunting-and-killing-npcs-for-their-clothing/)).
 2. **Knock her out.** The glasses fall to the ground ([The Tab](https://thetab.com/2026/12/14/theres-a-very-specific-way-to-get-lucias-tiny-y2k-glasses-in-gta-6-and-its-super-chaotic)).
 3. **Pick them up** with the interaction button: **Triangle** on PS5, **Y** on Xbox.
+
+## Find them on a map: NPC Hunt
+
+**Update, 27 Dec:** you no longer have to search blind. A fan-made website, **NPC Hunt** by Vice & Seek, pins where NPCs with rare accessories keep spawning, and Game Rant reports it lists **nearly 2,000 NPC drops** across Leonida ([Game Rant](https://gamerant.com/gta-6-npc-hunt-tool-rare-accessories/)).
+
+- **What's on it:** cowboy hats for Jason, a pink baseball cap for Lucia and several one-off pairs of glasses, per Game Rant.
+- **"Most Wanted" tab:** items players know exist but haven't found a spawn for yet. Most are glasses.
+- **It's player-made.** Pins come from player submissions and aren't checked by Rockstar, so a spawn can be wrong. It isn't an official Rockstar tool.
 
 ## Before you try it
 

@@ -26,5 +26,6 @@ GTA 6 has a wardrobe item most players never pick up: **Cal's own hat and sungla
 - [How to change clothes, outfits and hair](/news/gta-6-how-to-change-clothes-outfits-hair-barber/)
 - [The secret on Cal's laptop](/news/gta-6-cal-laptop-easter-egg-dirt-on-brian-folder-binoculars/)
 - [Missable trophies](/news/gta-6-trophy-list-platinum-missable-trophy-guide/)
+- [Rare glasses and hats from NPCs, with a map of nearly 2,000 drops](/news/gta-6-steal-npc-glasses-hats-clip-n-fade-rectangle-specs-lucia/)
 
 Related: [GTA 6 India hub](/gta-6-india/)
