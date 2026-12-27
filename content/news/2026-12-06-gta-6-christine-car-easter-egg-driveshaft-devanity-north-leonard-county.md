@@ -34,3 +34,5 @@ GTA 6 has another Stephen King nod, after the [Pennywise elevator scare](/news/g
 Another film car: [the real Back to the Future lookalike, and why the viral "1985" DeLorean code is fake →](/news/gta-6-delorean-1985-code-fake-dinka-blista-flx-pwrd-waning-sands/)
 
 Another John Carpenter nod: [the Vice City neon signs that spell "CONSUME" →](/news/gta-6-consume-neon-signs-they-live-easter-egg-panos-plaza/)
+
+A pop-music car too: [the pink Blista with a LIV plate that fans tie to Olivia Rodrigo →](/news/gta-6-olivia-rodrigo-easter-egg-car-liv-plate-kelly-county/)
