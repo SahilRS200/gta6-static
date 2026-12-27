@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-27T18:36:00+05:30
-source: /news/gta-6-akamai-2-exabytes-downloads-ddos-471-gbps-rockstar/
+slot: 2026-12-27T22:36:00+05:30
+source: /news/gta-6-olivia-rodrigo-easter-egg-car-liv-plate-kelly-county/
 ---
-Your GTA 6 pre-load was part of nearly 2 exabytes 🤯
+Did Rockstar hide Olivia Rodrigo in GTA 6? 🚗
 
-Akamai sent 1,990 PB of it to PS5 and Xbox in 9-19 Nov, peaking at 65 Tbps.
+A pink Blista with plate LIV AS1, by a green shed in the Kelly County woods.
 
-Also:
-📦 70% landed before unlock
-🛡️ A 471 Gbps DDoS attack failed
+Trunk: a guitar 🎸, headphones 🎧, a CD and a pistol.
 
-Full story: gta6info (link in bio)
+Fan theory, not confirmed by Rockstar.
 
-#GTA6 #PS5
+Where to look: gta6info (link in bio)
+
+#GTA6 #OliviaRodrigo
