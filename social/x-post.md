@@ -1,14 +1,13 @@
 ---
-slot: 2026-12-28T18:36:00+05:30
-source: /news/gta-6-revisit-mission-locations-hidden-stash-cash-vitello/
+slot: 2026-12-28T22:36:00+05:30
+source: /news/gta-6-cribcrash-airbnb-style-homes-furnished-cut-rental-theory/
 ---
-Finished a GTA 6 mission and drove off? You may have left loot behind 👀
+GTA 6 has its own Airbnb. So why can't you book a single place? 🏠
 
-Go back later for:
-💵 Jason's stashed cash
-🛩️ Donnie's stash at Brian's hangar
-🏎️ A one-off Vitello at Dante Fresh's mansion
+Reddit players found furnished Cribcrash homes across Leonida. You can't rent one.
 
-Where: gta6info (link in bio)
+Fans think renting was cut. Rockstar hasn't said a word.
 
-#GTA6 #GTAVI #ViceCity
+What they found: gta6info (link in bio)
+
+#GTA6 #GTAVI #IndianGaming
