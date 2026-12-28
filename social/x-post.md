@@ -1,14 +1,14 @@
 ---
-slot: 2026-12-28T12:36:00+05:30
-source: /news/gta-6-xbox-series-s-handheld-mod-7-inch-amoled-one-hour-battery/
+slot: 2026-12-28T18:36:00+05:30
+source: /news/gta-6-revisit-mission-locations-hidden-stash-cash-vitello/
 ---
-A modder built a handheld Xbox Series S, and it runs GTA 6 🎮
+Finished a GTA 6 mission and drove off? You may have left loot behind 👀
 
-7-inch AMOLED. Seven months of work. About 1 hour of GTA 6 per charge.
+Go back later for:
+💵 Jason's stashed cash
+🛩️ Donnie's stash at Brian's hangar
+🏎️ A one-off Vitello at Dante Fresh's mansion
 
-⚖️ Around 870 g
-🚫 One-off, not for sale
+Where: gta6info (link in bio)
 
-The build: gta6info (link in bio)
-
-#GTA6 #Xbox
+#GTA6 #GTAVI #ViceCity
