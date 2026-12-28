@@ -1,7 +1,7 @@
 ---
-updated: 2026-12-28T06:37:00+05:30
+updated: 2026-12-28T16:36:00+05:30
 headline: A modder built a 7-inch handheld Xbox Series S, and it runs GTA 6 for about an hour per charge
-search: [handheld, toilets, scooter, rodrigo]
+search: [handheld, toilets, christmas, rodrigo]
 ---
 ## 🌍 Around the world
 
@@ -11,7 +11,7 @@ search: [handheld, toilets, scooter, rodrigo]
 ## ✅ Try this today
 
 - **GTA 6's toilet cistern loot.** Some toilet tanks hide drugs or jewelry. Spot them with Focus, lift the lid, sell at a pawn shop. [How →](/news/gta-6-check-the-toilets-hidden-loot-cistern-lids-focus-mode/)
-- **GTA 6's e-scooter launch glitch.** Knock one scooter over with another, ride the standing one, and Lucia flies sky-high. Save first. [How →](/news/gta-6-scooter-glitch-launch-lucia-into-sky-vice-city-view/)
+- **GTA 6's secret Christmas Dubsta.** Ultimate Edition owners can buy a $995 Mystery Paint Job at One-Eyed Willie's for a Santa-themed SUV. [How →](/news/gta-6-christmas-dubsta-mystery-paint-job-santa-candy-cane-lure/)
 
 ## 🔥 Hot in India
 
