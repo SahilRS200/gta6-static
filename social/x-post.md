@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-27T22:36:00+05:30
-source: /news/gta-6-olivia-rodrigo-easter-egg-car-liv-plate-kelly-county/
+slot: 2026-12-28T08:37:00+05:30
+source: /news/gta-6-check-the-toilets-hidden-loot-cistern-lids-focus-mode/
 ---
-Did Rockstar hide Olivia Rodrigo in GTA 6? 🚗
+Robbing a store in GTA 6? Check the toilet first 🚽
 
-A pink Blista with plate LIV AS1, by a green shed in the Kelly County woods.
+Some cistern lids hide drugs or jewelry.
 
-Trunk: a guitar 🎸, headphones 🎧, a CD and a pistol.
+🔍 Switch on Focus to spot the stash
+✋ Lift the lid by hand, or shoot it off with a silenced pistol
+💍 Sell it at a pawn shop
 
-Fan theory, not confirmed by Rockstar.
+How it works: gta6info (link in bio)
 
-Where to look: gta6info (link in bio)
-
-#GTA6 #OliviaRodrigo
+#GTA6 #GTAVI
