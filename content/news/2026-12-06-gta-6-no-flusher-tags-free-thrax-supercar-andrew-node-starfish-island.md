@@ -34,4 +34,6 @@ Those little toilet symbols painted on Vice Beach pavements aren't random. They 
 
 ## More free cars
 
+Got the Thrax? A $1,050 mod makes its front nearly crash-proof: [the Thrax hood-lights glitch →](/news/gta-6-thrax-glitch-sport-hood-lights-indestructible-front/)
+
 [1010 murals, free Grotti Cheetah →](/news/gta-6-1010-murals-locations-free-grotti-cheetah-garage-code/) · [prison tunnel and a free Stallion →](/news/gta-6-prison-escape-tunnel-garage-code-120113-emancipator-stallion/) · [fastest cars and where to find them →](/news/gta-6-fastest-cars-where-to-find-ruiner-nitrous-early/) · [how to register cars →](/news/gta-6-how-to-steal-cars-waink-app-hotwire-key-cloner/) · Playing from India? See our [India hub](/gta-6-india/).

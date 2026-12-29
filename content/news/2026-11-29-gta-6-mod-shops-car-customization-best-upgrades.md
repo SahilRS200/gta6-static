@@ -38,4 +38,6 @@ GAMINGbible's picks ([GAMINGbible](https://www.gamingbible.com/news/6-essential-
 
 Losing races even with upgrades? GTA 6 uses rubber banding: [how to win by hanging back](/news/gta-6-races-rubber-banding-how-to-win/).
 
+A glitch worth knowing: Sport Hood Lights on the Truffade Thrax make head-on crashes barely dent it: [the Thrax glitch →](/news/gta-6-thrax-glitch-sport-hood-lights-indestructible-front/)
+
 Related: [the fastest cars and where to find them](/news/gta-6-fastest-cars-where-to-find-ruiner-nitrous-early/) · [car controls the game doesn't tell you](/news/gta-6-car-controls-shortcuts-radio-headlights-double-tap/) · [cars need petrol](/news/gta-6-fuel-petrol-system-how-to-refuel/) · [all guides](/guides/). Playing from India? Start at the [India hub](/gta-6-india/).
