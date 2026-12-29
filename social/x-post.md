@@ -1,13 +1,13 @@
 ---
-slot: 2026-12-29T12:37:00+05:30
-source: /news/gta-6-scam-call-center-easter-egg-vice-city-top-targets-wall/
+slot: 2026-12-29T18:36:00+05:30
+source: /news/gta-6-death-glitch-keep-playing-after-jason-or-lucia-dies-switch/
 ---
-Vice City has its own scam call centre. Yes, really 📞
+Died mid-mission in GTA 6? Your partner might save you 💀
 
-A hidden GTA 6 office has rows of cubicles, ringing phones and a "Top Targets" wall of victims' photos.
+Players say switching leads at the exact moment of a fatal hit skips the mission fail. The survivor carries on.
 
-The exact spot isn't public yet. Found it? Tell us where 👇
+Timing is brutal. Save first.
 
-More: gta6info (link in bio)
+How it works: gta6info (link in bio)
 
-#GTA6 #GTAVI
+#GTA6 #IndianGaming
