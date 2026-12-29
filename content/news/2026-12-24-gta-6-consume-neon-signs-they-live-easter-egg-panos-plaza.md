@@ -27,4 +27,4 @@ Another Vice City secret has turned up, and this one is hiding in plain sight: a
 
 It's a free, no-combat detour you can do any time in the story.
 
-Related: [the Christine car Easter egg, another John Carpenter nod](/news/gta-6-christine-car-easter-egg-driveshaft-devanity-north-leonard-county/) · [the Pennywise elevator scare](/news/gta-6-pennywise-clown-easter-egg-haymarket-hotel-elevator/) · [playing GTA 6 in India](/gta-6-india/)
+Related: [the hidden scam call centre in Vice City](/news/gta-6-scam-call-center-easter-egg-vice-city-top-targets-wall/) · [the Christine car Easter egg, another John Carpenter nod](/news/gta-6-christine-car-easter-egg-driveshaft-devanity-north-leonard-county/) · [the Pennywise elevator scare](/news/gta-6-pennywise-clown-easter-egg-haymarket-hotel-elevator/) · [playing GTA 6 in India](/gta-6-india/)

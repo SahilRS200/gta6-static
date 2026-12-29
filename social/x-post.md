@@ -1,15 +1,13 @@
 ---
-slot: 2026-12-29T08:36:00+05:30
-source: /news/gta-6-capri-painted-house-splattered-vitello-free-half-respirator-mask/
+slot: 2026-12-29T12:37:00+05:30
+source: /news/gta-6-scam-call-center-easter-egg-vice-city-top-targets-wall/
 ---
-Driven past the painted house in Capri? Go back 👀
+Vice City has its own scam call centre. Yes, really 📞
 
-A rare paint-splattered Pegassi Vitello sits in the driveway.
+A hidden GTA 6 office has rows of cubicles, ringing phones and a "Top Targets" wall of victims' photos.
 
-Also:
-🎭 Free Half Respirator mask on a workbench out back
-🕵️ Handy for hiding your face on a robbery
+The exact spot isn't public yet. Found it? Tell us where 👇
 
-How to find it: gta6info (link in bio)
+More: gta6info (link in bio)
 
-#GTA6 #ViceCity
+#GTA6 #GTAVI
