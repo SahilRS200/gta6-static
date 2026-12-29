@@ -34,6 +34,6 @@ Rockstar chose this on purpose: the team said swapping at any moment would feel 
 - **Don't leave one of them alone for days.** Time apart lowers the [relationship meter](/news/gta-6-relationship-meter-jason-lucia-levels-how-to-raise/); a quick text or a hangout fixes it.
 - **Save first** if you're about to switch away mid-errand. Here's [how to save by hand](/news/gta-6-how-to-save-manual-save-crash-lost-progress/).
 
-Related: one player used the switch for a movie-style escape, riding Lucia's bike into a truck and driving off as Jason. [The viral getaway →](/news/gta-6-viral-getaway-lucia-bike-into-truck-place-beyond-the-pines/)
+Related: one player used the switch for a movie-style escape, riding Lucia's bike into a truck and driving off as Jason. [The viral getaway →](/news/gta-6-viral-getaway-lucia-bike-into-truck-place-beyond-the-pines/) Players also report that a switch timed to the exact moment of a fatal hit can keep a mission going. [The death glitch →](/news/gta-6-death-glitch-keep-playing-after-jason-or-lucia-dies-switch/)
 
 More early-game help: [first hours guide](/news/gta-6-first-hours-tips-settings/) · [all guides](/guides/)
