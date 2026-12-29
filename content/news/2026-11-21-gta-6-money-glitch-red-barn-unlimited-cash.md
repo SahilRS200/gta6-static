@@ -1,8 +1,8 @@
 ---
 title: GTA 6 Money Glitch After Patch 1.003.001: Ladder Stash Bag Trick, $450,000 in 2 Minutes
-description: GTA 6 money glitch after update 1.003.001: drop a stash bag by a ladder, pick it up and climb, and it roughly doubles, up to about $300,000. Plus the swamp brick loop.
+description: GTA 6 money glitch after update 1.003.001: do the ladder stash bag trick on Yasmani's roof and sell on the spot, reportedly about $200,000 every 20 seconds. Plus two more loops.
 date: 2026-11-21T16:38:00+05:30
-updated: 2026-12-29T14:37:00+05:30
+updated: 2026-12-29T22:36:00+05:30
 tags: [money, glitch, tips, guide, progress, patch, ladder]
 type: guide
 sources:
@@ -24,9 +24,12 @@ sources:
   - Game Rant — GTA 6 players have found yet another infinite money glitch | https://gamerant.com/gta-6-infinite-money-glitch/
   - Notebookcheck — GTA 6: Rockstar patches money glitch, players immediately find two new ones (16 Dec) | https://www.notebookcheck.net/GTA-6-Rockstar-patches-money-glitch-players-immediately-find-two-new-ones.1480578.0.html
   - Power Up Gaming — GTA 6 players discover repeatable loot glitches (16 Dec) | https://powerupgaming.co.uk/2026/12/16/gta-6-players-discover-repeatable-loot-glitches/
+  - ScreenRant — GTA 6 money glitch at Yasmani's shop, $10 million in 5 minutes claim (29 Dec) | https://screenrant.com/gta-6-money-glitch-yasmani-10-million-5-minutes/
   - VGTimes — Infinite money glitch found in GTA 6, and all it takes is two hot dogs (29 Dec) | https://vgtimes.com/gaming-news/178936-infinite-money-glitch-found-in-gta-6-and-all-it-takes-is-two-hot-dogs.html
   - Kotaku — There's an infinite money glitch in GTA 6, but many players are refusing to use it | https://kotaku.com/gta-6-infinite-money-glitch-how-to-rockstar-games-ps5-2000758907
 ---
+**Update, 29 December (night): do the ladder trick on Yasmani's roof.** ScreenRant reports a faster version of the ladder trick below, shown by creator OLL on X on 27 December. Carry a stash bag up the ladder onto the roof of **Yasmani's Tropik Haze shop in Little Cuba**, do the ladder pickup, then **sell straight to Yasmani downstairs** and go again, with no drive across the map. OLL claims **$10 million in five minutes**; other reports ScreenRant cites put it nearer **$200,000 every 20 seconds**, about $3 million in five minutes ([ScreenRant](https://screenrant.com/gta-6-money-glitch-yasmani-10-million-5-minutes/)). You need **Chapter 3** to deal with Yasmani, your bank still holds only $2 million, and ScreenRant expects a patch soon, so make a manual save first.
+
 **Update, 29 December: the "two hot dogs" bag trick.** VGTimes reports a newer stash bag duplication at **Emerald Springs in Kelly County**, shown by YouTuber Bubs, whose bag went from **$1,200 to $120,000**. A Reddit player says it also worked on **Xbox Series S**, taking a bag from $8,400 to $227,800 in about two and a half minutes ([VGTimes](https://vgtimes.com/gaming-news/178936-infinite-money-glitch-found-in-gta-6-and-all-it-takes-is-two-hot-dogs.html)).
 
 1. **Buy two hot dogs** at the Chihuahua Hotdogs stand, left of the main entrance by the water (about $8). VGTimes says the trick is unreliable without them.

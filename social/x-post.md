@@ -1,13 +1,13 @@
 ---
-slot: 2026-12-29T18:36:00+05:30
-source: /news/gta-6-death-glitch-keep-playing-after-jason-or-lucia-dies-switch/
+slot: 2026-12-29T22:36:00+05:30
+source: /news/gta-6-money-glitch-red-barn-unlimited-cash/
 ---
-Died mid-mission in GTA 6? Your partner might save you 💀
+$10M in 5 minutes? That's the claim for GTA 6's newest money glitch 💰
 
-Players say switching leads at the exact moment of a fatal hit skips the mission fail. The survivor carries on.
+Ladder bag trick on Yasmani's roof in Little Cuba, then sell downstairs. Reports: about $200,000 every 20 seconds.
 
-Timing is brutal. Save first.
+Needs Chapter 3. Save first.
 
-How it works: gta6info (link in bio)
+Steps: gta6info (link in bio)
 
-#GTA6 #IndianGaming
+#GTA6 #ViceCity
