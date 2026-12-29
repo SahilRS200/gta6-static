@@ -24,6 +24,6 @@ Game Rant doesn't give amounts for the cash, so treat it as a bonus, not a money
 
 - **Before a chapter ends, do a lap.** Some places change or lock once the story moves on. Our checklists for [Chapter 2](/news/gta-6-chapter-2-checklist-before-checking-out-motel/), [Chapter 3](/news/gta-6-chapter-3-checklist-before-cartel-heist-chapter-4/) and [Chapter 4](/news/gta-6-chapter-4-checklist-before-sunset-chapter-5/) list what else to finish first.
 - **Make a manual save first** so a bad visit doesn't cost you progress: [how to save →](/news/gta-6-how-to-save-manual-save-crash-lost-progress/)
-- **Want more money?** [Fast money in the early game →](/news/gta-6-how-to-make-money-fast-early-game/) · More hidden things: [secrets players missed →](/news/gta-6-secrets-players-missed-tiger-van-hat-alligators-fortune-teller/)
+- **Want more money?** [Fast money in the early game →](/news/gta-6-how-to-make-money-fast-early-game/) · More hidden things: [secrets players missed →](/news/gta-6-secrets-players-missed-tiger-van-hat-alligators-fortune-teller/) · Another rare Vitello: [the Capri painted house →](/news/gta-6-capri-painted-house-splattered-vitello-free-half-respirator-mask/)
 
 Playing from India? [GTA 6 India hub →](/gta-6-india/)

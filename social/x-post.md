@@ -1,13 +1,15 @@
 ---
-slot: 2026-12-28T22:36:00+05:30
-source: /news/gta-6-cribcrash-airbnb-style-homes-furnished-cut-rental-theory/
+slot: 2026-12-29T08:36:00+05:30
+source: /news/gta-6-capri-painted-house-splattered-vitello-free-half-respirator-mask/
 ---
-GTA 6 has its own Airbnb. So why can't you book a single place? 🏠
+Driven past the painted house in Capri? Go back 👀
 
-Reddit players found furnished Cribcrash homes across Leonida. You can't rent one.
+A rare paint-splattered Pegassi Vitello sits in the driveway.
 
-Fans think renting was cut. Rockstar hasn't said a word.
+Also:
+🎭 Free Half Respirator mask on a workbench out back
+🕵️ Handy for hiding your face on a robbery
 
-What they found: gta6info (link in bio)
+How to find it: gta6info (link in bio)
 
-#GTA6 #GTAVI #IndianGaming
+#GTA6 #ViceCity
