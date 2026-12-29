@@ -1,6 +1,6 @@
 ---
 title: GTA 6 Death Glitch Lets You Keep Playing After Jason or Lucia Dies, Players Report
-description: GTA 6 players report a glitch where switching to the other lead at the exact moment of a fatal hit skips the mission fail, so you carry on as the survivor. The timing is hard and Rockstar hasn't fixed it.
+description: GTA 6 players report a glitch: switching to the other lead at the exact moment of a fatal hit skips the mission fail, so you carry on as the survivor. Rockstar hasn't fixed it.
 date: 2026-12-29T16:36:00+05:30
 tags: [glitch, bugs, jason, lucia, viral]
 type: news
