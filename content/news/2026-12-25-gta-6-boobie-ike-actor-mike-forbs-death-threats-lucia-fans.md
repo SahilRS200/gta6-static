@@ -24,4 +24,6 @@ The outlets carried no comment from Rockstar. The interview went out in the week
 
 Lucia has become GTA 6's breakout character, and her actress, Manni L. Perez, now stars in [a Travis Scott music video](/news/gta-6-travis-scott-music-video-lucia-actress-manni-perez-december-23/). That popularity has a downside when players blur the line between a performer and a script. Dislike Boobie in the game all you want; the actor is doing his job.
 
+**Update:** a separate performer, mocap actor George Anthony Richardson, [is now suing Rockstar over Boobie Ike's likeness](/news/gta-6-boobie-ike-lawsuit-actor-george-anthony-richardson-sues-rockstar/).
+
 Related: [who plays Jason and Lucia →](/news/gta-6-jason-lucia-actors-manni-perez-dylan-rourke-sign-uta/) · [India hub](/gta-6-india/)

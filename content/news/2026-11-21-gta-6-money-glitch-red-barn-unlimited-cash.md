@@ -2,7 +2,7 @@
 title: GTA 6 Money Glitch After Patch 1.003.001: Ladder Stash Bag Trick, $450,000 in 2 Minutes
 description: GTA 6 money glitch after update 1.003.001: drop a stash bag by a ladder, pick it up and climb, and it roughly doubles, up to about $300,000. Plus the swamp brick loop.
 date: 2026-11-21T16:38:00+05:30
-updated: 2026-12-21T16:36:00+05:30
+updated: 2026-12-29T14:37:00+05:30
 tags: [money, glitch, tips, guide, progress, patch, ladder]
 type: guide
 sources:
@@ -24,8 +24,18 @@ sources:
   - Game Rant — GTA 6 players have found yet another infinite money glitch | https://gamerant.com/gta-6-infinite-money-glitch/
   - Notebookcheck — GTA 6: Rockstar patches money glitch, players immediately find two new ones (16 Dec) | https://www.notebookcheck.net/GTA-6-Rockstar-patches-money-glitch-players-immediately-find-two-new-ones.1480578.0.html
   - Power Up Gaming — GTA 6 players discover repeatable loot glitches (16 Dec) | https://powerupgaming.co.uk/2026/12/16/gta-6-players-discover-repeatable-loot-glitches/
+  - VGTimes — Infinite money glitch found in GTA 6, and all it takes is two hot dogs (29 Dec) | https://vgtimes.com/gaming-news/178936-infinite-money-glitch-found-in-gta-6-and-all-it-takes-is-two-hot-dogs.html
   - Kotaku — There's an infinite money glitch in GTA 6, but many players are refusing to use it | https://kotaku.com/gta-6-infinite-money-glitch-how-to-rockstar-games-ps5-2000758907
 ---
+**Update, 29 December: the "two hot dogs" bag trick.** VGTimes reports a newer stash bag duplication at **Emerald Springs in Kelly County**, shown by YouTuber Bubs, whose bag went from **$1,200 to $120,000**. A Reddit player says it also worked on **Xbox Series S**, taking a bag from $8,400 to $227,800 in about two and a half minutes ([VGTimes](https://vgtimes.com/gaming-news/178936-infinite-money-glitch-found-in-gta-6-and-all-it-takes-is-two-hot-dogs.html)).
+
+1. **Buy two hot dogs** at the Chihuahua Hotdogs stand, left of the main entrance by the water (about $8). VGTimes says the trick is unreliable without them.
+2. **Walk past the cable car booth, up the wooden ramp,** into the fenced triangular area.
+3. **Stand with your back to the railing and drop the bag** so it lands behind you.
+4. **Without moving your feet, turn the camera and pick it up.** If the bag snaps onto your back without the crouch animation, its value multiplies.
+
+**The catch:** push the value too high and the bag can be wiped to nothing, so cash out often and make a manual save first. Rockstar hasn't commented.
+
 **Update, 18 December: the ladder trick, the easiest one yet.** VICE tested a new stash bag duplication that works **after the December patch** and needs only one character: it made **over $450,000 in two minutes** ([VICE](https://vice.com/en/article/gta-6-new-money-glitch-ladder), 18 December). Khel Now reports the same trick works with either Jason or Lucia ([Khel Now](https://khelnow.com/gaming/gta-6-ladder-bag-duplication-money-glitch-202612)).
 
 1. **Fill a stash bag.** VICE robbed the **Southside Trap House** illegal operation in Vice-Dale County; any bag of drugs, marked bills or jewellery works.
