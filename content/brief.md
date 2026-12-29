@@ -1,7 +1,7 @@
 ---
-updated: 2026-12-29T08:36:00+05:30
+updated: 2026-12-29T10:37:00+05:30
 headline: GTA 6 hides a rare paint-splattered Vitello supercar and a free mask at one painted house in Capri
-search: [vitello, cribcrash, toilets, price]
+search: [vitello, vignette, toilets, price]
 ---
 ## ✅ Try this today
 
@@ -10,8 +10,9 @@ search: [vitello, cribcrash, toilets, price]
 
 ## 🌍 Around the world
 
-- **GTA 6's empty Cribcrash rentals.** Players found furnished homes from the game's Airbnb parody that you can't book. Fans think renting was cut; Rockstar hasn't said. [What they found →](/news/gta-6-cribcrash-airbnb-style-homes-furnished-cut-rental-theory/)
+- **A GTA 6 yellow-filter switch, claimed but unconfirmed.** A dataminer says a developer-only menu can turn off the warm tint; you can't, and Rockstar hasn't commented. The hidden vignette option still isn't live. [What's real →](/news/gta-6-reduce-vignetting-hidden-setting-files-not-enabled/)
 - **No GTA 6 patch for 21 days.** The last update was 8 December, and Rockstar hasn't dated the next one. [What's still broken →](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/)
+- **GTA 6's empty Cribcrash rentals.** Furnished homes from the game's Airbnb parody that you can't book. [What they found →](/news/gta-6-cribcrash-airbnb-style-homes-furnished-cut-rental-theory/)
 
 ## 🔥 Hot in India
 
