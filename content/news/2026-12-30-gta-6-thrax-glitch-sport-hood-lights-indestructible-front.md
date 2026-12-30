@@ -2,6 +2,7 @@
 title: GTA 6 Thrax Glitch — $1,050 Sport Hood Lights Make the Truffade Thrax Nearly Crash-Proof Head-On
 description: A GTA 6 glitch: fit Sport Hood Lights ($1,050) to the Truffade Thrax at Wasteland Off-Road in Port Gellhorn and head-on crashes barely dent it. Sides, bullets and explosives still hurt.
 date: 2026-12-30T00:36:00+05:30
+updated: 2026-12-31T00:07:00+05:30
 tags: [glitch, cars, vehicles, tips]
 type: guide
 sources:
@@ -22,3 +23,5 @@ One cheap mod turns one of GTA 6's fastest supercars into a battering ram. Fit *
 - **Not protected:** side-swipes, gunfire and explosives still hurt the car. So it's handy for barging through traffic during a police chase, not a bulletproof car. For real armour, see the [bulletproof cars guide](/news/gta-6-bulletproof-cars-devils-rope-gauntlet-location/).
 
 VGTimes doesn't say whether it works on both PS5 and Xbox Series X/S, and Rockstar hasn't commented. It could stop working after a future update. More car upgrades: [GTA 6 mod shops guide →](/news/gta-6-mod-shops-car-customization-best-upgrades/)
+
+Another new glitch: [GTA 6 super strength glitch, shove cars from the Switch menu →](/news/gta-6-super-strength-glitch-shove-cars-switch-menu/)
