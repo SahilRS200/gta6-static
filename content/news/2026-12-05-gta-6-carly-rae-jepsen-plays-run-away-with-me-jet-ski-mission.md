@@ -1,8 +1,9 @@
 ---
-title: GTA 6 Has a New Fan — Carly Rae Jepsen Plays Her Own 'Run Away With Me' Mission, Now No. 12 in the UK
-description: Carly Rae Jepsen played the GTA 6 jet ski mission set to her 2015 song "Run Away With Me" and called it "so so wild". The game pushed the song to a new UK chart peak of No. 12.
+title: GTA 6 Song Takes Carly Rae Jepsen to Times Square — 'Run Away With Me' Live on New Year's Eve
+description: The GTA 6 jet ski song "Run Away With Me" hit the Billboard Hot 100 at No. 89 and No. 12 in the UK; Carly Rae Jepsen sings it live in Times Square on New Year's Eve, from 6:30 AM IST 1 Jan.
 date: 2026-12-05T08:38:00+05:30
-tags: [music, soundtrack, radio, viral]
+updated: 2026-12-31T04:36:00+05:30
+tags: [music, soundtrack, radio, viral, new-year]
 type: news
 sources:
   - Kotaku — Watch Carly Rae Jepsen play through her GTA 6 needle drop | https://kotaku.com/grand-theft-auto-6-gta-6-carly-rae-jepsen-run-away-with-me-video-playthrough-2001004238
@@ -10,7 +11,14 @@ sources:
   - VGTimes — Carly Rae Jepsen plays through her own song's GTA 6 scene | https://vgtimes.com/gaming-news/176828-carly-rae-jepsen-plays-her-grand-theft-auto-vi-song-sequence.html
   - Rolling Stone — Carly Rae Jepsen's 'Run Away With Me' streams jump after GTA VI | https://www.rollingstone.com/music/music-news/carly-rae-jepsens-run-away-with-me-gta-vi-streaming-bump-1235663046/
   - Complex — Carly Rae Jepsen's 'Run Away With Me' streams after GTA VI | https://www.complex.com/music/a/markelibert/carly-rae-jepsen-run-away-me-gta-vi-streams
+  - Secret NYC — Carly Rae Jepsen to perform Run Away With Me in Times Square | https://secretnyc.co/carly-rae-jepsen-run-away-with-me-times-square/
 ---
+## Update, 31 December: she sings it live in Times Square on New Year's Eve
+
+- **On ABC's New Year's Rockin' Eve.** Jepsen performs "Run Away With Me" live from Times Square on *Dick Clark's New Year's Rockin' Eve with Ryan Seacrest 2027*, on 31 December. The show starts at 8 PM ET, which is **6:30 AM IST on 1 January**; her slot time hasn't been announced, and Lainey Wilson closes the night just before the ball drops (10:30 AM IST) ([Secret NYC](https://secretnyc.co/carly-rae-jepsen-run-away-with-me-times-square/)).
+- **The game put it on the Hot 100.** The 2015 single debuted on the Billboard Hot 100 at No. 89 after its GTA 6 streaming surge, and Secret NYC credits the game for the New Year's Eve booking too.
+- **Not on the album.** The song is an in-game needle drop only; it isn't on *Grand Theft Auto VI: The Album*.
+
 The pop star whose song soundtracks one of GTA 6's best early moments has finally played it herself. **Carly Rae Jepsen** posted a video on 4 December of her playing the jet ski sequence set to her 2015 single **"Run Away With Me"**, calling the experience "so so wild" and the game "in fact AMAZING" ([TMZ](https://www.tmz.com/2026/12/04/carly-rae-jepsen-plays-grand-theft-auto-vi/)).
 
 ## What's in the clip
