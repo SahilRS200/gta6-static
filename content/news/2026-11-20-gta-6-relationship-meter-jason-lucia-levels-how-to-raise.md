@@ -2,7 +2,7 @@
 title: GTA 6 Relationship Meter Explained — Jason and Lucia's 4 Levels, How to Raise It and What Neglect Costs
 description: GTA 6 rates Jason and Lucia's relationship in 4 levels. Missions, texts, tattoos and a loan-store glitch raise it, neglect lowers it, and after the story it locks so it can't drop.
 date: 2026-11-20T10:38:00+05:30
-updated: 2026-12-16T20:36:00+05:30
+updated: 2026-12-30T08:36:00+05:30
 tags: [relationship, tips, beginner, guide]
 type: guide
 sources:
@@ -10,6 +10,7 @@ sources:
   - VGC — GTA 6 Jason and Lucia relationship levels explained | https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/
   - GTA Boom — How the GTA 6 romance works, from Rockstar's Edge interview | https://www.gtaboom.com/edge-interview-breaks-down-how-the-gta-6-romance-works-f036
   - Screen Rant — GTA 6 trick maxes out Jason and Lucia's relationship in minutes | https://screenrant.com/gta-6-max-jason-lucia-relationship-easy/
+  - VGTimes — GTA 6 patch allegedly makes the relationship harder to maintain (dataminer claim) | https://vgtimes.com/gaming-news/179032-gta-6-patch-allegedly-makes-jason-and-lucias-relationship-harder-to-maintain.html
   - Newsweek — GTA 6 players react to the relationship focus | https://www.newsweek.com/gta-6-players-complain-as-prostitution-dropped-from-series-12739759
 ---
 GTA 6 doesn't just track your wanted level and your cash: it also tracks how well **Jason and Lucia** are getting on. Here's how the relationship meter works, spoiler-free, and the easy habits that keep it high.
@@ -48,6 +49,14 @@ Quick extras from our [19 hidden features](/news/gta-6-tips-hidden-features-spoi
 - **A strong relationship keeps things open:** VGC says it keeps some dialogue and mission options available and that it matters later in the story. At the bottom level the two grow distant.
 - **Switching characters isn't neglect on its own,** but long stretches apart are. Here's [how to switch between Jason and Lucia](/news/gta-6-how-to-switch-between-jason-and-lucia/).
 - **It's never too late.** They can't fully break up, and a few small gestures bring the meter back up quickly. VGC also notes one scripted drop during the story that is easy to recover from.
+
+## Meter dropping faster? A dataminer says a patch sped it up (unconfirmed)
+
+A dataminer called Tex2 claims a recent update **halved the grace period before the meter starts to fall, from six in-game hours to three** (about 15 real minutes), and trimmed the points that shared activities give, VGTimes reported on 29 December. Rockstar hasn't confirmed any of it, and no version number or exact point values were given ([VGTimes](https://vgtimes.com/gaming-news/179032-gta-6-patch-allegedly-makes-jason-and-lucias-relationship-harder-to-maintain.html)). The same claim says:
+
+- **The timer pauses at a safe house,** so parking the pair at home stops the countdown.
+- **A "Check in" resets the timer completely,** so a quick text (hold right on the D-pad) every 15 minutes or so is the cheapest fix.
+- **Sleeping and story missions can each cost about five points,** so top the meter up before a long mission.
 
 ## After the story: the meter locks
 
