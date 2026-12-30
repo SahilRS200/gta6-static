@@ -1,15 +1,13 @@
 ---
-slot: 2026-12-30T18:37:00+05:30
-source: /news/gta-6-french-retirement-home-residents-82-86-play-jason/
+slot: 2026-12-30T22:36:00+05:30
+source: /news/gta-6-real-engineers-review-leonida-traffic-engineer-florida-roads/
 ---
-She's 82, learned GTA 6 in launch week, and now owns an Xbox 🎁
+A Florida traffic engineer with 50 years on the roads says GTA 6 nailed them 🚦
 
-Jacqueline's retirement home near Paris got hooked. Microsoft's Christmas gift:
+His biggest catch: Port Gellhorn's bridge copies Tampa's Sunshine Skyway, 300 miles away.
 
-🎮 An Xbox with GTA 6 preinstalled
-🕹️ 3 extra controllers
-🎧 A headset
+Also: it'd take ~115 home gyms to make Jason's deck unsafe 🏗️
 
-Her story: gta6info (link in bio)
+More: gta6info (link in bio)
 
-#GTA6 #Xbox
+#GTA6 #ViceCity
