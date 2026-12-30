@@ -2,7 +2,7 @@
 title: GTA 6 Relationship Meter Explained — Jason and Lucia's 4 Levels, How to Raise It and What Neglect Costs
 description: GTA 6 rates Jason and Lucia's relationship in 4 levels. Missions, texts, tattoos and a loan-store glitch raise it, neglect lowers it, and after the story it locks so it can't drop.
 date: 2026-11-20T10:38:00+05:30
-updated: 2026-12-30T08:36:00+05:30
+updated: 2026-12-31T00:36:00+05:30
 tags: [relationship, tips, beginner, guide]
 type: guide
 sources:
@@ -11,6 +11,7 @@ sources:
   - GTA Boom — How the GTA 6 romance works, from Rockstar's Edge interview | https://www.gtaboom.com/edge-interview-breaks-down-how-the-gta-6-romance-works-f036
   - Screen Rant — GTA 6 trick maxes out Jason and Lucia's relationship in minutes | https://screenrant.com/gta-6-max-jason-lucia-relationship-easy/
   - VGTimes — GTA 6 patch allegedly makes the relationship harder to maintain (dataminer claim) | https://vgtimes.com/gaming-news/179032-gta-6-patch-allegedly-makes-jason-and-lucias-relationship-harder-to-maintain.html
+  - GAMINGbible — GTA 6 quietly adjusts relationship system, players call it disappointing | https://www.gamingbible.com/news/gta-6-adjusts-relationship-system-players-brand-update-disappointing-787392-20261230
   - Newsweek — GTA 6 players react to the relationship focus | https://www.newsweek.com/gta-6-players-complain-as-prostitution-dropped-from-series-12739759
 ---
 GTA 6 doesn't just track your wanted level and your cash: it also tracks how well **Jason and Lucia** are getting on. Here's how the relationship meter works, spoiler-free, and the easy habits that keep it high.
@@ -57,6 +58,8 @@ A dataminer called Tex2 claims a recent update **halved the grace period before 
 - **The timer pauses at a safe house,** so parking the pair at home stops the countdown.
 - **A "Check in" resets the timer completely,** so a quick text (hold right on the D-pad) every 15 minutes or so is the cheapest fix.
 - **Sleeping and story missions can each cost about five points,** so top the meter up before a long mission.
+
+GAMINGbible followed up on 30 December: it ties the change to the **8 December patch (1.003.001)**, whose notes never mentioned it, and quotes Reddit players calling it "disappointing" and "wild work". The awkward part, per the dataminer: the Check in option only shows up about 15 minutes after the pair split, roughly when the shorter timer runs out, so you can lose points before you're able to text. Rockstar still hasn't commented ([GAMINGbible](https://www.gamingbible.com/news/gta-6-adjusts-relationship-system-players-brand-update-disappointing-787392-20261230)).
 
 ## After the story: the meter locks
 
