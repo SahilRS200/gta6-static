@@ -23,6 +23,7 @@ Rockstar hasn't commented, and the glitch still seems to work on the current ver
 
 ## Related
 
+- [Super strength glitch: the switch menu trick that shoves flipped cars →](/news/gta-6-super-strength-glitch-shove-cars-switch-menu/)
 - [How to switch between Jason and Lucia →](/news/gta-6-how-to-switch-between-jason-and-lucia/)
 - [Stuck as Lucia after Missing Persons? Patched in 01.003.000 →](/news/gta-6-missing-persons-softlock-stuck-as-lucia-cant-switch-jason/)
 - [GTA 6 bugs the patches haven't fixed yet →](/news/gta-6-bugs-glitches-launch-falling-through-map/)

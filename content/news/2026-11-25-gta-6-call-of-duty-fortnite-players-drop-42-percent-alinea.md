@@ -32,3 +32,5 @@ All figures from Alinea via [Notebookcheck](https://www.notebookcheck.net/Call-o
 In October, Activision's marketing chief had argued GTA 6 might even bring lapsed players back to Call of Duty; these early numbers point the other way ([Notebookcheck](https://www.notebookcheck.net/Call-of-Duty-loses-42-players-thanks-to-GTA-6.1458798.0.html)).
 
 The same firm estimates GTA 6 sold about 44.9 million copies in its first four days: [the sales estimate](/news/gta-6-45-million-copies-sold-4-days-alinea-estimate/). Sony's own count is [39 million PS5 players](/news/gta-6-39-million-ps5-players-biggest-playstation-launch/). Playing from India? Start at the [India hub](/gta-6-india/).
+
+Related: a month later, Alinea estimates [GTA 6 still averaged 22.8 million daily players in Christmas week](/news/gta-6-22-8-million-daily-players-christmas-week-alinea/).
