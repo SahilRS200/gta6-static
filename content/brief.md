@@ -1,18 +1,18 @@
 ---
-updated: 2026-12-30T12:36:00+05:30
-headline: GTA 6 sold nearly 1 million copies on Boxing Day alone, analysts estimate — 2.5 million in Christmas week
-search: [sales, new year, super strength, price]
+updated: 2026-12-30T18:37:00+05:30
+headline: Microsoft sent the 82-year-old GTA 6 grandma her own Xbox for Christmas, with the game preinstalled
+search: [retirement home, sales, super strength, price]
 ---
 ## 🌍 Around the world
 
-- **GTA 6's Christmas week: 2.5 million more copies sold.** Alinea Analytics estimates $203.9M in sales from 22 to 28 December, almost 1 million copies on Boxing Day, and 22.8 million players a day. [The numbers →](/news/gta-6-22-8-million-daily-players-christmas-week-alinea/)
-- **No GTA 6 New Year's event.** Rockstar hasn't announced fireworks, gifts or an update for Leonida; the snow event is GTA Online only, until 6 January. [What's real →](/news/gta-6-snow-hidden-weather-game-files-modders-not-official/)
-- **No GTA 6 patch notes for 22 days.** The last update came on 8 December. [What's still broken →](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/)
+- **An Xbox for GTA 6's oldest star.** Jacqueline, 82, who learned the game at her retirement home near Paris, found an Xbox with GTA 6, three extra controllers and a headset under the tree, a gift from Microsoft. [Her story →](/news/gta-6-french-retirement-home-residents-82-86-play-jason/)
+- **2.5 million more copies in Christmas week.** Alinea Analytics estimates almost 1 million sold on Boxing Day alone and 22.8 million players a day. [The numbers →](/news/gta-6-22-8-million-daily-players-christmas-week-alinea/)
+- **Still no patch, no New Year's event.** The last update came on 8 December; Rockstar has announced nothing for New Year in Leonida. [What's still broken →](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/)
 
 ## ✅ Try this today
 
 - **The super strength glitch.** Hold Shove on an empty flipped car, then open the switch menu as you let go, and it slides across the car park. [How to do it →](/news/gta-6-super-strength-glitch-shove-cars-switch-menu/)
-- **The relationship meter may drain faster (unconfirmed).** A quick "Check in" text resets it. [Keep them close →](/news/gta-6-relationship-meter-jason-lucia-levels-how-to-raise/)
+- **Getting a parent into GTA 6?** Start them on boats, driving and side jobs, as the French residents did. [First-hours tips →](/news/gta-6-first-hours-tips-settings/)
 
 ## 🔥 Hot in India
 

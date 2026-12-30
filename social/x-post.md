@@ -1,15 +1,15 @@
 ---
-slot: 2026-12-30T12:36:00+05:30
-source: /news/gta-6-22-8-million-daily-players-christmas-week-alinea/
+slot: 2026-12-30T18:37:00+05:30
+source: /news/gta-6-french-retirement-home-residents-82-86-play-jason/
 ---
-Almost 1 million copies of GTA 6 sold on Boxing Day alone 🤯
+She's 82, learned GTA 6 in launch week, and now owns an Xbox 🎁
 
-That's the analysts' estimate (Alinea). Christmas week, 22-28 Dec:
+Jacqueline's retirement home near Paris got hooked. Microsoft's Christmas gift:
 
-🎮 2.5 million copies sold
-👥 22.8 million players a day
-🕹️ 17.4M of them on PS5
+🎮 An Xbox with GTA 6 preinstalled
+🕹️ 3 extra controllers
+🎧 A headset
 
-More: gta6info (link in bio)
+Her story: gta6info (link in bio)
 
-#GTA6 #PS5
+#GTA6 #Xbox
