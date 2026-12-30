@@ -1,14 +1,15 @@
 ---
-slot: 2026-12-30T08:37:00+05:30
-source: /news/gta-6-relationship-meter-jason-lucia-levels-how-to-raise/
+slot: 2026-12-30T12:36:00+05:30
+source: /news/gta-6-22-8-million-daily-players-christmas-week-alinea/
 ---
-Jason and Lucia drifting apart faster? 💔
+Almost 1 million copies of GTA 6 sold on Boxing Day alone 🤯
 
-A dataminer claims a patch halved the time before their bond fades (Rockstar hasn't confirmed).
+That's the analysts' estimate (Alinea). Christmas week, 22-28 Dec:
 
-📱 A "Check in" text resets the timer
-🏠 The safe house pauses it
+🎮 2.5 million copies sold
+👥 22.8 million players a day
+🕹️ 17.4M of them on PS5
 
 More: gta6info (link in bio)
 
-#GTA6 #GTAVI
+#GTA6 #PS5

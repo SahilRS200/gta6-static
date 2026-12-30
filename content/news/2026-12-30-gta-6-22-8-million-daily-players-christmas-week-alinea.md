@@ -2,10 +2,12 @@
 title: GTA 6 Averaged 22.8 Million Daily Players in Christmas Week, Analysts Estimate — 17.4M on PS5
 description: Alinea Analytics estimates GTA 6 averaged 22.8 million daily active players from 22 to 28 December, 17.4M on PS5 and 5.4M on Xbox, ahead of Fortnite and Roblox. An estimate, not Rockstar's figure.
 date: 2026-12-30T10:36:00+05:30
+updated: 2026-12-30T12:36:00+05:30
 tags: [sales, records, ps5, xbox]
 type: news
 sources:
   - Beebom — GTA 6 recorded over 20 million daily active players during Christmas week | https://beebom.com/gta-6-recorded-over-20-million-daily-active-players-during-christmas-week/
+  - Tech4Gamers — GTA 6 made 3.6x more revenue in holiday week than the rest of the top 5 | https://tech4gamers.com/gta-6-holiday-season
   - Beebom — GTA 6 45 million copies sold in 4 days | https://beebom.com/gta-6-45-million-copies-sold-in-4-days-since-launch/
 ---
 Six weeks after launch, Leonida is still packed. **GTA 6 averaged about 22.8 million daily active players over Christmas week (22 to 28 December)**, according to market research firm Alinea Analytics, as [reported by Beebom](https://beebom.com/gta-6-recorded-over-20-million-daily-active-players-during-christmas-week/) on 30 December. This is a third-party estimate, not a figure from Rockstar, Sony or Microsoft.
@@ -15,6 +17,13 @@ Six weeks after launch, Leonida is still packed. **GTA 6 averaged about 22.8 mil
 - **PS5: about 17.4 million** daily players.
 - **Xbox Series X/S: about 5.4 million.**
 - **Ahead of Fortnite and Roblox,** the next most-played console games that week, both of which are free to play while GTA 6 costs ₹5,999 in India ([price guide →](/gta-6-price-in-india/)).
+
+## Update, 30 December: about 2.5 million more copies sold that week
+
+- **About 2.5 million copies and $203.9 million** in PlayStation and Xbox sales from 22 to 28 December, up 67% on the week before, per Alinea Analytics figures shared by its analyst Rhys Elliott and [reported by Tech4Gamers](https://tech4gamers.com/gta-6-holiday-season).
+- **Boxing Day was the big day:** almost 1 million copies and $61.7 million on 26 December, roughly three times Christmas Day's takings ([Tech4Gamers](https://tech4gamers.com/gta-6-holiday-season)).
+- **3.6 times the rest of the top 5 combined:** EA Sports FC 27, Madden NFL 27, NBA 2K27 and College Football 27 made about $56.5 million between them that week ([Tech4Gamers](https://tech4gamers.com/gta-6-holiday-season)).
+- **Running total, also an estimate:** about 65.4 million copies and $5.7 billion worldwide so far ([Tech4Gamers](https://tech4gamers.com/gta-6-holiday-season)).
 
 ## How it compares with launch
 
