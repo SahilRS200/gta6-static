@@ -42,6 +42,7 @@ See when each tool unlocks in our [equipment list](/news/gta-6-equipment-list-al
 - Some banks let you **disarm security** and **destroy the camera footage**. That doesn't help if a staff member has already hit the alarm.
 - **Forcing a keypad-locked door** in a higher-security bank sets off the alarm.
 - **Vaults can't be opened with your normal kit.** You have to use the **security van** method from Yasmani's mission to reach an open vault.
+- **Glitch, December:** at Fleeca Ocean Beach, players are shooting the vault door open instead. [How the vault door glitch works →](/news/gta-6-bank-vault-door-glitch-shoot-open-fleeca-ocean-beach/)
 - **Robbing a big vault always brings a four-star wanted level.** Plan the getaway before you go in.
 
 Smaller job, same Dye Pack Jammer: [how to rob ATMs with a winch →](/news/gta-6-how-to-rob-atms-winch-dye-pack-jammer/)

@@ -1,13 +1,13 @@
 ---
-slot: 2026-12-31T08:37:00+05:30
-source: /news/gta-6-reduce-vignetting-hidden-setting-files-not-enabled/
+slot: 2026-12-31T12:37:00+05:30
+source: /news/gta-6-bank-vault-door-glitch-shoot-open-fleeca-ocean-beach/
 ---
-Hate GTA 6's dark screen edges? A fix is hiding in the game 👀
+No security van needed: this GTA 6 vault door opens if you shoot it 🔫
 
-Leaked clip of the hidden "Reduce Vignetting" setting: edges gone on foot, softer at speed.
+Fleeca Ocean Beach: short bursts by the handle, door creeps open, $80K-$100K+ inside.
 
-Rockstar can turn it on without a patch. For now: Player Status Effects → 0 🎮
+Get the Dye Pack Jammer first. Alarm still trips: have a getaway car 🚗
 
-More: gta6info (link in bio)
+Steps: gta6info (link in bio)
 
-#GTA6 #PS5
+#GTA6 #ViceCity
