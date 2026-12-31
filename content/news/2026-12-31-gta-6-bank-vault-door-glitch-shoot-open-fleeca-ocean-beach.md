@@ -1,6 +1,6 @@
 ---
 title: GTA 6 Bank Vault Door Glitch — Shoot the Fleeca Ocean Beach Door Open for Up to $100,000
-description: GTA 6 glitch: fire short bursts into the gap by the Fleeca Ocean Beach vault door handle and it creeps open. Reddit testers took $80,000 to $100,000+. Alarm still goes off; get the Dye Pack Jammer first.
+description: GTA 6 glitch: fire short bursts into the gap by the Fleeca Ocean Beach vault door handle and it creeps open. Reddit testers took $80,000 to $100,000+. The alarm still trips.
 date: 2026-12-31T12:36:00+05:30
 tags: [money, glitch, robbery, police]
 type: guide
