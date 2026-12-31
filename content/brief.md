@@ -1,6 +1,6 @@
 ---
-updated: 2026-12-31T22:37:00+05:30
-headline: No New Year's event in GTA 6, but 2 hidden tricks set off fireworks over Leonida tonight
+updated: 2027-01-01T00:36:00+05:30
+headline: Happy 2027! GTA 6 has no New Year's event, but 2 hidden tricks still light up Leonida's sky
 search: [fireworks, Kordell, Carly Rae Jepsen, patch]
 ---
 ## 🔥 Hot in India
@@ -15,6 +15,6 @@ search: [fireworks, Kordell, Carly Rae Jepsen, patch]
 
 ## 🌍 Around the world
 
-- **Still no patch, 23 days on.** Game Rant guesses Monday 4 January from past patch days; Rockstar has given no date. [What to know →](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/)
+- **Still no patch, 24 days on.** Game Rant guesses Monday 4 January from past patch days; Rockstar has given no date. [What to know →](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/)
 - **A real Portland TriMet sign on GTA 6's buses,** with the agency's actual lost-and-found number. [The story →](/news/gta-6-trimet-sign-whiffler-bus-real-portland-transit-phone-number/)
 - **Still ₹5,999, no New Year cut** on the PS Store India. [Sale or not →](/news/gta-6-black-friday-sale-india-no-discount-ps-store/)
