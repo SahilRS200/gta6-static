@@ -27,4 +27,5 @@ Scam calls are a real problem in India too: if someone phones you offering free 
 
 - [The self-aware NPC in a Belville garage who thinks Leonida is a simulation →](/news/gta-6-self-aware-npc-belville-garage-simulation-conspiracy-board/)
 - [The CONSUME neon signs at Panos Plaza →](/news/gta-6-consume-neon-signs-they-live-easter-egg-panos-plaza/)
+- [The real Portland TriMet sign, phone number and all, on GTA 6's buses →](/news/gta-6-trimet-sign-whiffler-bus-real-portland-transit-phone-number/)
 - [Playing GTA 6 in India →](/gta-6-india/)
