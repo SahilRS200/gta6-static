@@ -29,4 +29,6 @@ One lever in GTA 6 empties a whole lake. At **Dawson Dam**, on the north end of 
 - **No time to wait?** You can swim down to the sunken station wagon off the southwest shore while the lake is full and grab the pistol there, The Tab says.
 - **Want the lake back?** Return to the console, set it to High and pull the lever again. The reservoir refills; nothing is changed for good.
 
+Up on Mount Kalaga, planting an American flag at the summit sets off a fireworks show. [How →](/news/gta-6-new-years-eve-fireworks-ill-eagle-truck-mount-kalaga-flag/)
+
 More free guns: [the three free legendary weapons in Chapter 1 →](/news/gta-6-free-legendary-weapons-chapter-1-assassin-pistol-smuggler-shotgun/) · More meteorites: [the BURG underwater labs →](/news/gta-6-burg-underwater-labs-all-5-locations-safe-code-80085-meteorites/) · All our [guides](/guides/) · Playing from India? [GTA 6 India hub →](/gta-6-india/)

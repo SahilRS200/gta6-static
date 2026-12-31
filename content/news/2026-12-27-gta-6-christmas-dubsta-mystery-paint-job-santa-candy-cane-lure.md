@@ -32,4 +32,6 @@ Rockstar didn't give GTA 6 a Christmas event, but it did hide a **Christmas car*
 
 The Christmas House in Key Lento, its poodle and the Rudolph Tao boat stay decorated all year. [Where the Christmas House is →](/news/gta-6-christmas-house-key-lento-festive-poodle-rudolph-tao-boat/)
 
+Ringing in the New Year in Leonida? There's no official event, but you can set off your own fireworks. [Two ways →](/news/gta-6-new-years-eve-fireworks-ill-eagle-truck-mount-kalaga-flag/)
+
 Related: [Best mod shop upgrades](/news/gta-6-mod-shops-car-customization-best-upgrades/) · [All GTA 6 guides](/guides/) · Playing from India? See our [India hub](/gta-6-india/).
