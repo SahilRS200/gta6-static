@@ -24,4 +24,4 @@ Rockstar and Take-Two haven't commented. The official credits list **Mike Forbs*
 
 None of this changes the game for players. It is a claim, not a ruling, and nothing has been proven. Forbs, the credited actor, is the one who said last week that [some fans sent him death threats over the character](/news/gta-6-boobie-ike-actor-mike-forbs-death-threats-lucia-fans/).
 
-Related: [who plays Jason and Lucia →](/news/gta-6-jason-lucia-actors-manni-perez-dylan-rourke-sign-uta/) · [India hub](/gta-6-india/)
+Related: [who plays Jason and Lucia →](/news/gta-6-jason-lucia-actors-manni-perez-dylan-rourke-sign-uta/) · [Kordell actor Michael Jai White says gaming is "wasted time" →](/news/gta-6-kordell-actor-michael-jai-white-gaming-wasted-time-never-played/) · [India hub](/gta-6-india/)
