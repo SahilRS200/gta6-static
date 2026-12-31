@@ -2,7 +2,7 @@
 title: GTA 6 Easter Eggs — Fast and Furious Car, Tower Egg, Michael's Boat and a Looney Tunes Painted Tunnel
 description: GTA 6 Easter eggs, spoiler-free: Brian O'Conner's green Eclipse in a Vespucci Island garage, a 7-minute tower climb with an egg cutscene, Michael's GTA 5 boat and a fake painted tunnel.
 date: 2026-11-20T15:37:00+05:30
-updated: 2026-12-11T04:36:00+05:30
+updated: 2026-12-31T14:37:00+05:30
 type: guide
 tags: [tips, gameplay, easter-eggs]
 sources:
@@ -14,6 +14,7 @@ sources:
   - Game Rant — GTA 6 players think they've found a big GTA 5 reference | https://gamerant.com/grand-theft-auto-6-gta-5-easter-egg-michael-boat/
   - GamingBible — GTA 6 players discover hidden GTA 5 Mount Chiliad Easter egg | https://www.gamingbible.com/news/gta-6-gta-5-mount-chiliad-mystery-easter-egg-802897-20261120
   - Game Rant — GTA 6 is trolling players with a painted tunnel | https://gamerant.com/gta-6-trolling-players-best-way
+  - Screen Rant — 6 weeks later, GTA 6's Looney Tunes wall claims another victim | https://screenrant.com/gta-6-looney-tunes-wall-another-victim
   - Complex — GTA VI players discover a Teenage Mutant Ninja Turtles Easter egg | https://www.complex.com/pop-culture/a/markelibert/gta-6-teenage-mutant-ninja-turtles-easter-egg
   - Game Rant — GTA 6 players think they've found a South Park Easter egg | https://gamerant.com/gta-6-south-park-easter-egg/
   - Kotaku — 18 coolest details players have spotted in GTA 6 so far | https://kotaku.com/18-coolest-details-players-have-spotted-in-gta-6-so-far-2000758435
@@ -60,6 +61,7 @@ Two days in, players are hunting GTA 6's Easter eggs as hard as its story. Here 
 - **Where:** a three-way junction on a highway access road in Vice City's **Vice Decor District**. No outlet gives an exact spot yet.
 - **Bonus:** Game Rant also spotted a mermaid painted on a trailer home that nods to the Lollipop Girl from *GTA 4*'s cover art.
 - **Tip:** it damages your car, so don't try it in a car you want to keep.
+- **Still catching people six weeks on:** the wall sits near several robbery spots, including a bank, so players fleeing the cops after a vault job keep hitting it. One Reddit post about it was titled "I am refunding this game", [Screen Rant reported](https://screenrant.com/gta-6-looney-tunes-wall-another-victim) on 31 December. Planning a heist nearby? See the getaway tips in our [bank robbery guide](/news/gta-6-how-to-rob-a-bank-vault-payouts-marked-bills/).
 
 ## 7. Four turtles and some pizza boxes (reported, new)
 

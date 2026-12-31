@@ -2,10 +2,12 @@
 title: GTA 6 How to Rob a Bank — When It Unlocks, the Best Vaults ($135,000–$205,000) and Not Getting Caught
 description: GTA 6 bank jobs open after Chapter 3's Credit Check; vaults come late in Chapter 4. Big Lombank vaults pay $135,000–$205,000 in marked bills. Tools, payouts and the quiet way in.
 date: 2026-11-28T19:38:00+05:30
+updated: 2026-12-31T14:37:00+05:30
 tags: [robbery, money, guide, police, wanted-level]
 type: guide
 sources:
   - Screen Rant — GTA 6: How to rob banks and not get caught | https://screenrant.com/gta-6-rob-banks-most-money-not-get-caught/
+  - Screen Rant — 6 weeks later, GTA 6's Looney Tunes wall claims another victim | https://screenrant.com/gta-6-looney-tunes-wall-another-victim
 ---
 Store robberies pay pocket money. Banks are where GTA 6's big cash is, and the way you pay out is different: most of it comes as **marked bills** you have to sell. Here's when banks open up, which ones pay most and how to get out without a fight. All of it comes from [Screen Rant's bank guide](https://screenrant.com/gta-6-rob-banks-most-money-not-get-caught/), published 28 November. **No story spoilers.**
 
@@ -51,6 +53,7 @@ Smaller job, same Dye Pack Jammer: [how to rob ATMs with a winch →](/news/gta-
 
 - **Want no police at all?** Stick to low-security banks. The big ones pay more but always bring a police response.
 - **Watch the search circle on the minimap.** The police remember your car and your look, so change both: see our [wanted level guide](/news/gta-6-wanted-level-heat-system-explained/).
+- **Fleeing a Decor District bank? Mind the painted wall.** A mural near the bridge there paints a road that isn't there, Road Runner style, and it sits close to several robbery spots, including a bank. Players running from the cops after a vault job keep driving straight into it; one titled their Reddit post "I am refunding this game", [Screen Rant reported on 31 December](https://screenrant.com/gta-6-looney-tunes-wall-another-victim). Scout your escape route first. More on the wall in our [Easter eggs list](/news/gta-6-easter-eggs-fast-furious-car-tower-egg-cutscene/).
 - **Killing people hurts your [Criminal Profile](/news/gta-6-criminal-profile-honor-system-irredeemable-explained/).**
 - **Marked bills can't be spent.** Sell them to a fence; **Yasmani in Little Cuba** gives the best rate. More marked bills without a heist: the [giant crab's swamp lab](/news/gta-6-giant-crab-crab-lab-cleaves-password-crabshack-smg/) hides a $10,000 bag.
 
