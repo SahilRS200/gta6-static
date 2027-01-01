@@ -1,13 +1,13 @@
 ---
-slot: 2027-01-01T12:37:00+05:30
-source: /news/gta-6-hotel-tablet-shortcut-call-my-vehicle-chapter-4/
+slot: 2027-01-01T18:37:00+05:30
+source: /news/gta-6-floating-beta-rifle-rockridge-gas-station-roof/
 ---
-Still walking out of the Chapter 4 hotel every time? Stop 🏨
+There's an unfinished gun floating on a roof in GTA 6 👀
 
-Pick Call My Vehicle on the tablet by the windows: you spawn in your car right outside
+An untextured assault rifle hovers over a "Gun-Pistols" box at a Rockridge gas station
 
-Saves minutes a trip. The hotel is gone in Chapter 5
+Can't pick it up. Likely a test leftover; a patch may remove it, so grab a screenshot
 
-Tip: gta6info (link in bio)
+Where: gta6info (link in bio)
 
-#GTA6 #ViceCity
+#GTA6 #GTAVI

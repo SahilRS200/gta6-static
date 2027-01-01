@@ -1,17 +1,17 @@
 ---
-updated: 2027-01-01T16:37:00+05:30
-headline: GTA 6's forgotten beta gun — an unfinished rifle is floating on a Rockridge gas station roof
-search: [rifle, price, sales, patch]
+updated: 2027-01-01T18:37:00+05:30
+headline: GTA 6's forgotten beta gun — an unfinished rifle is still floating on a Rockridge gas station roof
+search: [rifle, price, vault, sales]
 ---
 ## 🔥 Hot in India
 
 - **A leftover beta rifle, still in the game.** An untextured assault rifle hovers over a "Gun-Pistols" box on a Rockridge gas station roof. You can't pick it up, and a patch may remove it. [Where →](/news/gta-6-floating-beta-rifle-rockridge-gas-station-roof/)
 - **Still ₹5,999 on New Year's Day.** GTA 6 isn't in the PS Store Holiday Sale, which runs to 20 January. [Sale or not →](/news/gta-6-black-friday-sale-india-no-discount-ps-store/)
-- **Official GTA 6 roleplay with paid packs?** Take-Two's 'SixM' trademark lists "expansion packs" and virtual goods. It's only a filing; Rockstar hasn't commented. [What was filed →](/news/gta-6-online-roleplay-sixm-trademark-take-two-filing/)
 
 ## ✅ Try this today
 
-- **The Chapter 4 hotel shortcut.** Use the tablet by the windows and pick Call My Vehicle: you're put straight into your car outside. [How →](/news/gta-6-hotel-tablet-shortcut-call-my-vehicle-chapter-4/)
+- **The Fleeca vault trick, tested.** Game Rant says pistols won't budge the Ocean Beach vault door: hit the handle's corner with a suppressed rifle instead, and only at the small branch. [How →](/news/gta-6-bank-vault-door-glitch-shoot-open-fleeca-ocean-beach/)
+- **The Chapter 4 hotel shortcut.** Pick Call My Vehicle on the tablet by the windows and you're put straight into your car outside. [How →](/news/gta-6-hotel-tablet-shortcut-call-my-vehicle-chapter-4/)
 
 ## 🌍 Around the world
 
