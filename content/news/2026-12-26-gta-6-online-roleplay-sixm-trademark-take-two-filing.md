@@ -2,11 +2,13 @@
 title: GTA 6 Online Roleplay Hint? Take-Two Files a 'SixM' Trademark for Mods and Player-Run Servers
 description: Take-Two filed a 'SixM' trademark in the UK (21 Dec) and US (23 Dec) covering mod tools and dedicated game servers, hinting at official GTA 6 roleplay. Rockstar hasn't announced it.
 date: 2026-12-26T22:36:00+05:30
+updated: 2027-01-01T12:36:00+05:30
 tags: [news, gta-online, multiplayer, roleplay, rockstar]
 type: news
 sources:
   - Game Rant — GTA 6 Online RP gets encouraging update (26 Dec) | https://gamerant.com/gta-6-online-rp-trademark/
   - Outsider Gaming — SixM trademark filing by Take-Two (24 Dec, updated 26 Dec) | https://outsidergaming.com/sixm-trademark/
+  - Dexerto — GTA RP trademark for GTA 6 mentions expansion packs (31 Dec) | https://www.dexerto.com/gta/gta-rp-trademark-for-gta-6-uncovered-with-expansion-packs-and-more-mentioned-3440446/
 ---
 Take-Two Interactive, the company that owns Rockstar Games, has applied to trademark the name **SixM**, and fans are reading it as the strongest sign yet that official GTA 6 roleplay servers are coming ([Game Rant](https://gamerant.com/gta-6-online-rp-trademark/)). Nothing has been announced: this is a trademark application, not a launch.
 
@@ -15,6 +17,7 @@ Take-Two Interactive, the company that owns Rockstar Games, has applied to trade
 - **The name:** "SixM" follows the pattern of **FiveM**, the roleplay platform for GTA 5 that Rockstar bought (its team, Cfx.re) in 2023. Six for GTA 6.
 - **Where and when:** in the UK on **21 December** and in the US on **23 December 2026**, according to Outsider Gaming, which found the filings ([Outsider Gaming](https://outsidergaming.com/sixm-trademark/)).
 - **What it covers:** software for modifying and running multiplayer games, creating and hosting **dedicated game servers**, publishing player-made content and mods, and online stores for items such as maps, vehicles and clothing.
+- **Paid add-ons in the wording (update, 1 Jan):** the filing also lists online retail of **"expansion packs and software bundles"**, plus "virtual goods" and "virtual environments", Dexerto noted on 31 December after insider Tex2 flagged the records. That reads like a storefront for RP content, much as some GTA 5 RP servers sell vehicle packs and jobs today. It is still only trademark wording, and Rockstar and Take-Two haven't commented ([Dexerto](https://www.dexerto.com/gta/gta-rp-trademark-for-gta-6-uncovered-with-expansion-packs-and-more-mentioned-3440446/)).
 
 ## What it means for you
 

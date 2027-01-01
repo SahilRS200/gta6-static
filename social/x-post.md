@@ -1,15 +1,13 @@
 ---
-slot: 2027-01-01T08:38:00+05:30
-source: /news/gta-6-45-million-copies-sold-4-days-alinea-estimate/
+slot: 2027-01-01T12:37:00+05:30
+source: /news/gta-6-hotel-tablet-shortcut-call-my-vehicle-chapter-4/
 ---
-2026's best-selling game? Not even close 📈
+Still walking out of the Chapter 4 hotel every time? Stop 🏨
 
-GTA 6: about 55.4 million copies and $4.84 billion in six weeks, per GamesIndustry year-end data
+Pick Call My Vehicle on the tablet by the windows: you spawn in your car right outside
 
-No. 2, EA Sports FC 26: about 23 million
+Saves minutes a trip. The hotel is gone in Chapter 5
 
-Alinea says 65.4 million. All estimates
+Tip: gta6info (link in bio)
 
-Numbers: gta6info (link in bio)
-
-#GTA6 #GTAVI
+#GTA6 #ViceCity
