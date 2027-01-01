@@ -28,4 +28,4 @@ For comparison, the game ships with about **277 base vehicle models**, Analytics
 - **Motor Market gaps.** Some cars listed for sale on the in-game Motor Market can't be found in the world, and some cars from the 2022 leak footage didn't make the final game.
 
 
-Related: [GTA 6's fastest cars and where to find them →](/news/gta-6-fastest-cars-where-to-find-ruiner-nitrous-early/) · [the cut-locations datamine →](/news/gta-6-cut-locations-sundown-beach-cape-enos-missing-keys/) · [GTA 6 Online, what we know →](/news/gta-6-online-summer-2027-or-later-kotaku-sources/) · [GTA 6 in India →](/gta-6-india/)
+Related: [a floating beta rifle left on a Rockridge roof →](/news/gta-6-floating-beta-rifle-rockridge-gas-station-roof/) · [GTA 6's fastest cars and where to find them →](/news/gta-6-fastest-cars-where-to-find-ruiner-nitrous-early/) · [the cut-locations datamine →](/news/gta-6-cut-locations-sundown-beach-cape-enos-missing-keys/) · [GTA 6 Online, what we know →](/news/gta-6-online-summer-2027-or-later-kotaku-sources/) · [GTA 6 in India →](/gta-6-india/)
