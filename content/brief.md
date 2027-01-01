@@ -1,5 +1,5 @@
 ---
-updated: 2027-01-01T00:36:00+05:30
+updated: 2027-01-01T06:36:00+05:30
 headline: Happy 2027! GTA 6 has no New Year's event, but 2 hidden tricks still light up Leonida's sky
 search: [fireworks, Kordell, Carly Rae Jepsen, patch]
 ---
@@ -7,7 +7,7 @@ search: [fireworks, Kordell, Carly Rae Jepsen, patch]
 
 - **Make your own GTA 6 New Year's fireworks.** Rockstar added no event, so light the cargo of the Ill-Eagle Fireworks truck in Key Lento with a Molotov, or plant a flag on top of Mount Kalaga. [Both ways →](/news/gta-6-new-years-eve-fireworks-ill-eagle-truck-mount-kalaga-flag/)
 - **The Kordell actor who won't play GTA 6.** Michael Jai White called adult gaming "the definition of wasted time"; he has since clarified, per IGN. [The story →](/news/gta-6-kordell-actor-michael-jai-white-gaming-wasted-time-never-played/)
-- **GTA 6's song, live on New Year's Eve.** Carly Rae Jepsen sings "Run Away With Me" in Times Square, from 6:30 AM IST on 1 Jan. [The story →](/news/gta-6-carly-rae-jepsen-plays-run-away-with-me-jet-ski-mission/)
+- **GTA 6's song rings in 2027 live.** Carly Rae Jepsen sings "Run Away With Me" in Times Square on New Year's Rockin' Eve, which began at 6:30 AM IST today. [The story →](/news/gta-6-carly-rae-jepsen-plays-run-away-with-me-jet-ski-mission/)
 
 ## ✅ Try this today
 
