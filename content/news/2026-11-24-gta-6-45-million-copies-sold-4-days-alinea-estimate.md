@@ -1,11 +1,13 @@
 ---
-title: GTA 6 Sales Reach 61.8 Million Copies, 3x 2026's Next Best-Seller, and $5.4 Billion, Estimates Say
-description: GTA 6 has sold about 61.8 million copies, over three times 2026's next best-selling new game, and made $5.4 billion, Alinea Analytics estimates (18 Dec). Not official figures.
+title: GTA 6 Ends 2026 as the Year's Best-Seller: 55 to 65 Million Copies in Six Weeks, Estimates Say
+description: GTA 6 is 2026's best-selling game: 55.4 million copies and $4.84 billion in GamesIndustry.biz's year-end data, 65.4 million and $5.7 billion per Alinea. Estimates, not official.
 date: 2026-11-24T09:37:00+05:30
-updated: 2026-12-19T10:37:00+05:30
+updated: 2027-01-01T08:37:00+05:30
 tags: [sales, records, ps5, xbox]
 type: news
 sources:
+  - Gagadget — GTA VI sold 55.4M copies as console share fell to 22% (GamesIndustry.biz Year in Numbers 2026) | https://gagadget.com/en/739536-gta-vi-sold-554m-copies-as-console-share-fell-to-22/
+  - Wccftech — Grand Theft Auto VI sold 65.4 million copies (29 Dec 2026) | https://wccftech.com/grand-theft-auto-vi-sold-65-4-million-copies-outselling-3-6x-combined/
   - Alinea Analytics — Insights from our PC & Console Year in Review (18 Dec 2026) | https://alineaanalytics.substack.com/p/insights-from-our-pc-and-console
   - Vice — How much money has GTA 6 made so far? December 2026 sales update | https://vice.com/en/article/gta-6-sales-so-far-december-2026
   - Game Rant — New report puts GTA 6 at 60 million copies sold in 21 days | https://gamerant.com/gta-6-60-million-copies-sold-21-days/
@@ -25,6 +27,12 @@ sources:
   - KitGuru — GTA VI launch weekend pulled players away from Call of Duty, Fortnite and more | https://www.kitguru.net/gaming/matthew-wilson/gta-vi-launch-weekend-pulled-players-away-from-call-of-duty-fortnite-and-more/
   - Gizmodo — GTA VI crashing on PS5 | https://gizmodo.com/gta-vi-crashing-ps5-2000845327
 ---
+## Update, 1 January 2027: 2026's number 1 game on every chart
+
+- **Top of GamesIndustry.biz's 2026 Year in Numbers:** about **55.4 million copies and $4.84 billion**, more than twice the number 2 game by units (EA Sports FC 26, about 23 million) and over six times the next-highest earner (EA Sports FC 27, $737 million). The data is preliminary and due for revision in mid-2027 ([Gagadget](https://gagadget.com/en/739536-gta-vi-sold-554m-copies-as-console-share-fell-to-22/)).
+- **Alinea's higher count:** about **65.4 million copies and $5.7 billion** by 28 December, after roughly 2.5 million sold in Christmas week ([Wccftech](https://wccftech.com/grand-theft-auto-vi-sold-65-4-million-copies-outselling-3-6x-combined/); [Christmas week →](/news/gta-6-22-8-million-daily-players-christmas-week-alinea/)).
+- **Why the numbers differ:** each tracker models sales its own way and stops counting on a different day. Both are estimates; Rockstar's last official figure is still 32.5 million copies from 20 November.
+
 ## Update, 19 December: 61.8 million, three times the next game
 
 - **About 61.8 million copies, the best-selling new game of 2026 by far,** Alinea Analytics says in its year-in-review report of 18 December. That is more than three times the number 2 game, Meccha Chameleon, at about 20 million ([Alinea Analytics](https://alineaanalytics.substack.com/p/insights-from-our-pc-and-console)).

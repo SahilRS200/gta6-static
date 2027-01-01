@@ -1,13 +1,15 @@
 ---
-slot: 2026-12-31T22:38:00+05:30
-source: /news/gta-6-new-years-eve-fireworks-ill-eagle-truck-mount-kalaga-flag/
+slot: 2027-01-01T08:38:00+05:30
+source: /news/gta-6-45-million-copies-sold-4-days-alinea-estimate/
 ---
-No New Year's event in GTA 6? Make your own fireworks 🎆
+2026's best-selling game? Not even close 📈
 
-1️⃣ Key Lento: Molotov the cargo of the Ill-Eagle Fireworks truck (not the truck itself)
+GTA 6: about 55.4 million copies and $4.84 billion in six weeks, per GamesIndustry year-end data
 
-2️⃣ Mount Kalaga: grab the flag an NPC carries on the trail, Place it at the summit
+No. 2, EA Sports FC 26: about 23 million
 
-How-to: gta6info (link in bio)
+Alinea says 65.4 million. All estimates
 
-#GTA6 #PS5
+Numbers: gta6info (link in bio)
+
+#GTA6 #GTAVI
