@@ -1,14 +1,14 @@
 ---
-slot: 2027-01-02T08:36:00+05:30
-source: /news/gta-6-online-news-zelnick-ces-2027-keynote-january-7-ist/
+slot: 2027-01-02T12:37:00+05:30
+source: /news/gta-6-carly-rae-jepsen-plays-run-away-with-me-jet-ski-mission/
 ---
-GTA 6 Online news at CES? 🌙
+A 2015 song just hit the Billboard Hot 100 because of GTA 6 🎵
 
-Take-Two's CEO goes on stage with Geoff Keighley on 7 Jan, 11:30 PM IST
+Carly Rae Jepsen's "Run Away With Me" hit No. 89, then she sang it live in Times Square on New Year's Eve
 
-⚠️ No GTA 6 news promised
-📺 No livestream listed
+📻 Also on Flash FM
+🇬🇧 No. 12 in the UK
 
-What to expect: gta6info (link in bio)
+Full story: gta6info (link in bio)
 
-#GTA6 #GTA6Online #CES2027
+#GTA6 #GTAVI #ViceCity
