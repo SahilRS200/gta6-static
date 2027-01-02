@@ -1,5 +1,5 @@
 ---
-updated: 2027-01-02T22:37:00+05:30
+updated: 2027-01-03T00:36:00+05:30
 headline: 50 million copies on PS5 alone — and GTA 6 sold about 1.9 lakh more on New Year's Day, analysts estimate
 search: [sales, CES, Walking Dead, safe code]
 ---
@@ -15,5 +15,5 @@ search: [sales, CES, Walking Dead, safe code]
 
 ## 🌍 Around the world
 
-- **Still no patch, 25 days on.** Game Rant guesses Monday 4 January; Rockstar has given no date. [What to know →](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/)
+- **Still no patch, 26 days on.** Game Rant guesses Monday 4 January; Rockstar has given no date. [What to know →](/news/gta-6-update-1-004-not-out-yet-no-patch-10-days-wishlist/)
 - **A 2015 song back on the Hot 100.** Carly Rae Jepsen sang GTA 6's jet ski track live in Times Square on New Year's Eve. [The story →](/news/gta-6-carly-rae-jepsen-plays-run-away-with-me-jet-ski-mission/)
