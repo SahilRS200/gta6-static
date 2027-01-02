@@ -1,14 +1,14 @@
 ---
-slot: 2027-01-01T22:38:00+05:30
-source: /news/gta-6-sunrise-rv-park-safe-code-6769-key-valuables-revolver/
+slot: 2027-01-02T08:36:00+05:30
+source: /news/gta-6-online-news-zelnick-ces-2027-keynote-january-7-ist/
 ---
-GTA 6 safe code: 6769 🔓
+GTA 6 Online news at CES? 🌙
 
-It opens the dock safe at Sunrise RV Park, the Kingfishers camp on Cottonmouth Lake
+Take-Two's CEO goes on stage with Geoff Keighley on 7 Jan, 11:30 PM IST
 
-📝 It's circled on a notepad in the office
-🔫 A unique scoped revolver is on the bed in the orange RV
+⚠️ No GTA 6 news promised
+📺 No livestream listed
 
-All 3 spots: gta6info (link in bio)
+What to expect: gta6info (link in bio)
 
-#GTA6 #ViceCity
+#GTA6 #GTA6Online #CES2027
