@@ -1,14 +1,15 @@
 ---
-slot: 2027-01-02T12:37:00+05:30
-source: /news/gta-6-carly-rae-jepsen-plays-run-away-with-me-jet-ski-mission/
+slot: 2027-01-02T18:37:00+05:30
+source: /news/gta-6-22-8-million-daily-players-christmas-week-alinea/
 ---
-A 2015 song just hit the Billboard Hot 100 because of GTA 6 🎵
+50 million. On PS5 alone. 🤯
 
-Carly Rae Jepsen's "Run Away With Me" hit No. 89, then she sang it live in Times Square on New Year's Eve
+Alinea's estimate for GTA 6 on PS5, out of about 65.4 million copies in total
 
-📻 Also on Flash FM
-🇬🇧 No. 12 in the UK
+📅 New Year's Day: ~$15.2M from ~187K copies
+🎮 80% of that on PS5
+📈 About 6x the next game, FC 27
 
-Full story: gta6info (link in bio)
+Not Sony's figures. More: gta6info (link in bio)
 
-#GTA6 #GTAVI #ViceCity
+#GTA6 #PS5

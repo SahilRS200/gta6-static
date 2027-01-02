@@ -1,14 +1,15 @@
 ---
-title: GTA 6 Averaged 22.8 Million Daily Players in Christmas Week, Analysts Estimate — 17.4M on PS5
-description: Alinea estimates GTA 6 averaged 22.8 million daily players in Christmas week, 17.4M on PS5, and has sold about 65.4 million copies, past Skyrim and The Witcher 3. Not Rockstar's figures.
+title: GTA 6 Sold Over 50 Million Copies on PS5 Alone, Analysts Estimate — 22.8M Daily Players at Christmas
+description: Alinea estimates GTA 6 has sold over 50 million copies on PS5 alone, about 65.4 million in all (past Skyrim), made $15.2M on New Year's Day and averaged 22.8M daily players at Christmas.
 date: 2026-12-30T10:36:00+05:30
-updated: 2027-01-02T06:36:00+05:30
+updated: 2027-01-02T18:37:00+05:30
 tags: [sales, records, ps5, xbox, skyrim]
 type: news
 sources:
   - Beebom — GTA 6 recorded over 20 million daily active players during Christmas week | https://beebom.com/gta-6-recorded-over-20-million-daily-active-players-during-christmas-week/
   - Tech4Gamers — GTA 6 made 3.6x more revenue in holiday week than the rest of the top 5 | https://tech4gamers.com/gta-6-holiday-season
   - Game Rant — It's official: Grand Theft Auto 6 has beaten Skyrim | https://gamerant.com/gta-6-beats-skyrim/
+  - Tech4Gamers — GTA 6 has now sold more than 50 million copies on PS5 alone | https://tech4gamers.com/gta-6-50-million-copies-sold-on-ps5/
   - Beebom — GTA 6 45 million copies sold in 4 days | https://beebom.com/gta-6-45-million-copies-sold-in-4-days-since-launch/
 ---
 Six weeks after launch, Leonida is still packed. **GTA 6 averaged about 22.8 million daily active players over Christmas week (22 to 28 December)**, according to market research firm Alinea Analytics, as [reported by Beebom](https://beebom.com/gta-6-recorded-over-20-million-daily-active-players-during-christmas-week/) on 30 December. This is a third-party estimate, not a figure from Rockstar, Sony or Microsoft.
@@ -25,6 +26,13 @@ Six weeks after launch, Leonida is still packed. **GTA 6 averaged about 22.8 mil
 - **Boxing Day was the big day:** almost 1 million copies and $61.7 million on 26 December, roughly three times Christmas Day's takings ([Tech4Gamers](https://tech4gamers.com/gta-6-holiday-season)).
 - **3.6 times the rest of the top 5 combined:** EA Sports FC 27, Madden NFL 27, NBA 2K27 and College Football 27 made about $56.5 million between them that week ([Tech4Gamers](https://tech4gamers.com/gta-6-holiday-season)).
 - **Running total, also an estimate:** about 65.4 million copies and $5.7 billion worldwide so far ([Tech4Gamers](https://tech4gamers.com/gta-6-holiday-season)).
+
+## Update, 2 January (evening): over 50 million on PS5 alone
+
+- **More than 50 million copies on PS5 alone,** on Alinea Analytics' estimate, shared by its analyst Rhys Elliott and [reported by Tech4Gamers](https://tech4gamers.com/gta-6-50-million-copies-sold-on-ps5/) on 2 January. That is most of the roughly 65.4 million total below.
+- **New Year's Day: about $15.2 million from roughly 187,000 copies** sold on PS5 and Xbox on 1 January. PS5 took about $12.1 million (around 80%) and Xbox about $3.1 million ([Tech4Gamers](https://tech4gamers.com/gta-6-50-million-copies-sold-on-ps5/)).
+- **About six times the next game,** EA Sports FC 27, in premium base-game sales that day, Elliott says ([Tech4Gamers](https://tech4gamers.com/gta-6-50-million-copies-sold-on-ps5/)).
+- **Still estimates:** Sony and Rockstar haven't confirmed any of these numbers, and there is no India split.
 
 ## Update, 2 January: now past Skyrim and The Witcher 3
 
