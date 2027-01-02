@@ -1,15 +1,15 @@
 ---
-slot: 2027-01-02T18:37:00+05:30
-source: /news/gta-6-22-8-million-daily-players-christmas-week-alinea/
+slot: 2027-01-02T22:37:00+05:30
+source: /news/gta-6-lee-everett-walking-dead-gravestone-bluegrass-cemetery/
 ---
-50 million. On PS5 alone. 🤯
+Walking Dead fans: Lee Everett has a grave in GTA 6 🪦
 
-Alinea's estimate for GTA 6 on PS5, out of about 65.4 million copies in total
+A headstone in Bluegrass Cemetery, South Vice-Dale County, with a funny inscription
 
-📅 New Year's Day: ~$15.2M from ~187K copies
-🎮 80% of that on PS5
-📈 About 6x the next game, FC 27
+👀 Easy to miss: read every name
+🎮 No mission needed
+📸 Worth a Photo Mode shot
 
-Not Sony's figures. More: gta6info (link in bio)
+Where to look: gta6info (link in bio)
 
-#GTA6 #PS5
+#GTA6 #ViceCity
